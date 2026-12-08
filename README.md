@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/hero_panel_en_v2.png" alt="SIMapp Studio Suite — Theater Show Control, 60fps Live Media Server & Codebase Languages" width="100%">
+<img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/hero_panel_en_v3.png" alt="SIMapp Studio Suite — Theater Show Control, 60fps Live Media Server & Codebase Languages" width="100%">
 
 <br><br>
 
