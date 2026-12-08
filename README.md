@@ -5,6 +5,16 @@
 <br><br>
 
 <p>
+  <a href="https://github.com/michaelsimandl-cell/SIMapp-releases#readme">
+    <img src="https://img.shields.io/badge/Language-English%20(Active)-38bdf8?style=for-the-badge" alt="English (Active)">
+  </a>
+  &nbsp;
+  <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/blob/main/README.cs.md">
+    <img src="https://img.shields.io/badge/Jazyk-%C4%8Ce%C5%A1tina-1e293b?style=for-the-badge" alt="Čeština">
+  </a>
+</p>
+
+<p>
   <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest">
     <img src="https://img.shields.io/github/v/release/michaelsimandl-cell/SIMapp-releases?style=for-the-badge&color=38bdf8&label=Latest%20Release" alt="Latest Release">
   </a>
@@ -36,15 +46,16 @@
 </p>
 
 <p>
-  <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/languages_bar.png" alt="SIMapp Languages / Kódovací jazyky (60.0% JavaScript, 32.1% HTML, 6.6% CSS)" width="840">
+  <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/languages_bar_en.png" alt="SIMapp Codebase Languages (60.0% JavaScript, 32.1% HTML, 6.6% CSS)" width="840">
 </p>
 
 <p>
   <a href="#downloads"><strong>Direct Downloads</strong></a> &nbsp;&bull;&nbsp;
-  <a href="#english"><strong>English Documentation</strong></a> &nbsp;&bull;&nbsp;
-  <a href="#cesky"><strong>Česká dokumentace</strong></a> &nbsp;&bull;&nbsp;
-  <a href="#screenshots-english"><strong>Screenshots &amp; UI Tour</strong></a> &nbsp;&bull;&nbsp;
-  <a href="#tech-stack"><strong>Code &amp; Architecture</strong></a>
+  <a href="#whats-new"><strong>What's New</strong></a> &nbsp;&bull;&nbsp;
+  <a href="#screenshots"><strong>Modules &amp; UI Tour</strong></a> &nbsp;&bull;&nbsp;
+  <a href="#ports"><strong>Consoles &amp; Ports</strong></a> &nbsp;&bull;&nbsp;
+  <a href="#formats"><strong>File Formats</strong></a> &nbsp;&bull;&nbsp;
+  <a href="#tech-stack"><strong>Languages &amp; Tech Stack</strong></a>
 </p>
 
 </div>
@@ -54,32 +65,32 @@
 ---
 
 <a id="downloads"></a>
-## Direct Downloads / Přímé stažení
+## Direct Downloads
 
-| Platform / Platforma | Package / Balíček | Description / Popis | Download / Stáhnout |
+| Platform | Package | Description | Download |
 | :--- | :--- | :--- | :--- |
-| **Windows 10 / 11 (x64)** | `SIMapp.Setup.exe` | Full Desktop Suite (NSIS Installer, EN/CS setup, auto-updater, firewall script) | [**Download Latest `.exe`**](https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest/download/SIMapp.Setup.exe) |
+| **Windows 10 / 11 (x64)** | `SIMapp.Setup.exe` | Full Desktop Suite (NSIS Installer, EN/CS setup, auto-updater, firewall rules) | [**Download Latest `.exe`**](https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest/download/SIMapp.Setup.exe) |
 | **Android (Phone / Tablet)** | `SIMapp-Remote.apk` | Mobile Remote Control, Desk Faders, Remote Camera (WebRTC) &amp; Stage Mic | [**Download Latest `.apk`**](https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest/download/SIMapp-Remote.apk) |
 | **iPad / iOS / Any Browser** | Built-in LAN Web App + PWA | Open `http://<PC-IP>:3000` (or HTTPS `:3001` for camera/mic) directly from SIMapp | [**Browse All Releases**](https://github.com/michaelsimandl-cell/SIMapp-releases/releases) |
 
 ---
 
-<a id="english"></a>
-# English — SIMapp Studio Suite
+# SIMapp Studio Suite
 
-**SIMapp** is an all-in-one **Theater Show Control, 60 fps Live Media Server &amp; Production Management System** built by **Michael Simandl**. It unites live projection mapping, DMX/Art-Net lighting desks, digital audio consoles, 64-pad MIDI sampling, wireless cameras (GoPro, RTSP/Wi-Fi, WebRTC Mobile Remote), dual-language surtitles, show cue automation, and theater scheduling inside one GPU-accelerated desktop app with synchronized Android &amp; iPad mobile control.
+**SIMapp** is an all-in-one **Theater Show Control, 60 fps Live Media Server &amp; Production Management System** developed by **Michael Simandl**. It unites live projection mapping, DMX/Art-Net lighting consoles, digital audio desks, 64-pad MIDI sampling, wireless cameras (GoPro, RTSP/Wi-Fi, WebRTC Mobile Remote), dual-language surtitles, show cue automation, and production scheduling inside one GPU-accelerated desktop app with synchronized Android &amp; iPad mobile control.
 
+<a id="whats-new"></a>
 ### Latest Release Infographic (What's New)
 
 <div align="center">
   <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest">
-    <img src="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest/download/release_whats_new_en.png" alt="SIMapp Latest Release What's New Infographic (EN)" width="100%">
+    <img src="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest/download/release_whats_new_en.png" alt="SIMapp Latest Release What's New Infographic" width="100%">
   </a>
 </div>
 
 ---
 
-<a id="screenshots-english"></a>
+<a id="screenshots"></a>
 ### Core Modules &amp; Live UI Showcase
 
 <div align="center">
@@ -94,7 +105,7 @@
     <td width="50%" valign="top">
       <h4>1. My Theater Cockpit &amp; Show Caller</h4>
       <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/theater.png" alt="My Theater Cockpit" width="100%">
-      <p>Single-screen live show hub with parallel auto-connect to lighting &amp; audio desks, <strong>GO / Standby</strong> cue readout, foyer countdown, act stopwatch, Confidence monitor trigger, Todo list, IMAP Email inbox, and <strong>top 5 nearest upcoming Ferman events</strong>.</p>
+      <p>Single-screen live show hub with parallel auto-connect to lighting &amp; audio desks, <strong>GO / Standby</strong> cue readout, foyer countdown, act stopwatch, Confidence monitor trigger, Todo checklist, IMAP Email inbox, and <strong>top 5 nearest upcoming Schedule events</strong>.</p>
     </td>
     <td width="50%" valign="top">
       <h4>2. Tech Room &amp; Hardware Presets</h4>
@@ -106,7 +117,7 @@
     <td width="50%" valign="top">
       <h4>3. GPU Editor, Warp Mesh &amp; Live FX Canvas</h4>
       <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/editor.png" alt="SIMapp Editor Canvas" width="100%">
-      <p>49-point non-linear surface warping, shape masking &amp; cutouts, animated fluid FX (Lava, Blood, Smoke, Water, Plasma), private backstage Stage Marks, 60 fps MP4/4K/HEVC playback, and <strong>live camera crossfades</strong> across sheets.</p>
+      <p>49-point non-linear surface warping, shape masking &amp; cutouts, animated fluid FX (Lava, Blood, Smoke, Water, Plasma), private backstage Stage Marks, <strong>60 fps MP4/4K/HEVC</strong> playback, and <strong>live camera crossfades</strong> across sheets.</p>
     </td>
     <td width="50%" valign="top">
       <h4>4. 60 fps Presenter, Output &amp; NDI Stream</h4>
@@ -140,13 +151,13 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>9. Schedule (Ferman), Shows &amp; Inventory Hub</h4>
-      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/ferman.png?v=2" alt="Schedule Ferman Call Sheet" width="100%">
+      <h4>9. Schedule (Call Sheet), Shows &amp; Inventory Hub</h4>
+      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/ferman.png?v=2" alt="Schedule Call Sheet" width="100%">
       <p>Offline Timeline/Calendar + multi-tab Google Sheets sync with cast/crew/gear conflict detection, linked <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/shows.png?v=2">Shows dossiers</a>, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/inventory.png?v=2">8-category Inventory</a> with A4 PDF print &amp; SMTP e-mail.</p>
     </td>
     <td width="50%" valign="top">
       <h4>10. Connections, Android APK &amp; iPad Remote</h4>
-      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/info_remote_ecosystem.png" alt="SIMapp Mobile & Multi-PC Ecosystem" width="100%">
+      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/info_remote_ecosystem.png?v=2" alt="SIMapp Mobile & Multi-PC Ecosystem" width="100%">
       <p>One-tap QR pairing for Android APK &amp; iPad PWA (<code>http://&lt;IP&gt;:3000</code> / HTTPS <code>:3001</code>), Saved Connections startup, mobile faders, Remote Camera + Stage Mic, and multi-PC workstation sync (<a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/connections.png">Connections view</a>).</p>
     </td>
   </tr>
@@ -154,6 +165,7 @@
 
 ---
 
+<a id="ports"></a>
 ### Supported Consoles, Bridges &amp; Network Ports
 
 | Integration | Protocol / Transport | Default Port(s) | Capabilities |
@@ -172,10 +184,11 @@
 
 ---
 
+<a id="formats"></a>
 ### File Formats &amp; Project Packaging
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/all_simapp_icons_lineup.png" alt="SIMapp Registered Document Types" width="760">
+  <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/icons_lineup_en.png" alt="SIMapp Registered Document Types" width="760">
 </div>
 
 | Extension | Description | Usage |
@@ -190,119 +203,19 @@
 ---
 
 <a id="tech-stack"></a>
-### Technology Stack &amp; Implementation Languages
+### Codebase Languages &amp; Technology Stack
 
-| Layer | Technologies &amp; APIs |
+| Layer | Languages &amp; Core APIs |
 | :--- | :--- |
+| **Codebase Distribution** | **JavaScript (60.0%)**, **HTML (32.1%)**, **CSS (6.6%)**, **Java (0.5%)**, **Python (0.4%)**, **PowerShell / NSIS / Batch (0.4%)** |
 | **Desktop Shell &amp; Packaging** | Electron 43, Node.js, `electron-builder` (NSIS Windows x64), `electron-updater` (GitHub auto-update) |
 | **Frontend &amp; Stage Rendering** | Vanilla JavaScript (ES6+), HTML5, CSS3, PixiJS WebGL (`AlphaFilter`, 49-pt mesh warp), GPU `D3D12VideoDecoder` + `ANGLE D3D11` |
 | **Real-Time Media &amp; Audio** | WebCodecs `VideoDecoder` (H.264/HEVC), `requestVideoFrameCallback`, WebRTC (`10 Mbps` SDP, `10 ms` Opus), WebAudio API |
 | **Hardware &amp; Network Bridges** | Raw Node `dgram`/`net`/`ws` sockets (`MpegTsDemuxer`, `RtmpIngestServer`, RTSP Digest, Lighting Consoles, Art-Net, OSC, BLE) |
-| **Mobile Companion App** | Capacitor 7 (Android APK) + Progressive Web App (iPad/iOS Safari), localized CS/EN mobile shell |
-
----
----
-
-<a id="cesky"></a>
-# Česky — SIMapp Studio Suite
-
-**SIMapp** je komplexní systém pro **řízení divadelních představení, 60fps live media server a správu provozu divadla** od autora **Michaela Simandla**. Spojuje projekci a videomapping, ovládání světelných a zvukových pultů, 64padový MIDI sampler, bezdrátové kamery (GoPro, Wi-Fi/RTSP, mobilní WebRTC), dvoujazyčné titulky, automatizaci Cue i správu fermanu, inscenací a inventáře v jedné desktopové aplikaci s mobilní aplikací pro Android a iPad.
-
-### Infografika nejnovější verze (Co je nového)
-
-<div align="center">
-  <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest">
-    <img src="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest/download/release_whats_new_cs.png" alt="SIMapp Co je nového v nejnovější verzi (CS)" width="100%">
-  </a>
-</div>
-
----
-
-### Přehled hlavních modulů a funkcí
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/info_show_audit_cs.png" alt="Architektura SIMapp" width="100%">
-  <br><sub><strong>Architektura SIMapp:</strong> Zrcadlení do Presenteru v reálném čase, komunikace s pulty, divadelní e-mail a mobilní ekosystém.</sub>
-</div>
-
-<br>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>1. My Theater — Hlavní pult představení</h4>
-      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/theater.png" alt="My Theater přehled" width="100%">
-      <p>Jednoobrazovkové stanoviště inspicienta a techniky: paralelní automatické připojení ke světelným i zvukovým pultům při otevření, tlačítko <strong>GO</strong>, náhled <em>Current / Next Cue</em>, foyer odpočet do začátku, stopky jednání, Confidence monitor, Todo seznam, E-mail a dole <strong>přehled 5 nejbližších akcí z fermanu</strong>.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>2. Tech Room — Rychlý rozcestník a presety pultů</h4>
-      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/launcher.png" alt="Tech Room rozcestník" width="100%">
-      <p>Přehled všech <strong>11 technických modulů</strong> s okamžitým výběrem hardwarových profilů pro <strong>světelné pulty</strong> (DMX · Art-Net · OSC) i zvukové mixy (Behringer X32/M32/X-Air/WING, DiGiCo).</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>3. GPU Editor, deformace plátna &amp; živé FX efekty</h4>
-      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/editor.png" alt="SIMapp Editor plátno" width="100%">
-      <p>49bodový warp pro videomapping, vyřezávání tvarů a masek, plynulé tekuté efekty (Láva, Krev, Kouř, Voda, Plazma), neveřejné jevištní značky (<em>Marks</em>), <strong>60fps přehrávání MP4 / 4K UHD / HEVC</strong> a <strong>živý Crossfade i pro všechny kamery</strong> až do jejich zmizení.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>4. 60fps Presenter, Output kalibrace &amp; NDI</h4>
-      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/presenter.png" alt="SIMapp Presenter výstup" width="100%">
-      <p>Čistý výstup pro projektor s 1:1 sdílenou GPU texturou, rychlým <strong>Blackout (B)</strong> a <strong>Freeze (F)</strong>, 4rohovou GPU korekcí lichoběžníku (<code>Output</code>), vysíláním 720p NDI v LAN síti a nahráváním do <code>.webm</code>.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>5. Kamery: Cam, Wi-Fi Cam, GoPro &amp; Remote Cam</h4>
-      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/camera.png" alt="Kamery v SIMapp" width="100%">
-      <p>Jednotný 4kartový výběr v Editoru i v modulu <strong>Camera</strong>: USB/HDMI capture karty (60 fps), čistý Node RTSP H.264/H.265/MJPEG přenašeč bez FFmpeg, přímé GoPro (USB-C, Wi-Fi Hotspot <code>10.5.5.9</code>, RTMP <code>:1935</code>, BLE probuzení) i mobilní WebRTC kamera (10 Mbps).</p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>6. Světelné pulty (DMX &amp; Art-Net)</h4>
-      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/lights.png" alt="Světelné pulty a Art-Net DMX" width="100%">
-      <p>Obousměrná synchronizace se <strong>světelnými pulty</strong> (Playbacky, kanály, CUR/NEXT sledování cue) i vysílání Art-Net DMX (<code>UDP 6454</code>), vlastní scény, plynulé prolínání a globální Blackout.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>7. Zvukový pult (X32 / M32 / X-Air / WING / DiGiCo)</h4>
-      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/audio.png" alt="Zvukový mixážní modul" width="100%">
-      <p>Bezpečný monitoring i plné obousměrné OSC řízení (Sends on Fader, DCA, Matrix 1–6, EQ/Preamp sync) + živý příjem zvuku <strong>Stage mikrofonu z mobilu</strong> přes 10ms Opus WebRTC řetězec s VU metrem.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>8. 64padový MIDI sampler &amp; Titulky</h4>
-      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/midi.png" alt="64padový MIDI sampler" width="100%">
-      <p>Matice 8&times;8 dynamických zvukových padů s kvantizací, 8 fadery a 16 DSP efekty. Modul <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/subtitles.png">Titulky</a> umí <code>.csv</code>/<code>.srt</code> dvoujazyčné projekční titulky s časováním a vlastním stylem.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>9. Ferman (Rozvrh), Inscenace &amp; Inventář</h4>
-      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/ferman.png?v=2" alt="Ferman kalendář a časová osa" width="100%">
-      <p>Lokální časová osa / kalendář i vícelistá synchronizace z Google Sheets s hlídáním kolizí herců, techniky a sálů, propojené <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/shows.png?v=2">karty inscenací</a>, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/inventory.png?v=2">8kategoriální inventář</a> a tisk/odesílání PDF.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>10. Connections, Android APK &amp; iPad Remote</h4>
-      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/info_remote_ecosystem_cs.png" alt="Mobilní ekosystém SIMapp Remote" width="100%">
-      <p>Okamžité párování přes QR kód a 6místný PIN (Android APK i iPad PWA), spuštění přímo na uložených připojeních (<em>Saved Connections</em>), ovládání Cue, světel, zvuku i přenos mobilní kamery + mikrofonu (<a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/connections.png">obrazovka Connections</a>).</p>
-    </td>
-  </tr>
-</table>
-
----
-
-### Použité kódovací jazyky a technologie
-
-| Oblast aplikace | Kódovací jazyky a klíčové technologie |
-| :--- | :--- |
-| **Desktop aplikace** | **JavaScript (ES6+)**, **Electron 43**, **HTML5**, **CSS3**, `electron-builder` (NSIS instalátor), `electron-updater` |
-| **Grafika &amp; video engine** | **PixiJS / WebGL**, **`D3D12VideoDecoder` + `ANGLE D3D11`**, **WebCodecs (`VideoDecoder`)**, `requestVideoFrameCallback`, 1:1 zrcadlení Presenteru |
-| **Síť, kamery &amp; pulty** | **Node.js** (`dgram`, `net`, `ws`, Express 5), vlastní `MpegTsDemuxer`, `RtmpIngestServer`, RTSP/MJPEG přenašeč, **světelné pulty**, **OSC**, **Art-Net DMX**, **BLE**, **WebRTC + WebAudio (Opus 10 ms)** |
-| **Mobilní aplikace** | **Capacitor 7** (nativní Android `.apk` balíček), **PWA** (iPad / mobilní prohlížeč) |
+| **Mobile Companion App** | Capacitor 7 (Android APK) + Progressive Web App (iPad/iOS Safari), localized EN/CS mobile shell |
 
 <br>
 
 <div align="center">
-  <sub><strong>SIMapp Studio Suite</strong> &bull; Autor: <strong>Michael Simandl</strong> &bull; Veřejný kanál vydání: <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases">github.com/michaelsimandl-cell/SIMapp-releases</a></sub>
+  <sub><strong>SIMapp Studio Suite</strong> &bull; Developed by <strong>Michael Simandl</strong> &bull; Public Releases Feed: <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases">github.com/michaelsimandl-cell/SIMapp-releases</a></sub>
 </div>
