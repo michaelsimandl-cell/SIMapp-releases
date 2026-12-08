@@ -79,7 +79,7 @@
 ### Core Modules &amp; Live UI Showcase
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/info_show_audit.png" alt="SIMapp Operational Architecture" width="100%">
+  <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/info_show_audit.png?v=2" alt="SIMapp Operational Architecture" width="100%">
   <br><sub><strong>SIMapp Operational Architecture:</strong> Presenter display pipeline, console sync, IMAP/SMTP theater email, and Mobile/LAN ecosystem.</sub>
 </div>
 
@@ -217,7 +217,7 @@
 ### Přehled hlavních modulů a funkcí
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/info_show_audit.png" alt="Architektura SIMapp" width="100%">
+  <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/info_show_audit.png?v=2" alt="Architektura SIMapp" width="100%">
   <br><sub><strong>Architektura SIMapp:</strong> Zrcadlení do Presenteru v reálném čase, komunikace s pulty, divadelní e-mail a mobilní ekosystém.</sub>
 </div>
 
