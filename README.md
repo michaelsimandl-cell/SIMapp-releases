@@ -36,6 +36,10 @@
 </p>
 
 <p>
+  <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/languages_bar.png" alt="SIMapp Languages / Kódovací jazyky (60.0% JavaScript, 32.1% HTML, 6.6% CSS)" width="840">
+</p>
+
+<p>
   <a href="#downloads"><strong>Direct Downloads</strong></a> &nbsp;&bull;&nbsp;
   <a href="#english"><strong>English Documentation</strong></a> &nbsp;&bull;&nbsp;
   <a href="#cesky"><strong>Česká dokumentace</strong></a> &nbsp;&bull;&nbsp;
