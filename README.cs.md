@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/hero_panel_cs_v4.png" alt="SIMapp Studio Suite — Řízení divadelních představení, 60fps live media server, ukázka rozhraní a kódovací jazyky" width="100%">
+<img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/hero_panel_cs_v5.png" alt="SIMapp Studio Suite — Řízení divadelních představení, 60fps live media server, tmavý i světlý režim a kódovací jazyky" width="100%">
 
 <br><br>
 
