@@ -12,7 +12,7 @@
 </p>
 
 <p>
-  <strong>English</strong> &bull; <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/blob/main/README.cs.md"><strong>Čeština</strong></a>
+  <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/flag_en.png" alt="EN" width="20" height="13">&nbsp;<strong>English</strong> &bull; <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/blob/main/README.cs.md"><img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/flag_cs.png" alt="CS" width="20" height="13">&nbsp;<strong>Čeština</strong></a>
   &nbsp;&nbsp;&bull;&nbsp;&nbsp;
   <a href="#downloads">Downloads</a> &bull;
   <a href="#whats-new">What's New</a> &bull;
