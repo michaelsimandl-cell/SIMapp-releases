@@ -137,8 +137,8 @@
   <tr>
     <td width="50%" valign="top">
       <h4>9. Schedule (Ferman), Shows &amp; Inventory Hub</h4>
-      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/ferman.png" alt="Schedule Ferman Call Sheet" width="100%">
-      <p>Offline Timeline/Calendar + multi-tab Google Sheets sync with cast/crew/gear conflict detection, linked <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/shows.png">Shows dossiers</a>, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/inventory.png">8-category Inventory</a> with A4 PDF print &amp; SMTP e-mail.</p>
+      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/ferman.png?v=2" alt="Schedule Ferman Call Sheet" width="100%">
+      <p>Offline Timeline/Calendar + multi-tab Google Sheets sync with cast/crew/gear conflict detection, linked <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/shows.png?v=2">Shows dossiers</a>, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/inventory.png?v=2">8-category Inventory</a> with A4 PDF print &amp; SMTP e-mail.</p>
     </td>
     <td width="50%" valign="top">
       <h4>10. Connections, Android APK &amp; iPad Remote</h4>
@@ -275,8 +275,8 @@
   <tr>
     <td width="50%" valign="top">
       <h4>9. Ferman (Rozvrh), Inscenace &amp; Inventář</h4>
-      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/ferman.png" alt="Ferman kalendář a časová osa" width="100%">
-      <p>Lokální časová osa / kalendář i vícelistá synchronizace z Google Sheets s hlídáním kolizí herců, techniky a sálů, propojené <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/shows.png">karty inscenací</a>, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/inventory.png">8kategoriální inventář</a> a tisk/odesílání PDF.</p>
+      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/ferman.png?v=2" alt="Ferman kalendář a časová osa" width="100%">
+      <p>Lokální časová osa / kalendář i vícelistá synchronizace z Google Sheets s hlídáním kolizí herců, techniky a sálů, propojené <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/shows.png?v=2">karty inscenací</a>, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/inventory.png?v=2">8kategoriální inventář</a> a tisk/odesílání PDF.</p>
     </td>
     <td width="50%" valign="top">
       <h4>10. Connections, Android APK &amp; iPad Remote</h4>
