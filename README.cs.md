@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/hero_panel_cs_v5.png" alt="SIMapp Studio Suite — Řízení divadelních představení, 60fps live media server, tmavý i světlý režim a kódovací jazyky" width="100%">
+<img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/hero_panel_cs_v6.png" alt="SIMapp Studio Suite — Řízení divadelních představení, 60fps live media server, tmavý i světlý režim a kódovací jazyky" width="100%">
 
 <br><br>
 
@@ -77,7 +77,7 @@
   <tr>
     <td width="50%" valign="top">
       <h4>3. GPU Editor, deformace plátna &amp; živé FX efekty</h4>
-      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/editor.png" alt="SIMapp Editor plátno" width="100%">
+      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/editor_mapping.png" alt="SIMapp Editor plátno" width="100%">
       <p>49bodový warp pro videomapping, vyřezávání tvarů a masek, plynulé tekuté efekty (Láva, Krev, Kouř, Voda, Plazma), neveřejné jevištní značky (<em>Marks</em>), <strong>60fps přehrávání MP4 / 4K UHD / HEVC</strong> a <strong>živý Crossfade i pro všechny kamery</strong> až do jejich zmizení.</p>
     </td>
     <td width="50%" valign="top">

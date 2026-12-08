@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/hero_panel_en_v5.png" alt="SIMapp Studio Suite — Theater Show Control, 60fps Live Media Server, Dark & Light Modes & Codebase Languages" width="100%">
+<img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/hero_panel_en_v6.png" alt="SIMapp Studio Suite — Theater Show Control, 60fps Live Media Server, Dark & Light Modes & Codebase Languages" width="100%">
 
 <br><br>
 
@@ -77,7 +77,7 @@
   <tr>
     <td width="50%" valign="top">
       <h4>3. GPU Editor, Warp Mesh &amp; Live FX Canvas</h4>
-      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/editor.png" alt="SIMapp Editor Canvas" width="100%">
+      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/editor_mapping.png" alt="SIMapp Editor Canvas" width="100%">
       <p>49-point non-linear surface warping, shape masking &amp; cutouts, animated fluid FX (Lava, Blood, Smoke, Water, Plasma), private backstage Stage Marks, <strong>60 fps MP4/4K/HEVC</strong> playback, and <strong>live camera crossfades</strong> across sheets.</p>
     </td>
     <td width="50%" valign="top">
