@@ -202,7 +202,7 @@
 <a id="cesky"></a>
 # Česky — SIMapp Studio Suite
 
-**SIMapp** je komplexní systém pro **řízení divadelních představení, 60fps live media server a správu provozu divadla** od autora **Michaela Šimandla**. Spojuje projekci a videomapping, ovládání světelných a zvukových pultů, 64padový MIDI sampler, bezdrátové kamery (GoPro, Wi-Fi/RTSP, mobilní WebRTC), dvoujazyčné titulky, automatizaci Cue i správu fermanu, inscenací a inventáře v jedné desktopové aplikaci s mobilní aplikací pro Android a iPad.
+**SIMapp** je komplexní systém pro **řízení divadelních představení, 60fps live media server a správu provozu divadla** od autora **Michaela Simandla**. Spojuje projekci a videomapping, ovládání světelných a zvukových pultů, 64padový MIDI sampler, bezdrátové kamery (GoPro, Wi-Fi/RTSP, mobilní WebRTC), dvoujazyčné titulky, automatizaci Cue i správu fermanu, inscenací a inventáře v jedné desktopové aplikaci s mobilní aplikací pro Android a iPad.
 
 ### Infografika nejnovější verze (Co je nového)
 
@@ -300,5 +300,5 @@
 <br>
 
 <div align="center">
-  <sub><strong>SIMapp Studio Suite</strong> &bull; Developed by <strong>Michael Šimandl</strong> &bull; Public Releases Feed: <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases">github.com/michaelsimandl-cell/SIMapp-releases</a></sub>
+  <sub><strong>SIMapp Studio Suite</strong> &bull; Developed by <strong>Michael Simandl</strong> &bull; Public Releases Feed: <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases">github.com/michaelsimandl-cell/SIMapp-releases</a></sub>
 </div>
