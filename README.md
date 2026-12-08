@@ -1,61 +1,24 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/hero_banner.png" alt="SIMapp Studio Suite — Theater Show Control & 60fps Live Media Server" width="100%">
+<img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/hero_banner.png?v=3" alt="SIMapp Studio Suite — Theater Show Control, 60fps Live Media Server & Codebase Languages" width="100%">
 
 <br><br>
 
 <p>
-  <a href="https://github.com/michaelsimandl-cell/SIMapp-releases#readme">
-    <img src="https://img.shields.io/badge/Language-English%20(Active)-38bdf8?style=for-the-badge" alt="English (Active)">
-  </a>
-  &nbsp;
-  <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/blob/main/README.cs.md">
-    <img src="https://img.shields.io/badge/Jazyk-%C4%8Ce%C5%A1tina-1e293b?style=for-the-badge" alt="Čeština">
-  </a>
+  <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest"><img src="https://img.shields.io/github/v/release/michaelsimandl-cell/SIMapp-releases?style=for-the-badge&color=38bdf8&label=Release" alt="Latest Release"></a>
+  <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases"><img src="https://img.shields.io/github/downloads/michaelsimandl-cell/SIMapp-releases/total?style=for-the-badge&color=10b981&label=Downloads" alt="Total Downloads"></a>
+  <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest/download/SIMapp.Setup.exe"><img src="https://img.shields.io/badge/Windows-.exe-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows Installer"></a>
+  <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest/download/SIMapp-Remote.apk"><img src="https://img.shields.io/badge/Android-.apk-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Download Android APK"></a>
 </p>
 
 <p>
-  <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest">
-    <img src="https://img.shields.io/github/v/release/michaelsimandl-cell/SIMapp-releases?style=for-the-badge&color=38bdf8&label=Latest%20Release" alt="Latest Release">
-  </a>
-  <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases">
-    <img src="https://img.shields.io/github/downloads/michaelsimandl-cell/SIMapp-releases/total?style=for-the-badge&color=10b981&label=Total%20Downloads" alt="Total Downloads">
-  </a>
-  <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest/download/SIMapp.Setup.exe">
-    <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10/11 x64">
-  </a>
-  <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest/download/SIMapp-Remote.apk">
-    <img src="https://img.shields.io/badge/Android-SIMapp%20Remote%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Android APK">
-  </a>
-  <a href="#downloads">
-    <img src="https://img.shields.io/badge/iPad%20%2F%20Web-PWA%20Remote-6366f1?style=for-the-badge&logo=safari&logoColor=white" alt="iPad PWA Remote">
-  </a>
-</p>
-
-<p>
-  <strong>Built With &amp; Core Tech Stack:</strong><br>
-  <img src="https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Electron-v43-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron">
-  <img src="https://img.shields.io/badge/Node.js-Backend%20Bridges-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/HTML5%20%26%20CSS3-UI%20Architecture-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5 & CSS3">
-  <img src="https://img.shields.io/badge/PixiJS%20%2F%20WebGL-60fps%20GPU%20Canvas-E91E63?style=flat-square" alt="PixiJS WebGL">
-  <img src="https://img.shields.io/badge/D3D12%20%26%20WebCodecs-H.264%20%2F%20HEVC-0ea5e9?style=flat-square" alt="D3D12 & WebCodecs">
-  <img src="https://img.shields.io/badge/WebRTC-10Mbps%20%2B%20Opus%2010ms-10b981?style=flat-square&logo=webrtc&logoColor=white" alt="WebRTC">
-  <img src="https://img.shields.io/badge/Capacitor-Android%20Mobile%20App-119EFF?style=flat-square&logo=capacitor&logoColor=white" alt="Capacitor">
-  <img src="https://img.shields.io/badge/Protocols-DMX%20%E2%80%A2%20Art--Net%20%E2%80%A2%20OSC%20%E2%80%A2%20MIDI%20%E2%80%A2%20RTSP-8b5cf6?style=flat-square" alt="Stage Protocols">
-</p>
-
-<p>
-  <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/languages_bar_en.png" alt="SIMapp Codebase Languages (60.0% JavaScript, 32.1% HTML, 6.6% CSS)" width="840">
-</p>
-
-<p>
-  <a href="#downloads"><strong>Direct Downloads</strong></a> &nbsp;&bull;&nbsp;
-  <a href="#whats-new"><strong>What's New</strong></a> &nbsp;&bull;&nbsp;
-  <a href="#screenshots"><strong>Modules &amp; UI Tour</strong></a> &nbsp;&bull;&nbsp;
-  <a href="#ports"><strong>Consoles &amp; Ports</strong></a> &nbsp;&bull;&nbsp;
-  <a href="#formats"><strong>File Formats</strong></a> &nbsp;&bull;&nbsp;
-  <a href="#tech-stack"><strong>Languages &amp; Tech Stack</strong></a>
+  <strong>English</strong> &bull; <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/blob/main/README.cs.md"><strong>Čeština</strong></a>
+  &nbsp;&nbsp;&bull;&nbsp;&nbsp;
+  <a href="#downloads">Downloads</a> &bull;
+  <a href="#whats-new">What's New</a> &bull;
+  <a href="#screenshots">Modules</a> &bull;
+  <a href="#ports">Ports</a> &bull;
+  <a href="#formats">Formats</a>
 </p>
 
 </div>
@@ -83,9 +46,7 @@
 ### Latest Release Infographic (What's New)
 
 <div align="center">
-  <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest">
-    <img src="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest/download/release_whats_new_en.png" alt="SIMapp Latest Release What's New Infographic" width="100%">
-  </a>
+  <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest"><img src="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest/download/release_whats_new_en.png" alt="SIMapp Latest Release What's New Infographic" width="100%"></a>
 </div>
 
 ---
