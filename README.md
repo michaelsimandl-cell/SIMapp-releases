@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/hero_panel_en_v1.0.32.png" alt="SIMapp Studio Suite — Theater Show Control, 60fps Live Media Server, Dark & Light Modes & Codebase Languages" width="100%">
+<img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/hero_panel_en_v1.0.0.png" alt="SIMapp Studio Suite — Theater Show Control, 60fps Live Media Server, Dark & Light Modes & Codebase Languages" width="100%">
 
 
 <p>
@@ -167,7 +167,7 @@
 
 | Layer | Languages &amp; Core APIs |
 | :--- | :--- |
-| **Codebase Distribution** | **JavaScript (60.0%)**, **HTML (32.1%)**, **CSS (6.6%)**, **Java (0.5%)**, **Python (0.4%)**, **PowerShell / NSIS / Batch (0.4%)** |
+| **Codebase Distribution** | **JavaScript (64.3%)**, **HTML (26.6%)**, **CSS (8.3%)**, **Java (0.5%)**, **PowerShell / NSIS (0.3%)** |
 | **Desktop Shell &amp; Packaging** | Electron 43, Node.js, `electron-builder` (NSIS Windows x64), `electron-updater` (GitHub auto-update) |
 | **Frontend &amp; Stage Rendering** | Vanilla JavaScript (ES6+), HTML5, CSS3, PixiJS WebGL (`AlphaFilter`, 49-pt mesh warp), GPU `D3D12VideoDecoder` + `ANGLE D3D11` |
 | **Real-Time Media &amp; Audio** | WebCodecs `VideoDecoder` (H.264/HEVC), `requestVideoFrameCallback`, WebRTC (`10 Mbps` SDP, `10 ms` Opus), WebAudio API |
