@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/hero_panel_en_v1.0.0b.png" alt="SIMapp Studio Suite — Theater Show Control, 60fps Live Media Server, Dark & Light Modes & Codebase Languages" width="100%">
+<img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/hero_panel_en_v1.0.0c.png" alt="SIMapp Studio Suite — Theater Show Control, 60fps Live Media Server, Dark & Light Modes & Codebase Languages" width="100%">
 
 
 <p>
@@ -293,15 +293,15 @@ Shared seamlessly between `Camera Mode` (`1&times;1` to `2&times;2` `1920&times;
 
 | Layer | Languages &amp; Core APIs |
 | :--- | :--- |
-| **Codebase Distribution** | **JavaScript (64.5%)**, **HTML (26.2%)**, **CSS (8.2%)**, **Java (0.8%)**, **PowerShell / NSIS (0.3%)** *(11.5 MB source repository)* |
+| **Codebase Distribution** | **JavaScript (64.6%)**, **HTML (26.2%)**, **CSS (8.1%)**, **Java (0.9%)**, **PowerShell / NSIS (0.3%)** *(11.7 MB source repository)* |
 | **Desktop Shell &amp; Packaging** | Electron 43, Node.js, Express 5, `electron-builder` (NSIS Windows x64), `electron-updater` (GitHub releases feed) |
 | **Stage Rendering &amp; Video** | Vanilla ES6+ JavaScript, HTML5, CSS3, PixiJS WebGL (`AlphaMaskMeshMaterial`, 49-pt warp meshes, GLSL filters), `D3D12VideoDecoder` + WebCodecs + `requestVideoFrameCallback` |
 | **Live Media &amp; Hardware Bridges** | Raw Node `dgram`/`net`/`ws` sockets (`MpegTsDemuxer`, `RtspStreamClient`, `RtmpIngestServer`, `DirectConsoleUdpBridge`), WebRTC + WebAudio (`10 ms` Opus), Web MIDI, Web Bluetooth |
 | **Mobile Companion** | Capacitor 7 (native Java Android `.apk`) + Progressive Web App (`sw.js`, iPad/iOS &amp; mobile browser shell) |
 
 ### Changelog &amp; License
-- **`v1.0.0` (Current Milestone):** Unified desktop + Android APK versioning baseline; Lighting Console Direct LAN &amp; Behringer X32 Direct OSC fixes (`SOLO`, `MuteGrp`, 3-digit `Headamp`, `/meters` VU, Wi-Fi LAN socket binding &amp; `262 KB` UDP buffer); separated cyan Channels vs red Playbacks; Cue Engine clean cues, MIDI Pad `1/2` + fades, Subtitle ID linking; Editor isolated per-layer Presenter mute, overwrite layer rename, `0.1x–4.0x` + reverse playback, `85ms` single-step `ArrowUp`/`ArrowDown`, and VSync ticker Crossfade (`<= 110ms` video pre-roll). Full notes in [**Releases**](https://github.com/michaelsimandl-cell/SIMapp-releases/releases).
-- **License / Source Availability:** **SIMapp Studio Suite** and **SIMapp Remote** are proprietary software developed by **Michael Simandl** (**All Rights Reserved**). Source code is kept private (`michaelsimandl-cell/SIMapp`); compiled installers are provided here for evaluation and live theater production use.
+- **`v1.0.0` (Current Milestone):** Unified desktop + Android APK versioning baseline; Lighting Console Direct LAN &amp; Behringer X32 Direct OSC fixes (`SOLO`, `MuteGrp`, 3-digit `Headamp`, `/meters` VU, Wi-Fi LAN socket binding &amp; `262 KB` UDP buffer); separated cyan Channels vs red Playbacks; Cue Engine clean cues, MIDI Pad `1/2` + fades, Subtitle ID linking; scrollable 13+ tab Ferman Google Sheets dropdown; Editor isolated per-layer Presenter mute, overwrite layer rename, `0.1x–4.0x` + reverse playback, `85ms` single-step `ArrowUp`/`ArrowDown`, VSync ticker Crossfade (`<= 110ms` video pre-roll); and Ed25519 Cloudflare remote policy, Trial mode, &amp; mandatory update readiness. Full notes in [**Releases**](https://github.com/michaelsimandl-cell/SIMapp-releases/releases).
+- **License / Public Preview &amp; Trial Terms:** **SIMapp Studio Suite** and **SIMapp Remote** are proprietary software developed by **Michael Simandl** (**All Rights Reserved**). Source code is kept private (`michaelsimandl-cell/SIMapp`). Public installers published here are **Trial-Ready Preview builds** (`mode: free-testing` during open evaluation): the Author may remotely enable commercial license activation (`mode: licensed`) or enforce a mandatory minimum version (`minPcVersion` / `minAndroidVersion`). When licensed mode is active without a verified key or `.simlic` certificate (or after 21 days offline preview expiry), desktop **Trial Mode** launches with a clean empty session, disables persistent show/PDF/export saves, and displays a Presenter watermark (disclosed in both installer EULA and `Settings -> About & Info`).
 
 <br>
 

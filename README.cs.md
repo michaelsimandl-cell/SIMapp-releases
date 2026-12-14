@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/hero_panel_cs_v1.0.0b.png" alt="SIMapp Studio Suite — Řízení divadelních představení, 60fps live media server, tmavý i světlý režim a kódovací jazyky" width="100%">
+<img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/hero_panel_cs_v1.0.0c.png" alt="SIMapp Studio Suite — Řízení divadelních představení, 60fps live media server, tmavý i světlý režim a kódovací jazyky" width="100%">
 
 
 <p>
@@ -293,15 +293,15 @@ Dostupný v modulu `Kamery` (`1&times;1` až `2&times;2` mřížka `1920&times;1
 
 | Oblast aplikace | Kódovací jazyky a klíčové technologie |
 | :--- | :--- |
-| **Zastoupení kódovacích jazyků** | **JavaScript (64,5 %)**, **HTML (26,2 %)**, **CSS (8,2 %)**, **Java (0,8 %)**, **PowerShell / NSIS (0,3 %)** *(zdrojový repozitář 11,5 MB)* |
+| **Zastoupení kódovacích jazyků** | **JavaScript (64,6 %)**, **HTML (26,2 %)**, **CSS (8,1 %)**, **Java (0,9 %)**, **PowerShell / NSIS (0,3 %)** *(zdrojový repozitář 11,7 MB)* |
 | **Desktop aplikace** | **JavaScript (ES6+)**, **Electron 43**, **Express 5**, **HTML5**, **CSS3**, `electron-builder` (NSIS instalátor), `electron-updater` |
 | **Grafika &amp; video engine** | **PixiJS / WebGL** (`AlphaMaskMeshMaterial`, 49bodová warp síť, GLSL filtry), **`D3D12VideoDecoder`**, **WebCodecs (`VideoDecoder`)**, `requestVideoFrameCallback`, dvojitě bufferovaný Presenter |
 | **Síť, kamery &amp; pulty** | **Node.js** (`dgram`, `net`, `ws`, vlastní `MpegTsDemuxer`, `RtspStreamClient`, `RtmpIngestServer`), **Lighting Console TCP/OSC**, **OSC**, **Art-Net DMX**, **BLE**, **WebRTC + WebAudio (`10 ms` Opus)**, **Web MIDI** |
 | **Mobilní aplikace** | **Capacitor 7** (nativní Java Android `.apk` s `DirectConsoleUdpBridge`), **PWA** (`sw.js`, iPad/iOS a mobilní prohlížeč) |
 
 ### Přehled verzí a licence
-- **`v1.0.0` (Aktuální milník):** Sjednocené číslování desktopu i Android APK; opravy přímého ovládání Lighting Console a Behringer X32 Direct (`SOLO`, `MuteGrp`, 3místný `Headamp`, `/meters` VU, vazba Wi-Fi LAN a `262 KB` UDP buffer); barevné oddělení Channels (modrá) a Playbacks (rudá); čistá Cue bez předvyplněných akcí, MIDI Pady `1/2` + fade a vazba titulků přes ID; v Editoru izolované ztlumení jen skrytého média, přepis názvu dvojklikem, rychlost videa `0.1x–4.0x` + zpětný chod, `85ms` jednokrokové `Šipky nahoru/dolů` a VSync ticker Crossfade (`<= 110ms` video pre-roll). Kompletní seznam vydání v [**Releases**](https://github.com/michaelsimandl-cell/SIMapp-releases/releases).
-- **Licence a dostupnost zdrojového kódu:** **SIMapp Studio Suite** a **SIMapp Remote** jsou proprietární software autora **Michaela Simandla** (**všechna práva vyhrazena**). Zdrojový kód je spravován soukromě (`michaelsimandl-cell/SIMapp`); tento repozitář zpřístupňuje zkompilované instalátory pro divadelní provoz a testování.
+- **`v1.0.0` (Aktuální milník):** Sjednocené číslování desktopu i Android APK; opravy přímého ovládání Lighting Console a Behringer X32 Direct (`SOLO`, `MuteGrp`, 3místný `Headamp`, `/meters` VU, vazba Wi-Fi LAN a `262 KB` UDP buffer); barevné oddělení Channels (modrá) a Playbacks (rudá); čistá Cue bez předvyplněných akcí, MIDI Pady `1/2` + fade a vazba titulků přes ID; plynule rolovací seznam 13+ listů Google Sheets ve Fermanu; v Editoru izolované ztlumení jen skrytého média, přepis názvu dvojklikem, rychlost videa `0.1x–4.0x` + zpětný chod, `85ms` jednokrokové `Šipky nahoru/dolů`, VSync ticker Crossfade (`<= 110ms` video pre-roll) a vzdálená cloudová pojistka Ed25519 (režim Trial &amp; povinné aktualizace). Kompletní seznam vydání v [**Releases**](https://github.com/michaelsimandl-cell/SIMapp-releases/releases).
+- **Licence a podmínky veřejné preview edice (Trial):** **SIMapp Studio Suite** a **SIMapp Remote** jsou proprietární software autora **Michaela Simandla** (**všechna práva vyhrazena**). Zdrojový kód je spravován soukromě (`michaelsimandl-cell/SIMapp`). Veřejný instalátor distribuovaný zde je **Preview / Trial-Ready edice** (`free-testing` během otevřeného testování): autor může vzdáleně přepnout na placenou licenci nebo vyžádat povinnou aktualizaci (`minPcVersion` / `minAndroidVersion`). Bez aktivního klíče či `.simlic` souboru po spuštění placeného režimu (nebo po 21 dnech offline lhůty) poběží desktop v **režimu Trial** (prázdný start show, zákaz ukládání a exportů, vodoznak v Presenteru), jak je uvedeno v EULA při instalaci i v `Nastavení -> Informace`.
 
 <br>
 
