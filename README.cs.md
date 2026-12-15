@@ -291,6 +291,13 @@ Dostupný v modulu `Kamery` (`1&times;1` až `2&times;2` mřížka `1920&times;1
 <a id="pozadavky-limity"></a>
 ## Systémové požadavky, ověřený hardware a známá omezení
 
+<div align="center">
+  <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/info_system_requirements_cs.png" alt="Systémové požadavky, ověřený hardware a známá omezení SIMapp" width="100%">
+</div>
+
+<details>
+<summary>Podrobná textová tabulka požadavků (Desktop, Síť, Mobil &amp; Známá omezení)</summary>
+
 ### Požadavky na stolní PC / notebook (Windows `x64`)
 
 > **K uvedeným požadavkům:** Parametry vycházejí přímo z architektury SIMapp v kódu (**Electron `43.1.0`** + Chromium GPU, `--max-old-space-size=2048` limit V8 haldy, `4` vlákna dekódování videa, `512 MB + 512 MB` cache disku/médií, `D3D12VideoDecoder`, WebGL 2 PixiJS mřížky, WebRTC `10 Mbps` a nahrávání `1080p60` `.webm`).
@@ -322,6 +329,8 @@ Dostupný v modulu `Kamery` (`1&times;1` až `2&times;2` mřížka `1920&times;1
 | **Živě ověřený hardware** | Světelné pulty (LAN TCP a UDP OSC), Behringer X32 (`UDP 10023` OSC a `/meters/0,2`), USB/HDMI UVC capture karty (`~30–80 ms` doložená latence zachycení), GoPro / RTSP IP kamery, Android APK i iPad Safari |
 | **Cílové parametry přenosů** | Plátno Editoru běží na nativním VSync (nebo `30 FPS` Eco režim bez živé kamery); `.webm` záznam až `1080p60` (`14 Mbps` / `256 kbps`); mobilní WebRTC `6 Mbps` (`720p60`) / `10 Mbps` (`1080p60`), mikrofon `10 ms` / `48 kHz` / `128 kbps` Opus |
 | **Známá omezení** | &bull; **Chybí syntetické benchmarky:** Výkon vícevrstvého 4K videa závisí na konkrétní GPU a HW dekodéru v počítači — v repozitáři není tabulka syntetických testů FPS.<br>&bull; **HTTP MJPEG vs NDI:** Trasa `/ndi/stream.mjpg` vysílá neautorizovaný `1280&times;720` (`30`/`60 fps`) HTTP MJPEG stream, nikoliv nativní NewTek NDI SDK.<br>&bull; **Bezpečnostní náhled kamer:** Sekce `Bezpečnost &amp; Monitor` vyžaduje pro RTSP kamery `ffmpeg` v systémové cestě `PATH` (zatímco Editor a `Kamery / Wi-Fi Cam` dekódují RTSP nativně v Node + WebCodecs).<br>&bull; **DSP jevištního mikrofonu:** Obsahuje Gain (`0–200 %`), potlačení ozvěny/šumu, VU metr a volbu výstupu (`setSinkId`), ale nemá samostatný parametrický EQ.<br>&bull; **Orientační pole v Nastavení:** Část polí v Nastavení (vlastní přepis portů, interval záloh `autosaveInterval`, počet rotujících záloh `backupCopies`) ukládá preferenční hodnoty — moduly v runtime používají vestavěné porty a `1500ms` IDB autosave + atomickou náhradu `.simapp_bak`.<br>&bull; **Rozsah inventáře:** Spravuje kategorie, stavy, počty a poznámky — neobsahuje čtečku čárových/QR kódů ani fakturaci půjčovného. |
+
+</details>
 
 ---
 

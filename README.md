@@ -291,6 +291,13 @@ Shared seamlessly between `Camera Mode` (`1&times;1` to `2&times;2` `1920&times;
 <a id="requirements-limits"></a>
 ## System Requirements, Tested Hardware &amp; Known Limitations
 
+<div align="center">
+  <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/info_system_requirements_en.png" alt="SIMapp Studio Suite — System Requirements, Tested Hardware &amp; Known Limitations" width="100%">
+</div>
+
+<details>
+<summary>Detailed Specifications Matrix (Desktop, Network, Mobile &amp; Known Limitations)</summary>
+
 ### Desktop PC Requirements (Windows `x64`)
 
 > **About These Specifications:** Desktop sizing below aligns with SIMapp's verified **Electron `43.1.0`** / Chromium GPU architecture (`--max-old-space-size=2048` V8 heap, `4` Chromium video decode threads, `512 MB + 512 MB` disk &amp; media cache, `D3D12VideoDecoder`, WebGL 2 PixiJS meshes, WebRTC `10 Mbps` ingest, and `1080p60` `.webm` encoding).
@@ -322,6 +329,8 @@ Shared seamlessly between `Camera Mode` (`1&times;1` to `2&times;2` `1920&times;
 | **Hardware Verified Live** | Hardware Lighting Consoles (Direct LAN TCP &amp; UDP OSC), Behringer X32 (`UDP 10023` OSC &amp; `/meters/0,2`), USB/HDMI UVC Capture Cards (`~30–80 ms` documented capture latency), GoPro / RTSP IP Cameras, Android APK &amp; iPad Safari |
 | **Target Stream Parameters** | Presenter Editor canvas native VSync (or `30 FPS` Eco Mode when no live camera is active); Presenter `.webm` up to `1080p60` (`14 Mbps` / `256 kbps`); Mobile WebRTC `6 Mbps` (`720p60`) / `10 Mbps` (`1080p60`), `10 ms` / `48 kHz` / `128 kbps` Opus mic |
 | **Known Limitations** | &bull; **No synthetic FPS benchmark suite:** Multi-layer 4K/60fps throughput depends on host GPU VRAM/decoder capability; no fixed machine benchmark table is published.<br>&bull; **HTTP MJPEG vs NDI:** Presenter `/ndi/stream.mjpg` delivers unauthenticated `1280&times;720` (`30`/`60 fps`) HTTP MJPEG rather than proprietary NDI SDK.<br>&bull; **Security Camera Preview:** `Security &amp; Monitor` RTSP feeds require `ffmpeg` in Windows `PATH` (whereas Editor/Camera `Wi-Fi Cam` decodes RTSP natively in Node + WebCodecs).<br>&bull; **Phone Stage Mic DSP:** Provides Gain (`0–200%`), Echo/Noise toggles, VU meter, and `setSinkId()` routing without a separate parametric EQ.<br>&bull; **Reference-Only Settings Fields:** Some `Settings` UI inputs (custom port overrides, `autosaveInterval`, `backupCopies` rotation) store preference metadata while runtime modules bind built-in ports and `1500ms` IDB autosave + single `.simapp_bak` atomic swap.<br>&bull; **Inventory Scope:** Tracks categories, quantities, show assignments, and notes — does not include barcode scanning or rental billing. |
+
+</details>
 
 ---
 
