@@ -7,6 +7,7 @@
   <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases"><img src="https://img.shields.io/badge/Edice-Ve%C5%99ejn%C3%A1%20(Trial--Ready)-3b82f6?style=for-the-badge" alt="Veřejná edice Trial-Ready"></a>
   <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest/download/SIMapp.Setup.exe"><img src="https://img.shields.io/badge/Windows-.exe-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Stáhnout Windows instalátor"></a>
   <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest/download/SIMapp-Remote.apk"><img src="https://img.shields.io/badge/Android-.apk-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Stáhnout Android APK"></a>
+  <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases"><img src="https://img.shields.io/github/downloads/michaelsimandl-cell/SIMapp-releases/total?style=for-the-badge&label=Sta%C5%BEen%C3%AD&color=8b5cf6" alt="Celkem stažení"></a>
 </p>
 
 <p>
