@@ -2,63 +2,60 @@
 
 <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/hero_panel_en_v1.0.1c.png" alt="SIMapp Studio Suite — Theater Show Control, 60fps Live Media Server, Dark & Light Modes & Codebase Languages" width="100%">
 
-
 <p>
-  <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest"><img src="https://img.shields.io/github/v/release/michaelsimandl-cell/SIMapp-releases?style=for-the-badge&color=38bdf8&label=Release" alt="Latest Release"></a>
-  <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases"><img src="https://img.shields.io/github/downloads/michaelsimandl-cell/SIMapp-releases/total?style=for-the-badge&color=10b981&label=Downloads" alt="Total Downloads"></a>
+  <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest"><img src="https://img.shields.io/badge/Version-v1.0.1-38bdf8?style=for-the-badge" alt="Latest Release"></a>
+  <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases"><img src="https://img.shields.io/badge/Edition-Trial--Ready%20Preview-3b82f6?style=for-the-badge" alt="Trial-Ready Public Preview"></a>
   <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest/download/SIMapp.Setup.exe"><img src="https://img.shields.io/badge/Windows-.exe-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows Installer"></a>
   <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest/download/SIMapp-Remote.apk"><img src="https://img.shields.io/badge/Android-.apk-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Download Android APK"></a>
 </p>
 
 <p>
-  <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/flag_en.png" alt="EN" width="20" height="13">&nbsp;<strong>English</strong> &bull; <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/blob/main/README.cs.md"><img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/flag_cs.png" alt="CS" width="20" height="13">&nbsp;<strong>Čeština</strong></a>
+  <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/flag_en.png" alt="EN" width="20" height="13">&nbsp;<strong>English</strong> &bull; <a href="README.cs.md"><img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/flag_cs.png" alt="CS" width="20" height="13">&nbsp;<strong>Čeština</strong></a>
   &nbsp;&nbsp;&bull;&nbsp;&nbsp;
   <a href="#downloads">Downloads</a> &bull;
   <a href="#whats-new">What's New</a> &bull;
   <a href="#screenshots">Modules</a> &bull;
-  <a href="#capabilities">Full Capabilities</a> &bull;
-  <a href="#ports">Ports</a> &bull;
   <a href="#formats">Formats</a> &bull;
-  <a href="#reliability-security">Reliability &amp; Security</a> &bull;
-  <a href="#requirements-limits">System Requirements</a>
+  <a href="#requirements-limits">Requirements</a> &bull;
+  <a href="#technical-docs">Technical Docs</a>
 </p>
 
 </div>
 
-> **Note:** This public repository hosts compiled **SIMapp** installers (`.exe` / `.apk`), auto-update feeds (`latest.yml`), visual release infographics, and complete product documentation. The application source code is maintained privately in `michaelsimandl-cell/SIMapp`.
+> **Public Trial-Ready Preview:** Official public Windows &amp; Android releases for **SIMapp Studio Suite**, featuring automatic GitHub updates (latest.yml) and built-in Trial/Licensing readiness.
 
 ---
 
 <a id="downloads"></a>
 ## Direct Downloads
 
-| Platform | Package | Description | Download |
+| Platform | Package | What's Inside | Download |
 | :--- | :--- | :--- | :--- |
-| **Windows 10 / 11 (x64)** | `SIMapp.Setup.exe` (`~125 MB`) | Full Desktop Suite (per-machine NSIS installer, EN/CS setup, auto-updater, firewall rules, optional VB-Cable) | [**Download Latest `.exe`**](https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest/download/SIMapp.Setup.exe) |
-| **Android (6.0+ / API 23–35)** | `SIMapp-Remote.apk` (`~4 MB`) | Native Capacitor 7 Remote, Standalone Direct Consoles, USB-C UVC / WebRTC Cam &amp; Stage Mic | [**Download Latest `.apk`**](https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest/download/SIMapp-Remote.apk) |
-| **iPad / iOS / Any Browser** | Built-in LAN Web App + PWA | Open `http://<PC-IP>:3000` (or HTTPS `:3001` for camera/mic) directly from SIMapp | [**Browse All Releases**](https://github.com/michaelsimandl-cell/SIMapp-releases/releases) |
+| **Windows 10 / 11 (x64)** | `SIMapp.Setup.exe` (`~125 MB`) | Complete desktop studio suite with EN/CS installer, automatic firewall setup, and optional virtual audio routing | [**Download Latest `.exe`**](https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest/download/SIMapp.Setup.exe) |
+| **Android (6.0+)** | `SIMapp-Remote.apk` (`~4 MB`) | Native mobile companion for Cue control, standalone console mixing without a PC, wireless camera, and stage mic | [**Download Latest `.apk`**](https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest/download/SIMapp-Remote.apk) |
+| **iPad / iOS / Browser** | Built-in Web App | Open `http://<PC-IP>:3000` straight from your tablet or phone browser — no app store needed | [**Browse All Releases**](https://github.com/michaelsimandl-cell/SIMapp-releases/releases) |
 
 ---
 
 # SIMapp Studio Suite
 
-**SIMapp** is an all-in-one **Theater Show Control, Live Media Server &amp; Production Management System** developed by **Michael Simandl**. It unites GPU-accelerated projection mapping, hardware lighting desks and smart fixtures, digital audio consoles, a 64-pad MIDI sampler, multi-source live cameras (USB/HDMI, RTSP/Wi-Fi, GoPro, WebRTC Mobile), bilingual stage subtitles, a 16-task cue automation engine, production scheduling, show dossiers, crew directory, equipment inventory, and a built-in IMAP/SMTP e-mail client inside a clean flat Dark/Light studio interface — paired with native Android and iPad mobile control.
+**SIMapp** is an all-in-one **Theater Show Control, Live Media Server &amp; Production Hub** built by **Michael Simandl** for real live stages. Instead of juggling five separate programs in the booth, SIMapp brings projection mapping, lighting consoles, digital audio mixers, a 64-pad sound sampler, live cameras, stage subtitles, cue automation, and your entire theater schedule together into one clean Dark &amp; Light workspace — with your phone or iPad right alongside you.
 
 <a id="whats-new"></a>
-### Latest Release Infographic (What's New)
+### What's New in the Latest Release
 
 <div align="center">
-  <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest"><img src="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest/download/release_whats_new_en.png" alt="SIMapp Latest Release What's New Infographic" width="100%"></a>
+  <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest"><img src="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/download/v1.0.1/release_whats_new_en.png" alt="SIMapp Latest Release What's New Infographic" width="100%"></a>
 </div>
 
 ---
 
 <a id="screenshots"></a>
-## Core Modules &amp; Live UI Showcase
+## Explore the Workspace
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/info_show_audit.png?v=2" alt="SIMapp Operational Architecture" width="100%">
-  <br><sub><strong>SIMapp Operational Architecture:</strong> Presenter display pipeline, console sync, IMAP/SMTP theater e-mail, and Mobile/LAN ecosystem.</sub>
+  <br><sub><strong>How everything connects:</strong> Stage projection, hardware consoles, theater email, and your mobile devices working in sync.</sub>
 </div>
 
 <br>
@@ -66,86 +63,163 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>1. My Theater Cockpit &amp; Flat Program Control</h4>
+      <h4>1. My Theater Cockpit &amp; Program Control</h4>
       <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/theater_v101.png" alt="My Theater Cockpit & Flat Program Control" width="100%">
-      <p>Single-screen live show hub with parallel auto-connect to saved lighting &amp; audio desks, flat <strong>Program Control</strong> (<code>CUR / NEXT</code> cue readout, <code>GO [SPACE]</code>, Spacebar guard, Confidence monitor &amp; Cue List), foyer countdown, act stopwatch, Todo checklist, Gmail IMAP inbox, QR mobile pairing, and <strong>top 5 upcoming Schedule events</strong>.</p>
+      <p>Your live show home screen. Automatically connects to your theater's lighting and audio desks, keeps your <strong>Current &amp; Next Cue</strong> one click away with <code>GO [SPACE]</code>, tracks foyer countdowns and act times, and displays your inbox, checklist, and upcoming schedule.</p>
     </td>
     <td width="50%" valign="top">
-      <h4>2. Tech Room &amp; Hardware Presets</h4>
+      <h4>2. Tech Room &amp; Console Quick-Start</h4>
       <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/launcher.png" alt="Tech Room Hardware Launcher" width="100%">
-      <p>Unified launcher across all <strong>11 technical control modules</strong> (Cue, Editor, Lighting, Audio, MIDI, Subtitles, Cam, Screen Share, Smart Lights, Output, Security) plus direct primary desk selection across lighting and audio consoles.</p>
+      <p>Jump straight into any of SIMapp's <strong>11 live technical modules</strong> — from Cue and Video Mapping to Lighting, Audio, MIDI, Subtitles, and Cameras — or pick your venue's default lighting and sound consoles in seconds.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>3. GPU Editor, Warp Mesh &amp; Live FX Canvas</h4>
+      <h4>3. GPU Editor, Projection Mapping &amp; Live FX</h4>
       <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/editor_mapping.png" alt="SIMapp Editor Canvas" width="100%">
-      <p>49-point non-linear surface warping, shape booleans &amp; alpha silhouette masking, 13 drawing brushes, 6 fluid FX, private backstage Stage Marks, isolated per-layer Presenter mute, <code>0.1x–4.0x</code> + reverse video playback, and synchronized WebGL ticker crossfades.</p>
+      <p>Shape video, images, text, and live cameras onto any stage surface using smooth warp grids, custom masks, drawing brushes, and fluid effects. Keep private backstage <em>Marks</em> hidden from the audience, adjust playback speed or reverse video, and crossfade smoothly between scenes.</p>
     </td>
     <td width="50%" valign="top">
-      <h4>4. Output Calibration, Stage Presenter &amp; HTTP MJPEG</h4>
+      <h4>4. Output Calibration, Stage Presenter &amp; Streaming</h4>
       <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/output_v101.png" alt="SIMapp Output Calibration & Homography" width="100%">
-      <p>4&times;4 <code>matrix3d</code> 8-point Corner Pin homography (<code>0.1%</code> precision), soft-edge multi-projector feathering, black-lift &amp; color tuning, alignment grids, dedicated double-buffered <strong>Stage Presenter</strong> window (<code>Blackout (B)</code> / <code>Freeze (F)</code>), <code>1280&times;720</code> HTTP MJPEG stream, and <code>1080p60</code> <code>.webm</code> show recording.</p>
+      <p>Align projectors quickly with corner-pin calibration, soft-edge blending for multi-projector setups, and color tuning. Send a distraction-free fullscreen image to the stage with instant <strong>Blackout</strong> and <strong>Freeze</strong>, stream live to OBS/vMix over LAN, or record the show.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>5. Camera Studio &amp; GoPro / Wi-Fi / Remote Picker</h4>
+      <h4>5. Camera Studio (USB, Wi-Fi, GoPro &amp; Phone)</h4>
       <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/camera.png" alt="Camera Studio" width="100%">
-      <p>Unified 4-tab picker (<strong>Cam</strong>, <strong>Wi-Fi Cam</strong>, <strong>GoPro</strong>, <strong>Remote Cam</strong>) shared between Editor &amp; Camera Tab: HDMI/UVC capture (<code>~30–80 ms</code>), pure-Node RTSP H.264/HEVC/MJPEG + ONVIF, Open GoPro USB-C/Wi-Fi/RTMP/BLE, and <code>6–10 Mbps</code> WebRTC.</p>
+      <p>Bring any camera straight onto the stage or into a multi-view monitor: HDMI/USB capture cards, wireless IP/RTSP cameras, direct GoPro feeds (over USB-C, Wi-Fi, or Bluetooth wake), or your phone's camera streaming live over Wi-Fi.</p>
     </td>
     <td width="50%" valign="top">
-      <h4>6. Lighting Consoles, Show Converter &amp; Art-Net DMX</h4>
+      <h4>6. Lighting Consoles &amp; Show Converter</h4>
       <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/lights_ma3_v101.png" alt="MA Lighting grandMA3 Workspace in SIMapp" width="100%">
-      <p>Dedicated flat workspaces for <strong>grandMA3</strong> (OSC/Lua + Web Remote), <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/lights_ma2.png"><strong>grandMA2</strong></a> (Telnet 30000), <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/lights_eos.png"><strong>ETC Eos</strong></a> (TCP 3032 SLIP + Direct Selects), <strong>Generic Console</strong> (<code>127.0.0.1:8000</code> clean default), Art-Net DMX (<code>UDP 6454</code>), and 3-step <strong>Show Converter</strong> (MVR, GDTF, ASCII, Eos CSV, MA XML).</p>
+      <p>Control your lighting desk from a tailored interface for <strong>grandMA3</strong>, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/lights_ma2.png"><strong>grandMA2</strong></a>, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/lights_eos.png"><strong>ETC Eos</strong></a>, or <strong>Generic OSC</strong> — with Art-Net DMX and a built-in <strong>Show Converter</strong> to move lighting cues and patches between different console brands.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>7. Audio Consoles (X32 / M32 / X-Air / WING / A&amp;H / DiGiCo)</h4>
+      <h4>7. Digital Audio Consoles</h4>
       <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/audio_v101.png" alt="Behringer X32 / M32 Flat Workspace in SIMapp" width="100%">
-      <p>Dedicated flat workspaces for <strong>X32/M32</strong>, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/audio_xair.png"><strong>X-Air</strong></a>, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/audio_wing.png"><strong>WING</strong></a>, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/audio_ah.png"><strong>Allen &amp; Heath SQ/Avantis</strong></a>, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/audio_digico.png"><strong>DiGiCo SD/Quantum</strong></a>, and Generic OSC; non-destructive read-only connect, SOF, Mute Groups, Headamp, 4-band PEQ, Gate/Comp, 64-bar RTA, and Stage Mic (<code>10 ms</code> Opus).</p>
+      <p>Hardware-authentic mixing workspaces for <strong>Behringer X32 / M32</strong>, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/audio_xair.png"><strong>X-Air</strong></a>, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/audio_wing.png"><strong>WING</strong></a>, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/audio_ah.png"><strong>Allen &amp; Heath SQ / Avantis</strong></a>, and <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/audio_digico.png"><strong>DiGiCo SD / Quantum</strong></a> — connects safely without overwriting your live desk, with EQ, dynamics, Sends on Fader, and live meters.</p>
     </td>
     <td width="50%" valign="top">
       <h4>8. 64-Pad MIDI Sampler &amp; Stage Subtitles</h4>
       <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/midi.png" alt="64-Pad MIDI Sampler" width="100%">
-      <p>8&times;8 pad matrix across 8 polyphonic columns with 16 Master DSP FX, BPM Quantize, sine/cosine fades, and Akai APC Mini Web MIDI LED mapping. <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/subtitles.png">Stage Subtitles</a> supports <code>.csv</code>/<code>.srt</code> bilingual lines, ID-linked Cues, and 2-Step Blank Mode.</p>
+      <p>Fire sound cues, stems, and live audio effects from an 8&times;8 pad board with automatic fade curves and plug-and-play MIDI controller support. Pair it with <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/subtitles.png">Stage Subtitles</a> for crisp bilingual surtitles timed to your cue list.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4>9. Schedule (Call Sheet), Shows, Team &amp; Inventory</h4>
       <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/ferman.png?v=2" alt="Schedule Call Sheet" width="100%">
-      <p>Offline Cards/Calendar + multi-tab Google Sheets sync with cast, crew, venue &amp; gear conflict detection, linked <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/shows.png?v=2">Shows dossiers &amp; Script Reader</a>, Crew directory, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/inventory.png?v=2">8-category Inventory</a>, and A4 PDF/SMTP dispatch.</p>
+      <p>Keep rehearsals and performances organized with an offline calendar &amp; Google Sheets sync that spots cast, crew, venue, and gear conflicts automatically — alongside <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/shows.png?v=2">Show dossiers &amp; Script Reader</a>, team contacts, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/inventory.png?v=2">Inventory tracking</a>, and A4 PDF email dispatch.</p>
     </td>
     <td width="50%" valign="top">
-      <h4>10. Connections, Android APK &amp; iPad Remote</h4>
+      <h4>10. Mobile Remote (Android APK &amp; iPad)</h4>
       <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/info_remote_ecosystem.png?v=2" alt="SIMapp Mobile & Multi-PC Ecosystem" width="100%">
-      <p>QR &amp; 6-digit PIN pairing, Saved Connections health probing, <strong>Standalone Direct Console mode without PC on Android APK</strong> (Direct Lighting LAN, X32/M32, X-Air, WING &amp; ETC Eos), WebRTC camera + Stage Mic, and 7-module Multi-PC Sync (<a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/connections.png">Connections view</a>).</p>
+      <p>Pair phones or tablets in seconds with a QR code or PIN. Fire cues from backstage, mix X32/X-Air/WING/Eos or Lighting desks <strong>directly from the Android app even without a PC</strong>, stream a phone camera or stage mic, and sync multiple SIMapp computers on the network (<a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/connections.png">Connections view</a>).</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4>11. Smart Lights, Astera CRMX &amp; Stage Props</h4>
       <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/smartlights.png" alt="Smart Lights, Astera & Relay Guard" width="100%">
-      <p>8 unified stage &amp; atmospheric protocols: <strong>WLED</strong> (DDP <code>4048</code>), <strong>Astera CRMX</strong> (Art-Net <code>6454</code> + CCT &amp; battery monitoring), <strong>sACN E1.31</strong> (<code>5568</code>), <strong>Shelly</strong> (230V Hazer Guard), Philips Hue, TP-Link Tapo, Tuya Cloud, Generic HTTP, plus Mobile Stage Prop cues.</p>
+      <p>Control wireless Astera tubes, WLED pixel strips, sACN fixtures, smart bulbs, and stage power relays from one screen — complete with battery monitoring and a built-in Hazer Guard that keeps smoke machines safe from accidental dimming.</p>
     </td>
     <td width="50%" valign="top">
-      <h4>12. Flat Settings, Keyboard Shortcuts &amp; Quick Exit Save</h4>
+      <h4>12. Clean Settings, Shortcuts &amp; Built-In Guide</h4>
       <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/settings_v101.png" alt="Flat Application Settings & Theme Controls" width="100%">
-      <p>Clean flat Studio UI across <strong>Application Settings</strong> (7 categorized pages, Dark/Light &amp; EN/CS live sync, GPU toggle, Live Show Key Lock), categorized <strong><code>Ctrl+/</code> / <code>?</code> Keyboard Shortcuts</strong> modal, centered <strong>Exit Save Project</strong> dialog, and <strong>40-chapter F1 Help Guide</strong>.</p>
+      <p>Switch seamlessly between Dark and Light themes or English and Czech at any time, look up every hotkey with <code>?</code>, protect your show when closing with one-click <strong>Save Project</strong>, and browse an interactive <strong>40-chapter Help Guide (<code>F1</code>)</strong>.</p>
     </td>
   </tr>
 </table>
 
 ---
 
+<a id="formats"></a>
+## Portable Show Files
+
+Every part of your production saves cleanly into portable files you can back up, share between booths, or open on another computer.
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/icons_lineup_en.png" alt="SIMapp Registered Document Types" width="760">
+</div>
+
+<details>
+<summary>File Formats &amp; Project Archive Structure (<code>.simapp</code>, <code>.paint</code>, <code>.midiset</code>, <code>.zos</code>, <code>.simcue.json</code>, <code>.csv</code>/<code>.srt</code>)</summary>
+
+| Extension | Description | Usage |
+| :--- | :--- | :--- |
+| **`.simapp`** | Uncompressed `STORE` ZIP bundle (`paints.json`, `media/*`, `midi.json`, `midi_audio/*`, `subtitles.json`, `localstorage.json`, optional `lighting.zos`, `manifest.json`) | Topbar **Save Show / Load Show** |
+| **`.paint`** | Single portable Editor slide ZIP with layers, 49-pt warp meshes, video trims, cameras, FX &amp; stage marks | Editor &rarr; **Project Library** |
+| **`.midiset`** | Portable 64-pad sample bank ZIP (`manifest.json` + audio buffers + faders, DSP FX &amp; MIDI learn map); also imports Ableton **`.als`** | MIDI Module &rarr; **Save / Load Set** |
+| **`.zos`** | Saved lighting console state (JSON export; also detects binary lighting console showfiles) | Lighting Consoles &rarr; **Save / Load** |
+| **`.simcue.json`** | Standalone Cue List + 16-pad Cart timeline script | Cue List &rarr; **Export / Import** |
+| **`.csv` / `.srt`** | UTF-8 timed bilingual stage subtitle / surtitle scripts (plus `.txt`/`.pdf`/`.docx`/`.odt`/`.fountain`/`.rtf` in Show Script Reader) | Subtitles &rarr; **Load / Export** |
+
+</details>
+
+---
+
+<a id="requirements-limits"></a>
+## System Requirements, Tested Hardware &amp; Known Limitations
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/info_system_requirements_en.png" alt="SIMapp Studio Suite — System Requirements, Tested Hardware &amp; Known Limitations" width="100%">
+</div>
+
+<details>
+<summary>Detailed Specifications Matrix (Desktop, Network, Mobile &amp; Known Limitations)</summary>
+
+### Desktop PC Requirements (Windows `x64`)
+
+> **About These Specifications:** Desktop sizing below aligns with SIMapp's verified **Electron `43.1.0`** / Chromium GPU architecture (`--max-old-space-size=2048` V8 heap, `4` Chromium video decode threads, `512 MB + 512 MB` disk &amp; media cache, `D3D12VideoDecoder`, WebGL 2 PixiJS meshes, WebRTC `10 Mbps` ingest, and `1080p60` `.webm` encoding).
+
+| Component | Minimum (Cue, Consoles &amp; 2D Slides) | Recommended (60fps Video Mapping, Multi-Cam &amp; Recording) | Verified Runtime Notes |
+| :--- | :--- | :--- | :--- |
+| **Operating System** | **Windows 10 (64-bit `x64`)** | **Windows 10 / 11 (64-bit `x64`, up to date)** | Built strictly as Windows `x64` NSIS installer (`macOS` / `Linux` binaries not packaged); single-instance lock active |
+| **Processor (CPU)** | `4`-core `x64` CPU | **`6–8+` core modern CPU** (`Core i5/i7` 10th+ gen / `Ryzen 5/7` 5000+) | Allocates **`4` video decode threads**; headroom needed for concurrent RTSP/GoPro demux, MIDI DSP, and recording |
+| **System Memory (RAM)** | **`8 GB` RAM** | **`16 GB+` RAM** | Renderer V8 heap configured at **`2048 MB`** (`--expose-gc`) plus OS, WebGL textures, audio buffers, and video frames |
+| **Graphics (GPU &amp; Video)** | DirectX 12 &amp; WebGL 2 capable iGPU (`d3d12.dll` present) | **Dedicated GPU (`>= 4 GB VRAM`, NVIDIA GTX/RTX / AMD Radeon)** or **Intel Iris Xe / Arc** | Enables Chromium **`D3D12VideoDecoder`** + **`PlatformHEVCDecoderSupport`**; toggleable fallback in `Settings -> Appearance` |
+| **Storage Space (SSD)** | **`2 GB` free SSD** (`~450 MB` app + `1 GB` cache) | **Fast NVMe/SATA SSD** sized for show media archives | Chromium uses `512 MB` disk cache + `512 MB` media cache; `.simapp` Multi-PC Sync supports archives up to **`2 GB`** |
+| **Displays &amp; Projector** | `1280&times;720` primary operator monitor | **`1920&times;1080`+ operator screen + `1–2` Extended Desktop displays** | Separate HDMI/DisplayPort/USB-C outputs drive borderless fullscreen **Stage Presenter** and **Confidence Monitor** |
+| **Privileges &amp; Audio** | **Admin UAC** during initial install | **Admin UAC** + optional **VB-Audio Virtual Cable** | NSIS (`perMachine: true`) adds Defender firewall rules, file icons, and optional `VBCABLE_Setup_x64.exe` loopback |
+
+### Network, Peripherals &amp; Mobile Companion Requirements
+
+| Layer | Minimum / Required Configuration | Notes &amp; Code-Verified Capabilities |
+| :--- | :--- | :--- |
+| **Wired Show Network** | `100 Mbps` booth Ethernet | **`1 Gbps` wired LAN strongly recommended** between Show PC, lighting desks, digital mixers, and booth AP for low-jitter OSC, Art-Net (`6454`), sACN (`5568`), TCP bridges (`3032`/`30000`/`51325`), and multi-cam video |
+| **Wi-Fi (Mobile / GoPro)** | Same-subnet Wi-Fi with **AP / Client Isolation OFF** | Dedicated **5 GHz Wi-Fi (802.11ac / Wi-Fi 6)** recommended; Client Isolation blocks mDNS (`5353`), UDP discovery (`3000`), ONVIF (`3702`), and direct phone-to-console packets |
+| **Capture / MIDI / BLE / FFmpeg** | Optional based on workflow | Class-compliant **USB 3.0 UVC / HDMI** cards (`~30–80 ms`), **USB MIDI** (Akai APC Mini auto-map), **Bluetooth LE** (`enable-web-bluetooth` for GoPro wake), optional **`ffmpeg` in `PATH`** *(only needed for `Security & Monitor` RTSP previews; Editor/Camera RTSP runs natively via Node + WebCodecs)* |
+| **Android APK (`SIMapp-Remote.apk`)** | **Android 6.0+ (`minSdkVersion 23`, target SDK `35`)** | Native Capacitor 7 Java app (~`4 MB`); binds direct desk traffic to **`TRANSPORT_WIFI`**; supports **USB-C UVC capture** adapters + `10 ms` Opus Stage Mic |
+| **iPad / iOS / Mobile Browser** | Modern **iPadOS/iOS Safari** or **Chrome / Edge** on LAN | Opens `http://<PC-IP>:3000` (or `https://<PC-IP>:3001` with one-time self-signed certificate trust for Camera/Mic); relays Direct Console packets via desktop host |
+
+### Tested Hardware &amp; Known Limitations
+
+| Area | Verified Scope &amp; Transparent Limitations |
+| :--- | :--- |
+| **Hardware Verified Live** | Hardware Lighting Consoles (Direct LAN TCP &amp; UDP OSC), Behringer X32 (`UDP 10023` OSC &amp; `/meters/0,2`), USB/HDMI UVC Capture Cards (`~30–80 ms` documented capture latency), GoPro / RTSP IP Cameras, Android APK &amp; iPad Safari |
+| **Target Stream Parameters** | Presenter Editor canvas native VSync (or `30 FPS` Eco Mode when no live camera is active); Presenter `.webm` up to `1080p60` (`14 Mbps` / `256 kbps`); Mobile WebRTC `6 Mbps` (`720p60`) / `10 Mbps` (`1080p60`), `10 ms` / `48 kHz` / `128 kbps` Opus mic |
+| **Known Limitations** | &bull; **No synthetic FPS benchmark suite:** Multi-layer 4K/60fps throughput depends on host GPU VRAM/decoder capability; no fixed machine benchmark table is published.<br>&bull; **HTTP MJPEG vs NDI:** Presenter `/ndi/stream.mjpg` delivers unauthenticated `1280&times;720` (`30`/`60 fps`) HTTP MJPEG rather than proprietary NDI SDK.<br>&bull; **Security Camera Preview:** `Security &amp; Monitor` RTSP feeds require `ffmpeg` in Windows `PATH` (whereas Editor/Camera `Wi-Fi Cam` decodes RTSP natively in Node + WebCodecs).<br>&bull; **Phone Stage Mic DSP:** Provides Gain (`0–200%`), Echo/Noise toggles, VU meter, and `setSinkId()` routing without a separate parametric EQ.<br>&bull; **Reference-Only Settings Fields:** Some `Settings` UI inputs (custom port overrides, `autosaveInterval`, `backupCopies` rotation) store preference metadata while runtime modules bind built-in ports and `1500ms` IDB autosave + single `.simapp_bak` atomic swap.<br>&bull; **Inventory Scope:** Tracks categories, quantities, show assignments, and notes — does not include barcode scanning or rental billing. |
+
+</details>
+
+---
+
+<a id="technical-docs"></a>
+## Technical Reference (Expand for Full Details)
+
+Need exact network ports, protocol specifications, security details, or the full module breakdown? Expand any section below:
+
 <a id="capabilities"></a>
-## Complete Feature &amp; Capabilities Reference
+<details>
+<summary>Complete Technical Feature Reference (All 11 Show Modules &amp; Home Hubs)</summary>
 
 ### 1. Workspace Shell, My Theater Cockpit &amp; Multi-PC Sync
 - **Workspace &amp; Window Architecture:** Runs **11 technical modules** (`Cue`, `Editor`, `Lighting Console`, `Audio Console`, `MIDI`, `Subtitles`, `Cam Mode`, `Screen Share Mode`, `Smart`, `Output`, `Security & Monitor`) docked inside tabs or popped out into **Standalone Windows** (`Dock`, `F11` Solo Fullscreen) plus **6 Home production hubs** (`Shows`, `Inventory`, `Tech Room`, `Schedule`, `Contacts`, `Connections`).
-- **Look, Language, Shortcuts &amp; Built-In Manual:** Instant **Dark / Light** theme switching synced across windows via `BroadcastChannel`, custom **per-theater accent colors**, full **English / Czech** (`EN`/`CS`) UI localization, flat **Application Settings**, searchable **`?` / `Ctrl+/` Keyboard Shortcuts** reference, centered **Exit Confirmation** with direct **Save Project** action before shutdown, and a **40-chapter searchable F1 Help Guide** grouped into 5 categories (`Getting Started`, `Core & Navigation`, `Live Show & Consoles`, `Production & Assets`, `Tools & System`).
+- **Look, Language, Shortcuts &amp; Built-In Manual:** Instant **Dark / Light** theme switching synced across windows via `BroadcastChannel`, custom **per-theater accent colors**, full **English / Czech** (`EN`/`CS`) UI localization, flat **Application Settings**, searchable **`?` / `Ctrl+/` Keyboard Shortcuts** reference, centered **Exit Confirmation** with direct **Save Project** button (preserving active Editor/MIDI/Subtitle/Cue state to `.simapp` before shutdown), and a **40-chapter searchable F1 Help Guide** grouped into 5 categories (`Getting Started`, `Core & Navigation`, `Live Show & Consoles`, `Production & Assets`, `Tools & System`).
 - **My Theater Cockpit (`theater`):**
   - Connects saved lighting, audio, smart fixture, and Astera profiles in **parallel** on theater open (`10s` background reconnect timer respecting manual disconnects) and switches profiles cleanly across venues.
   - Combines a 12-tile Quicklaunch, live Hardware/Mobile/QR connection cards, flat **Program Control** (`CUR / NEXT` readout, `GO [SPACE]`, Confidence Spacebar guard, Cue List shortcut, incoming remote triggers), **Event Log**, and **Embedded Gmail Inbox** (`IMAP :993` + Atom fallback / `SMTP :465`).
@@ -222,10 +296,11 @@ Shared seamlessly between `Camera Mode` (`1&times;1` to `2&times;2` `1920&times;
   - *(Mobile browsers / iPad PWAs lack raw sockets and automatically route Direct commands through a connected SIMapp PC via `DIRECT_OSC` relay.)*
 - **Stage Performer, Remote Camera &amp; Stage Mic:** Mobile Cue GO/Back, synchronized Prop/Stage display cues, **`10 Mbps` 1080p60 WebRTC Camera** (with external Android USB-C UVC adapter support), and **`10 ms` Opus Stage Mic**.
 
----
+</details>
 
 <a id="ports"></a>
-## Supported Consoles, Bridges &amp; Network Ports
+<details>
+<summary>Supported Consoles, Protocols &amp; Network Ports Reference</summary>
 
 | Integration | Protocol / Transport | Default Port(s) | Capabilities |
 | :--- | :--- | :--- | :--- |
@@ -244,28 +319,11 @@ Shared seamlessly between `Camera Mode` (`1&times;1` to `2&times;2` `1920&times;
 | **Wi-Fi / IP Cameras** | RTSP / RTSPS / MJPEG / HLS / ONVIF / RTMP | `UDP 8555/3702`, `TCP 554/1935` | Zero-FFmpeg Node demuxer, Digest auth, WebCodecs H.264/HEVC, Snapshots |
 | **Theater E-Mail Client** | Gmail / Seznam / O365 IMAP &amp; SMTP | `TCP 993`, `TCP 465 / 587` | Built-in Gmail inbox + TLS/STARTTLS SMTP with A4 PDF dispatch |
 
----
-
-<a id="formats"></a>
-## File Formats &amp; Project Packaging
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/icons_lineup_en.png" alt="SIMapp Registered Document Types" width="760">
-</div>
-
-| Extension | Description | Usage |
-| :--- | :--- | :--- |
-| **`.simapp`** | Uncompressed `STORE` ZIP bundle (`paints.json`, `media/*`, `midi.json`, `midi_audio/*`, `subtitles.json`, `localstorage.json`, optional `lighting.zos`, `manifest.json`) | Topbar **Save Show / Load Show** |
-| **`.paint`** | Single portable Editor slide ZIP with layers, 49-pt warp meshes, video trims, cameras, FX &amp; stage marks | Editor &rarr; **Project Library** |
-| **`.midiset`** | Portable 64-pad sample bank ZIP (`manifest.json` + audio buffers + faders, DSP FX &amp; MIDI learn map); also imports Ableton **`.als`** | MIDI Module &rarr; **Save / Load Set** |
-| **`.zos`** | Saved lighting console state (JSON export; also detects binary lighting console showfiles) | Lighting Consoles &rarr; **Save / Load** |
-| **`.simcue.json`** | Standalone Cue List + 16-pad Cart timeline script | Cue List &rarr; **Export / Import** |
-| **`.csv` / `.srt`** | UTF-8 timed bilingual stage subtitle / surtitle scripts (plus `.txt`/`.pdf`/`.docx`/`.odt`/`.fountain`/`.rtf` in Show Script Reader) | Subtitles &rarr; **Load / Export** |
-
----
+</details>
 
 <a id="reliability-security"></a>
-## Live Reliability, LAN Security &amp; Installer Trust
+<details>
+<summary>Live Reliability, Watchdogs, LAN Security, TLS &amp; Firewall Ports</summary>
 
 ### Show-Time Reliability &amp; Recovery Behavior
 - **Clean Show Startup:** Launching SIMapp normally wipes previous temporary show media, MIDI, and subtitle sessions (`simapp-current-project`, Editor IndexedDBs) so rehearsals/performances never inherit stale slides — while preserving saved Theater profiles, console IP links, and Schedule data.
@@ -279,79 +337,36 @@ Shared seamlessly between `Camera Mode` (`1&times;1` to `2&times;2` `1920&times;
 ### LAN Control Security, Firewall Rules &amp; HTTPS Port `3001`
 - **Authentication &amp; Lockout:** Access to WebSocket control, `/control` remote desktop, Multi-PC `/api/sync/*`, and Security tools is protected by a cryptographic **6-digit PIN** (`crypto.timingSafeEqual`). Five failed PIN attempts within 10 minutes trigger a `60s` loopback cooldown or **permanent IP block** (`blockedDevices`), alongside optional per-IP **Operator Approval**, **`Control` vs `Read-Only Monitor`** RBAC roles, and live session revocation. CORS and `/api/probe-direct` strictly restrict targets to LAN/private networks and trusted tunnel hosts.
 - **Self-Signed Certificate Warning (`:3001`):** Because browsers require a secure context (`HTTPS`/`WSS`) for `getUserMedia()` camera and microphone streaming, SIMapp generates a local **RSA 2048-bit self-signed X.509 certificate** (`simapp-tls-cert.json`, 365-day validity) on port `3001`. Mobile browsers will display a standard "Untrusted Certificate" warning once per phone until accepted, or users can use the Android APK or an HTTPS tunnel.
-- **Plaintext Booth Protocols &amp; Public Preview Note:** Standard booth protocols (X32/X-Air UDP OSC, Art-Net, Direct Lighting Console TCP/UDP, HTTP `:3000`) are **unencrypted** and designed strictly for isolated theater production LANs. Note also that `/ndi` &amp; `/ndi/stream.mjpg` (`1280&times;720` HTTP MJPEG Presenter broadcast) are **not gated by PIN** so secondary LAN display receivers can connect directly. PINs are persisted locally **only** inside Android APK / installed PWAs (never stored persistently in mobile web tabs) and credentials are scrubbed from exports.
+- **Plaintext Booth Protocols &amp; LAN Exposure:** Standard booth protocols (X32/X-Air UDP OSC, Art-Net, Direct Lighting Console TCP/UDP, HTTP `:3000`) are **unencrypted** and designed strictly for isolated theater production LANs. Note also that `/ndi` &amp; `/ndi/stream.mjpg` (`1280&times;720` HTTP MJPEG Presenter broadcast) are **not gated by PIN** so secondary LAN display receivers can connect directly. PINs are persisted locally **only** inside Android APK / installed PWAs (never stored persistently in mobile web tabs) and credentials are scrubbed from exports.
 - **Firewall Rules:** `SIMapp.Setup.exe` (`perMachine` admin NSIS install) and first HTTP startup configure Windows Defender inbound rules for `SIMapp.exe` and active TCP/UDP show ports (`3000`, `3001`, `1935`, `3032`, `3702`, `4048`, `5353`, `5568`, `6454`, `8000`, `8001`, `8554`, `8555`, `8810`, `8811`, `8830`, `9000`, `10023`, `10024`, `2223`, `30000`, `51325`, `53000`, `53001`), plus standalone batch helpers (`oprava_firewallu.bat`, `Povolit_Firewall_SIMapp.bat`) and uninstaller rule cleanup.
 
 ### Installer Signing &amp; Integrity Checksums
-- **Windows (`SIMapp.Setup.exe`):** Currently built **unsigned** (no commercial EV Authenticode signature in CI). Windows Defender **SmartScreen** may display an "Unknown Publisher" prompt (*More info &rarr; Run anyway*) on newly published builds. **SHA-512** hashes for auto-update verification are written automatically into [`latest.yml`](https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest/download/latest.yml) *(standalone `.sha256` checksum files are not separately generated in CI yet)*.
-- **Android (`SIMapp-Remote.apk`):** Signed consistently in CI using the project's PKCS12 release keystore (`signingConfigs.simapp`), preserving saved connections and device configuration across updates.
-
----
-
-<a id="requirements-limits"></a>
-## System Requirements, Tested Hardware &amp; Known Limitations
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/info_system_requirements_en.png" alt="SIMapp Studio Suite — System Requirements, Tested Hardware &amp; Known Limitations" width="100%">
-</div>
-
-<details>
-<summary>Detailed Specifications Matrix (Desktop, Network, Mobile &amp; Known Limitations)</summary>
-
-### Desktop PC Requirements (Windows `x64`)
-
-> **About These Specifications:** Desktop sizing below aligns with SIMapp's verified **Electron `43.1.0`** / Chromium GPU architecture (`--max-old-space-size=2048` V8 heap, `4` Chromium video decode threads, `512 MB + 512 MB` disk &amp; media cache, `D3D12VideoDecoder`, WebGL 2 PixiJS meshes, WebRTC `10 Mbps` ingest, and `1080p60` `.webm` encoding).
-
-| Component | Minimum (Cue, Consoles &amp; 2D Slides) | Recommended (60fps Video Mapping, Multi-Cam &amp; Recording) | Verified Runtime Notes |
-| :--- | :--- | :--- | :--- |
-| **Operating System** | **Windows 10 (64-bit `x64`)** | **Windows 10 / 11 (64-bit `x64`, up to date)** | Built strictly as Windows `x64` NSIS installer (`macOS` / `Linux` binaries not packaged); single-instance lock active |
-| **Processor (CPU)** | `4`-core `x64` CPU | **`6–8+` core modern CPU** (`Core i5/i7` 10th+ gen / `Ryzen 5/7` 5000+) | Allocates **`4` video decode threads**; headroom needed for concurrent RTSP/GoPro demux, MIDI DSP, and recording |
-| **System Memory (RAM)** | **`8 GB` RAM** | **`16 GB+` RAM** | Renderer V8 heap configured at **`2048 MB`** (`--expose-gc`) plus OS, WebGL textures, audio buffers, and video frames |
-| **Graphics (GPU &amp; Video)** | DirectX 12 &amp; WebGL 2 capable iGPU (`d3d12.dll` present) | **Dedicated GPU (`>= 4 GB VRAM`, NVIDIA GTX/RTX / AMD Radeon)** or **Intel Iris Xe / Arc** | Enables Chromium **`D3D12VideoDecoder`** + **`PlatformHEVCDecoderSupport`**; toggleable fallback in `Settings -> Appearance` |
-| **Storage Space (SSD)** | **`2 GB` free SSD** (`~450 MB` app + `1 GB` cache) | **Fast NVMe/SATA SSD** sized for show media archives | Chromium uses `512 MB` disk cache + `512 MB` media cache; `.simapp` Multi-PC Sync supports archives up to **`2 GB`** |
-| **Displays &amp; Projector** | `1280&times;720` primary operator monitor | **`1920&times;1080`+ operator screen + `1–2` Extended Desktop displays** | Separate HDMI/DisplayPort/USB-C outputs drive borderless fullscreen **Stage Presenter** and **Confidence Monitor** |
-| **Privileges &amp; Audio** | **Admin UAC** during initial install | **Admin UAC** + optional **VB-Audio Virtual Cable** | NSIS (`perMachine: true`) adds Defender firewall rules, file icons, and optional `VBCABLE_Setup_x64.exe` loopback |
-
-### Network, Peripherals &amp; Mobile Companion Requirements
-
-| Layer | Minimum / Required Configuration | Notes &amp; Code-Verified Capabilities |
-| :--- | :--- | :--- |
-| **Wired Show Network** | `100 Mbps` booth Ethernet | **`1 Gbps` wired LAN strongly recommended** between Show PC, lighting desks, digital mixers, and booth AP for low-jitter OSC, Art-Net (`6454`), sACN (`5568`), TCP bridges (`3032`/`30000`/`51325`), and multi-cam video |
-| **Wi-Fi (Mobile / GoPro)** | Same-subnet Wi-Fi with **AP / Client Isolation OFF** | Dedicated **5 GHz Wi-Fi (802.11ac / Wi-Fi 6)** recommended; Client Isolation blocks mDNS (`5353`), UDP discovery (`3000`), ONVIF (`3702`), and direct phone-to-console packets |
-| **Capture / MIDI / BLE / FFmpeg** | Optional based on workflow | Class-compliant **USB 3.0 UVC / HDMI** cards (`~30–80 ms`), **USB MIDI** (Akai APC Mini auto-map), **Bluetooth LE** (`enable-web-bluetooth` for GoPro wake), optional **`ffmpeg` in `PATH`** *(only needed for `Security & Monitor` RTSP previews; Editor/Camera RTSP runs natively via Node + WebCodecs)* |
-| **Android APK (`SIMapp-Remote.apk`)** | **Android 6.0+ (`minSdkVersion 23`, target SDK `35`)** | Native Capacitor 7 Java app (~`4 MB`); binds direct desk traffic to **`TRANSPORT_WIFI`**; supports **USB-C UVC capture** adapters + `10 ms` Opus Stage Mic |
-| **iPad / iOS / Mobile Browser** | Modern **iPadOS/iOS Safari** or **Chrome / Edge** on LAN | Opens `http://<PC-IP>:3000` (or `https://<PC-IP>:3001` with one-time self-signed certificate trust for Camera/Mic); relays Direct Console packets via desktop host |
-
-### Tested Hardware &amp; Known Limitations
-
-| Area | Verified Scope &amp; Transparent Limitations |
-| :--- | :--- |
-| **Hardware Verified Live** | Hardware Lighting Consoles (Direct LAN TCP &amp; UDP OSC), Behringer X32 (`UDP 10023` OSC &amp; `/meters/0,2`), USB/HDMI UVC Capture Cards (`~30–80 ms` documented capture latency), GoPro / RTSP IP Cameras, Android APK &amp; iPad Safari |
-| **Target Stream Parameters** | Presenter Editor canvas native VSync (or `30 FPS` Eco Mode when no live camera is active); Presenter `.webm` up to `1080p60` (`14 Mbps` / `256 kbps`); Mobile WebRTC `6 Mbps` (`720p60`) / `10 Mbps` (`1080p60`), `10 ms` / `48 kHz` / `128 kbps` Opus mic |
-| **Known Limitations** | &bull; **No synthetic FPS benchmark suite:** Multi-layer 4K/60fps throughput depends on host GPU VRAM/decoder capability; no fixed machine benchmark table is published.<br>&bull; **HTTP MJPEG vs NDI:** Presenter `/ndi/stream.mjpg` delivers unauthenticated `1280&times;720` (`30`/`60 fps`) HTTP MJPEG rather than proprietary NDI SDK.<br>&bull; **Security Camera Preview:** `Security &amp; Monitor` RTSP feeds require `ffmpeg` in Windows `PATH` (whereas Editor/Camera `Wi-Fi Cam` decodes RTSP natively in Node + WebCodecs).<br>&bull; **Phone Stage Mic DSP:** Provides Gain (`0–200%`), Echo/Noise toggles, VU meter, and `setSinkId()` routing without a separate parametric EQ.<br>&bull; **Reference-Only Settings Fields:** Some `Settings` UI inputs (custom port overrides, `autosaveInterval`, `backupCopies` rotation) store preference metadata while runtime modules bind built-in ports and `1500ms` IDB autosave + single `.simapp_bak` atomic swap.<br>&bull; **Inventory Scope:** Tracks categories, quantities, show assignments, and notes — does not include barcode scanning or rental billing. |
+- **Windows (`SIMapp.Setup.exe`):** Currently built **unsigned** (no commercial EV Authenticode signature in CI). Windows Defender **SmartScreen** may display an "Unknown Publisher" prompt (*More info &rarr; Run anyway*) on newly published builds. Public auto-update **SHA-512** hashes (`latest.yml`) are published on the public `SIMapp-releases` channel.
+- **Android (`SIMapp-Remote.apk`):** Signed consistently in CI using the project's PKCS12 release keystore (`signingConfigs.simapp`), preserving saved connections and settings across updates.
 
 </details>
 
----
-
 <a id="tech-stack"></a>
-## Codebase Languages, Technology Stack &amp; Changelog
+<details>
+<summary>Codebase Languages, Technology Stack, Changelog &amp; License</summary>
 
 | Layer | Languages &amp; Core APIs |
 | :--- | :--- |
 | **Codebase Distribution** | **JavaScript (65.3%)**, **HTML (25.4%)**, **CSS (8.2%)**, **Java (0.8%)**, **PowerShell / NSIS (0.2%)** *(12.7 MB tracked source repository)* |
-| **Desktop Shell &amp; Packaging** | Electron `43.1.0`, Node.js, Express 5, `electron-builder` (NSIS Windows x64), `electron-updater` (GitHub releases feed) |
+| **Desktop Shell &amp; Packaging** | Electron `43.1.0`, Node.js, Express 5, `electron-builder` (NSIS Windows x64), `electron-updater` |
 | **Stage Rendering &amp; Video** | Vanilla ES6+ JavaScript, HTML5, CSS3, PixiJS WebGL (`AlphaMaskMeshMaterial`, 49-pt warp meshes, GLSL filters), `D3D12VideoDecoder` + WebCodecs + `requestVideoFrameCallback` |
 | **Live Media &amp; Hardware Bridges** | Raw Node `dgram`/`net`/`ws` sockets (`MpegTsDemuxer`, `RtspStreamClient`, `RtmpIngestServer`, `DirectConsoleUdpBridge`), WebRTC + WebAudio (`10 ms` Opus), Web MIDI, Web Bluetooth |
 | **Mobile Companion** | Capacitor 7 (native Java Android `.apk`) + Progressive Web App (`sw.js`, iPad/iOS &amp; mobile browser shell) |
 
 ### Changelog &amp; License
-- **`v1.0.1` (Current Milestone):** Dedicated flat-UI workspaces for **grandMA3** (`OSC` + Lua Bridge + Web Remote), **grandMA2** (`Telnet 30000` + Web Remote), and **ETC Eos** (`TCP 3032` SLIP + Direct Selects); 3-step **Cross-Console Lighting Show Converter** (MVR, GDTF, USITT ASCII, Eos CSV, MA3/MA2 XML); dedicated Audio workspaces for **Behringer X-Air** (`10024`), **Behringer WING** (`2223` + Mobile Direct WING mode), **Allen &amp; Heath SQ/Avantis** (`TCP MIDI 51325` + Cue `ah:*`), and **DiGiCo SD/Quantum** (`8000/8001`); clean **Generic** / **Generic OSC** defaults on fresh install; unified far-left green Switcher pill + compact Star icon toggle across every console; updated TCP `3032/30000/51325` firewall rules; and 40-chapter Help guide pin maps. Full notes in [**Releases**](https://github.com/michaelsimandl-cell/SIMapp-releases/releases).
-- **`v1.0.0`:** Unified desktop + Android APK versioning baseline; Lighting Console Direct LAN &amp; Behringer X32 Direct OSC fixes (`SOLO`, `MuteGrp`, 3-digit `Headamp`, `/meters` VU, Wi-Fi LAN socket binding &amp; `262 KB` UDP buffer); separated cyan Channels vs red Playbacks; Cue Engine clean cues, MIDI Pad `1/2` + fades, Subtitle ID linking; scrollable 13+ tab Ferman Google Sheets dropdown; Editor isolated per-layer Presenter mute, overwrite layer rename, `0.1x–4.0x` + reverse playback, `85ms` single-step `ArrowUp`/`ArrowDown`, VSync ticker Crossfade (`<= 110ms` video pre-roll); and Ed25519 Cloudflare remote policy, Trial mode, &amp; mandatory update readiness.
-- **License / Public Preview &amp; Trial Terms:** **SIMapp Studio Suite** and **SIMapp Remote** are proprietary software developed by **Michael Simandl** (**All Rights Reserved**). Source code is kept private (`michaelsimandl-cell/SIMapp`). Public installers published here are **Trial-Ready Preview builds** (`mode: free-testing` during open evaluation): the Author may remotely enable commercial license activation (`mode: licensed`) or enforce a mandatory minimum version (`minPcVersion` / `minAndroidVersion`). When licensed mode is active without a verified key or `.simlic` certificate (or after 21 days offline preview expiry), desktop **Trial Mode** launches with a clean empty session, disables persistent show/PDF/export saves, and displays a Presenter watermark (disclosed in both installer EULA and `Settings -> About & Info`).
+- **`v1.0.1` (Current Release):** Dedicated flat-UI workspaces for **grandMA3** (`OSC` + Lua Bridge + Web Remote), **grandMA2** (`Telnet 30000` + Web Remote), and **ETC Eos** (`TCP 3032` SLIP + Direct Selects); 3-step **Cross-Console Lighting Show Converter** (MVR, GDTF, USITT ASCII, Eos CSV, MA3/MA2 XML); dedicated Audio workspaces for **Behringer X-Air** (`10024`), **Behringer WING** (`2223` + Mobile Direct WING mode), **Allen &amp; Heath SQ/Avantis** (`TCP MIDI 51325` + Cue `ah:*`), and **DiGiCo SD/Quantum** (`8000/8001`); clean **Generic** / **Generic OSC** defaults on fresh install; unified far-left green Switcher pill + compact Star toggle across every console; updated TCP `3032/30000/51325` firewall rules; 40-chapter Help guide pin maps; sleek flat redesigns for **Program Control**, **Application Settings**, **Keyboard Shortcuts**, **Save Project on Exit**, **Video Playback Bar**, **Properties sliders**, and **NDI &amp; IP Stream Manager**; plus responsive auto-scaling **Lighting &amp; Audio console faders**. Full release notes in [**Releases**](https://github.com/michaelsimandl-cell/SIMapp-releases/releases).
+- **`v1.0.0`:** Unified desktop + Android APK versioning baseline; Lighting Console Direct LAN &amp; Behringer X32 Direct OSC fixes (`SOLO`, `MuteGrp`, 3-digit `Headamp`, `/meters` VU, Wi-Fi LAN socket binding &amp; `262 KB` UDP buffer); separated cyan Channels vs red Playbacks; Cue Engine clean cues, MIDI Pad `1/2` + fades, Subtitle ID linking; scrollable 13+ tab Ferman Google Sheets dropdown; Editor isolated per-layer Presenter mute, overwrite layer rename, `0.1x–4.0x` + reverse playback, `85ms` single-step `ArrowUp`/`ArrowDown`, VSync ticker Crossfade (`<= 110ms` video pre-roll); and Ed25519 Cloudflare remote policy readiness.
+- **License &amp; Public Preview Terms:** **SIMapp Studio Suite** and **SIMapp Remote** are proprietary software developed by **Michael Simandl** (**All Rights Reserved**). Public releases include automatic updates and built-in Trial/License enforcement readiness.
+
+</details>
 
 <br>
 
 <div align="center">
-  <sub><strong>SIMapp Studio Suite</strong> &bull; Developed by <strong>Michael Simandl</strong> &bull; Public Releases Feed: <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases">github.com/michaelsimandl-cell/SIMapp-releases</a></sub>
+  <sub><strong>SIMapp Studio Suite</strong> &bull; Developed by <strong>Michael Simandl</strong> &bull; Public Releases: <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases">github.com/michaelsimandl-cell/SIMapp/releases</a></sub>
 </div>

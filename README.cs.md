@@ -2,63 +2,60 @@
 
 <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/hero_panel_cs_v1.0.1c.png" alt="SIMapp Studio Suite — Řízení divadelních představení, 60fps live media server, tmavý i světlý režim a kódovací jazyky" width="100%">
 
-
 <p>
-  <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest"><img src="https://img.shields.io/github/v/release/michaelsimandl-cell/SIMapp-releases?style=for-the-badge&color=38bdf8&label=Verze" alt="Nejnovější verze"></a>
-  <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases"><img src="https://img.shields.io/github/downloads/michaelsimandl-cell/SIMapp-releases/total?style=for-the-badge&color=10b981&label=Sta%C5%BEen%C3%AD" alt="Celkem stažení"></a>
+  <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest"><img src="https://img.shields.io/badge/Verze-v1.0.1-38bdf8?style=for-the-badge" alt="Nejnovější verze"></a>
+  <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases"><img src="https://img.shields.io/badge/Edice-Ve%C5%99ejn%C3%A1%20(Trial--Ready)-3b82f6?style=for-the-badge" alt="Veřejná edice Trial-Ready"></a>
   <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest/download/SIMapp.Setup.exe"><img src="https://img.shields.io/badge/Windows-.exe-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Stáhnout Windows instalátor"></a>
   <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest/download/SIMapp-Remote.apk"><img src="https://img.shields.io/badge/Android-.apk-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Stáhnout Android APK"></a>
 </p>
 
 <p>
-  <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/blob/main/README.md"><img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/flag_en.png" alt="EN" width="20" height="13">&nbsp;<strong>English</strong></a> &bull; <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/flag_cs.png" alt="CS" width="20" height="13">&nbsp;<strong>Čeština</strong>
+  <a href="README.md"><img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/flag_en.png" alt="EN" width="20" height="13">&nbsp;<strong>English</strong></a> &bull; <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/flag_cs.png" alt="CS" width="20" height="13">&nbsp;<strong>Čeština</strong>
   &nbsp;&nbsp;&bull;&nbsp;&nbsp;
   <a href="#stazeni">Stažení</a> &bull;
   <a href="#novinky">Co je nového</a> &bull;
   <a href="#moduly">Moduly</a> &bull;
-  <a href="#moznosti">Kompletní funkce</a> &bull;
-  <a href="#porty">Porty</a> &bull;
   <a href="#formaty">Formáty</a> &bull;
-  <a href="#spolehlivost-bezpecnost">Spolehlivost &amp; bezpečnost</a> &bull;
-  <a href="#pozadavky-limity">Systémové požadavky</a>
+  <a href="#pozadavky-limity">Požadavky</a> &bull;
+  <a href="#technicka-dokumentace">Technické detaily</a>
 </p>
 
 </div>
 
-> **Poznámka:** Tento veřejný repozitář slouží k distribuci hotových instalátorů **SIMapp** (`.exe` / `.apk`), aktualizačního kanálu (`latest.yml`), přehledových infografik a kompletní dokumentace. Zdrojový kód je spravován soukromě v repozitáři `michaelsimandl-cell/SIMapp`.
+> **Veřejná edice (Trial-Ready):** Oficiální veřejné vydání **SIMapp Studio Suite** pro Windows a Android s automatickými aktualizacemi (latest.yml) a připravenou licenční pojistkou.
 
 ---
 
 <a id="stazeni"></a>
 ## Přímé stažení
 
-| Platforma | Balíček | Popis | Stáhnout |
+| Platforma | Balíček | Co v balíčku najdete | Stáhnout |
 | :--- | :--- | :--- | :--- |
-| **Windows 10 / 11 (x64)** | `SIMapp.Setup.exe` (`~125 MB`) | Kompletní desktopová sada (NSIS instalátor, CZ/EN instalace, auto-aktualizace, firewall, volitelný VB-Cable) | [**Stáhnout nejnovější `.exe`**](https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest/download/SIMapp.Setup.exe) |
-| **Android (6.0+ / API 23–35)** | `SIMapp-Remote.apk` (`~4 MB`) | Nativní Capacitor 7 ovladač, přímé pulty i bez PC, USB-C UVC / WebRTC kamera a jevištní mikrofon | [**Stáhnout nejnovější `.apk`**](https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest/download/SIMapp-Remote.apk) |
-| **iPad / iOS / Prohlížeč** | Vestavěná LAN web aplikace + PWA | Otevři `http://<IP-POČÍTAČE>:3000` (nebo HTTPS `:3001` pro kameru a mikrofon) přímo ze SIMapp | [**Procházet všechna vydání**](https://github.com/michaelsimandl-cell/SIMapp-releases/releases) |
+| **Windows 10 / 11 (x64)** | `SIMapp.Setup.exe` (`~125 MB`) | Kompletní desktopová sada s CZ/EN instalací, automatickým nastavením firewallu a volitelným virtuálním kabelem pro zvuk | [**Stáhnout nejnovější `.exe`**](https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest/download/SIMapp.Setup.exe) |
+| **Android (6.0+)** | `SIMapp-Remote.apk` (`~4 MB`) | Mobilní ovladač pro spouštění Cue, přímé míchání na pultech i bez počítače, bezdrátovou kameru a jevištní mikrofon | [**Stáhnout nejnovější `.apk`**](https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest/download/SIMapp-Remote.apk) |
+| **iPad / iOS / Prohlížeč** | Vestavěná webová aplikace | Stačí otevřít `http://<IP-POČÍTAČE>:3000` přímo v prohlížeči na tabletu nebo mobilu — bez instalace | [**Procházet všechna vydání**](https://github.com/michaelsimandl-cell/SIMapp-releases/releases) |
 
 ---
 
 # SIMapp Studio Suite
 
-**SIMapp** je komplexní systém pro **řízení divadelních představení, živý media server a správu provozu divadla** od autora **Michaela Simandla**. Spojuje GPU akcelerovaný videomapping, ovládání světelných pultů a chytrých svítidel, digitálních zvukových mixů, 64padový MIDI sampler, vícedruhové živé kamery (USB/HDMI, RTSP/Wi-Fi, GoPro, mobilní WebRTC), dvoujazyčné projekční titulky, 16typový engine cue automatizace, správu fermanu, inscenací, týmu, inventáře i vestavěného IMAP/SMTP e-mailového klienta v čistém plochém Dark/Light rozhraní — s nativní aplikací pro Android a iPad.
+**SIMapp** je komplexní systém pro **řízení divadelních představení, živou projekci a organizaci provozu divadla** od autora **Michaela Simandla**. Místo přepínání mezi pěti různými programy v režii máte pod jednou střechou videomapping, světelné i zvukové pulty, 64padový MIDI sampler, živé kamery, titulky, automatizaci Cue i celý ferman — v čistém tmavém i světlém rozhraní a s telefonem nebo iPadem vždy po ruce.
 
 <a id="novinky"></a>
-### Infografika nejnovější verze (Co je nového)
+### Co je nového v nejnovější verzi
 
 <div align="center">
-  <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest"><img src="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest/download/release_whats_new_cs.png" alt="SIMapp Co je nového v nejnovější verzi" width="100%"></a>
+  <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest"><img src="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/download/v1.0.1/release_whats_new_cs.png" alt="SIMapp Co je nového v nejnovější verzi" width="100%"></a>
 </div>
 
 ---
 
 <a id="moduly"></a>
-## Přehled hlavních modulů a funkcí
+## Ukázky modulů a pracovního prostředí
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/info_show_audit_cs.png" alt="Provozní architektura SIMapp" width="100%">
-  <br><sub><strong>Architektura SIMapp:</strong> Zrcadlení do Presenteru v reálném čase, komunikace s pulty, divadelní e-mail a mobilní ekosystém.</sub>
+  <br><sub><strong>Jak do sebe vše zapadá:</strong> Projekce na scénu, pulty v režii, divadelní pošta i mobilní ovladače v jedné síti.</sub>
 </div>
 
 <br>
@@ -66,86 +63,163 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>1. My Theater — Hlavní pult &amp; ploché Řízení programu</h4>
+      <h4>1. My Theater — Hlavní pult &amp; Řízení programu</h4>
       <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/theater_v101.png" alt="My Theater přehled a plochý panel Program Control" width="100%">
-      <p>Jednoobrazovkové stanoviště inspicienta a techniky: paralelní automatické připojení ke světelným i zvukovým pultům, nový plochý panel <strong>Řízení programu</strong> (<code>CUR / NEXT</code>, tlačítko <code>GO [SPACE]</code>, pojistka mezerníku, Confidence a Seznam Cue), foyer odpočet, stopky jednání, Todo úkoly, Gmail schránka, QR párování a <strong>náhled 5 nejbližších akcí z fermanu</strong>.</p>
+      <p>Vaše výchozí stanoviště pro představení. Automaticky se připojí k uloženým světelným i zvukovým pultům, drží <strong>aktuální a další Cue</strong> na dosah mezerníku (<code>GO [SPACE]</code>), hlídá odpočet do začátku, stopky jednání i příchozí zprávy a ferman.</p>
     </td>
     <td width="50%" valign="top">
-      <h4>2. Tech Room — Rychlý rozcestník a profily pultů</h4>
+      <h4>2. Tech Room — Rychlý rozcestník a výběr pultů</h4>
       <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/launcher.png" alt="Tech Room rozcestník" width="100%">
-      <p>Rychlý start do všech <strong>11 technických modulů</strong> (Cue, Editor, Světla, Zvuk, MIDI, Titulky, Kamery, Sdílení obrazovky, Smart světla, Output kalibrace, Bezpečnost) včetně okamžité volby hlavních pultů pro světla i zvuk.</p>
+      <p>Přehledný vstup do všech <strong>11 technických modulů</strong> — od Cue a Editoru projekcí přes Světla, Zvuk, MIDI a Titulky až po Kamery — včetně rychlého přepínání hlavních pultů vašeho divadla.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>3. GPU Editor, deformace plátna &amp; živé FX efekty</h4>
+      <h4>3. GPU Editor, videomapping &amp; živé efekty</h4>
       <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/editor_mapping.png" alt="SIMapp Editor plátno" width="100%">
-      <p>49bodová nelineární deformace mřížky, booleovské tvary a alfa maskování, 13 štětců, 6 tekutých FX efektů, neveřejné jevištní značky (<em>Marks</em>), izolované ztlumení jen skrytého média v Presenteru, rychlost videa <code>0.1x–4.0x</code> + zpětné přehrávání a synchronizovaný WebGL Crossfade.</p>
+      <p>Přizpůsobte video, obrázky, texty i živé kamery libovolné scéně pomocí deformace mřížky, masek, štětců a tekutých efektů. Neveřejné jevištní značky (<em>Marks</em>) zůstanou skryté jen pro techniku, videa lze zpomalit nebo pustit pozpátku a mezi listy plynule prolínat.</p>
     </td>
     <td width="50%" valign="top">
-      <h4>4. Output kalibrace, Stage Presenter &amp; HTTP MJPEG</h4>
+      <h4>4. Output kalibrace, Stage Presenter &amp; stream</h4>
       <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/output_v101.png" alt="SIMapp Output kalibrace a homografie" width="100%">
-      <p>4&times;4 <code>matrix3d</code> 8bodová homografie (přesnost <code>0,1 %</code>), prolínání okrajů více projektorů (Feather), korekce Black Lift a barev, testovací obrazce, čisté okno <strong>Stage Presenter</strong> s dvojitým GPU bufferem (<code>Blackout (B)</code> / <code>Freeze (F)</code>), <code>1280&times;720</code> HTTP MJPEG vysílání a záznam <code>1080p60</code> do <code>.webm</code>.</p>
+      <p>Srovnejte projektor během chvíle přes rohové body, plynule spojte okraje více projektorů a dolaďte barvy. Na plátno posílejte čistý obraz bez rušivých prvků s okamžitým <strong>Blackoutem</strong> nebo <strong>Zmrazením</strong>, případně vysílejte do OBS/vMixu a nahrávejte záznam.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>5. Kamery: USB/HDMI, Wi-Fi, GoPro &amp; mobilní</h4>
+      <h4>5. Kamery: USB/HDMI, Wi-Fi, GoPro &amp; mobil</h4>
       <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/camera.png" alt="Kamery v SIMapp" width="100%">
-      <p>Jednotný 4kartový výběr v Editoru i v modulu <strong>Kamery</strong>: USB/HDMI capture karty (<code>~30–80 ms</code>), čistý Node RTSP H.264/HEVC/MJPEG přenašeč + ONVIF, přímé GoPro (USB-C, Wi-Fi Hotspot <code>10.5.5.9</code>, RTMP <code>:1935</code>, BLE probuzení) i mobilní WebRTC kamera (<code>6–10 Mbps</code>).</p>
+      <p>Dostaňte jakoukoliv kameru rovnou na projekční plátno nebo do režijního náhledu: HDMI/USB karty, bezdrátové IP/RTSP kamery, přímé GoPro (přes kabel, Wi-Fi i Bluetooth probuzení) nebo mobilní kameru připojenou přes Wi-Fi.</p>
     </td>
     <td width="50%" valign="top">
-      <h4>6. Světelné pulty, Show Converter &amp; Art-Net DMX</h4>
+      <h4>6. Světelné pulty &amp; Show Converter</h4>
       <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/lights_ma3_v101.png" alt="Světelná plocha MA Lighting grandMA3 v SIMapp" width="100%">
-      <p>Samostatné ploché pracovní plochy pro <strong>grandMA3</strong> (OSC/Lua + Web Remote), <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/lights_ma2.png"><strong>grandMA2</strong></a> (Telnet 30000), <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/lights_eos.png"><strong>ETC Eos</strong></a> (TCP 3032 SLIP + Direct Selects), <strong>Generic Console</strong> (výchozí <code>127.0.0.1:8000</code>), Art-Net DMX (<code>UDP 6454</code>) a 3krokový <strong>Show Converter</strong> (MVR, GDTF, ASCII, Eos CSV, MA XML).</p>
+      <p>Ovládejte světla z prostředí navrženého přímo pro <strong>grandMA3</strong>, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/lights_ma2.png"><strong>grandMA2</strong></a>, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/lights_eos.png"><strong>ETC Eos</strong></a> nebo <strong>Generic OSC</strong> — včetně Art-Net DMX a vestavěného <strong>Show Converteru</strong> pro převod světelné show mezi různými značkami pultů.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>7. Zvukové pulty (X32 / M32 / X-Air / WING / A&amp;H / DiGiCo)</h4>
+      <h4>7. Digitální zvukové pulty</h4>
       <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/audio_v101.png" alt="Plochý zvukový mix Behringer X32 / M32 v SIMapp" width="100%">
-      <p>Dedikované plochy pro <strong>X32/M32</strong>, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/audio_xair.png"><strong>X-Air</strong></a>, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/audio_wing.png"><strong>WING</strong></a>, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/audio_ah.png"><strong>Allen &amp; Heath SQ/Avantis</strong></a>, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/audio_digico.png"><strong>DiGiCo SD/Quantum</strong></a> a Generic OSC; čtecí dotaz při připojení bez přepisu mixu, SOF, Mute Groups, Headamp, 4pásmový PEQ, Gate/Comp, 64pásmový RTA a Stage Mic (<code>10 ms</code> Opus).</p>
+      <p>Věrné ploché mixy pro <strong>Behringer X32 / M32</strong>, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/audio_xair.png"><strong>X-Air</strong></a>, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/audio_wing.png"><strong>WING</strong></a>, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/audio_ah.png"><strong>Allen &amp; Heath SQ / Avantis</strong></a> a <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/audio_digico.png"><strong>DiGiCo SD / Quantum</strong></a> — připojí se bezpečně bez přepsání pultu, s EQ, dynamikou, odposlechy i živými metry.</p>
     </td>
     <td width="50%" valign="top">
       <h4>8. 64padový MIDI sampler &amp; Titulky</h4>
       <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/midi.png" alt="64padový MIDI sampler" width="100%">
-      <p>Matice 8&times;8 dynamických zvukových padů v 8 polyfonních sloupcích se 16 Master DSP efekty, kvantizací podle BPM, Fade In/Out křivkami a Akai APC Mini Web MIDI mapováním. Modul <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/subtitles.png">Titulky</a> umí <code>.csv</code>/<code>.srt</code> dvoujazyčné titulky, vazbu na ID v Cue a 2krokové zhasnutí.</p>
+      <p>Spouštějte zvuky, podkresy a efekty z matice 8&times;8 padů s plynulými nájezdy i dojezdy a podporou hardwarových MIDI kontrolerů. Modul <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/subtitles.png">Titulky</a> k tomu přidá ostré dvoujazyčné titulky napojené přímo na scénář v Cue.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>9. Ferman (Rozvrh), Inscenace, Tým &amp; Inventář</h4>
+      <h4>9. Ferman, Inscenace, Tým &amp; Inventář</h4>
       <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/ferman.png?v=2" alt="Ferman kalendář a časová osa" width="100%">
-      <p>Lokální karty/kalendář i vícelistá synchronizace Google Tabulek s hlídáním kolizí herců, techniky, sálů a vybavení, propojené <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/shows.png?v=2">karty inscenací se čtečkou scénářů</a>, Kontakty, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/inventory.png?v=2">8kategoriální inventář</a> a A4 PDF / SMTP e-maily.</p>
+      <p>Mějte přehled o zkouškách i reprízách díky kalendáři a synchronizaci s Google Tabulkami, která sama pohlídá kolize herců, techniky, sálů i techniky — spolu s <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/shows.png?v=2">kartami inscenací a čtečkou scénářů</a>, kontakty, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/inventory.png?v=2">inventářem</a> a rozesíláním PDF.</p>
     </td>
     <td width="50%" valign="top">
-      <h4>10. Připojení, Android APK &amp; iPad Remote</h4>
+      <h4>10. Mobilní ovládání (Android APK &amp; iPad)</h4>
       <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/info_remote_ecosystem_cs.png" alt="Mobilní ekosystém SIMapp Remote" width="100%">
-      <p>Párování přes QR a 6místný PIN, přehled Uložených připojení, <strong>přímé ovládání pultů v Android APK i bez spuštěného PC</strong> (přímý Lighting Console LAN, X32/M32, X-Air, WING a ETC Eos), mobilní WebRTC kamera + mikrofon a Multi-PC synchronizace 7 modulů (<a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/connections.png">obrazovka Připojení</a>).</p>
+      <p>Připojte telefon nebo iPad během vteřiny přes QR kód či PIN. Odpalujte Cue ze zákulisí, ovládejte mixy X32/X-Air/WING/Eos či světla <strong>přímo z Android aplikace i bez zapnutého PC</strong>, posílejte obraz z kamery nebo mikrofonu a synchronizujte více počítačů (<a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/connections.png">přehled Připojení</a>).</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>11. Chytrá světla, Astera CRMX &amp; jevištní rekvizity</h4>
+      <h4>11. Chytrá světla, Astera CRMX &amp; rekvizity</h4>
       <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/smartlights.png" alt="Chytrá světla, Astera CRMX a ochrana výrobníku mlhy" width="100%">
-      <p>8 jevištních a atmosférických protokolů: <strong>WLED</strong> (DDP <code>4048</code>), <strong>Astera CRMX</strong> (Art-Net <code>6454</code> + CCT &amp; baterie), <strong>sACN E1.31</strong> (<code>5568</code>), <strong>Shelly</strong> (230V ochrana výrobníku mlhy), Philips Hue, TP-Link Tapo, Tuya Cloud, Generic HTTP i povely Stage Mobile.</p>
+      <p>Řiďte bezdrátové trubice Astera, LED pásky WLED, sACN svítidla, chytré žárovky i spínané zásuvky z jednoho místa — včetně hlídání baterie a ochrany výrobníku mlhy před nechtěným stažením jasu.</p>
     </td>
     <td width="50%" valign="top">
-      <h4>12. Ploché Nastavení, Klávesové zkratky &amp; Uložení při zavření</h4>
+      <h4>12. Nastavení, zkratky &amp; vestavěná nápověda</h4>
       <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/settings_v101.png" alt="Ploché okno Nastavení aplikace a vzhledu" width="100%">
-      <p>Čistý plochý design v okně <strong>Nastavení aplikace</strong> (7 kategorií, synchronizace Tmavý/Světlý motiv a CZ/EN, přepínač HW akcelerace GPU, Zámek kláves za představení), kategorizovaný přehled zkratek <strong><code>Ctrl+/</code> / <code>?</code></strong>, vycentrovaný dialog ukončení s tlačítkem <strong>Uložit projekt</strong> a <strong>40kapitolová Nápověda F1</strong>.</p>
+      <p>Přepínejte kdykoliv mezi tmavým a světlým motivem nebo češtinou a angličtinou, zobrazte si přehled klávesových zkratek pod <code>?</code>, bezpečně uložte projekt při zavírání a listujte interaktivní <strong>40kapitolovou Nápovědou (<code>F1</code>)</strong>.</p>
     </td>
   </tr>
 </table>
 
 ---
 
+<a id="formaty"></a>
+## Přenosné soubory představení
+
+Každá součást vaší práce se ukládá do přehledných balíčků, které snadno zazálohujete nebo přenesete na jiný počítač v divadle.
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/icons_lineup_cs.png" alt="Registrované typy dokumentů SIMapp" width="760">
+</div>
+
+<details>
+<summary>Formáty souborů a struktura archivů (<code>.simapp</code>, <code>.paint</code>, <code>.midiset</code>, <code>.zos</code>, <code>.simcue.json</code>, <code>.csv</code>/<code>.srt</code>)</summary>
+
+| Přípona | Popis | Použití |
+| :--- | :--- | :--- |
+| **`.simapp`** | Nekomprimovaný `STORE` ZIP archiv představení (`paints.json`, `media/*`, `midi.json`, `midi_audio/*`, `subtitles.json`, `localstorage.json`, volitelně `lighting.zos`, `manifest.json`) | Horní lišta **Uložit / Načíst show** |
+| **`.paint`** | Samostatný přenosný list Editoru s vrstvami, 49bodovou warp mřížkou, ořezy videa, kamerami, efekty a značkami | Editor &rarr; **Knihovna projektů** |
+| **`.midiset`** | Přenosná zvuková banka 64 padů (`manifest.json` + audio buffery + fadery, DSP FX a MIDI learn mapa); podporuje i import Ableton **`.als`** | Modul MIDI &rarr; **Uložit / Načíst sadu** |
+| **`.zos`** | Uložený stav světelného pultu (JSON export; rozpozná i binární soubory pultu) | Světelné pulty &rarr; **Uložit / Načíst** |
+| **`.simcue.json`** | Samostatný časový scénář Cue Listu a 16 Cart padů | Cue List &rarr; **Export / Import** |
+| **`.csv` / `.srt`** | UTF-8 časované dvoujazyčné skripty jevištních titulků (čtečka scénářů inscenací navíc umí `.txt`/`.pdf`/`.docx`/`.doc`/`.odt`/`.fountain`/`.rtf`) | Titulky &rarr; **Načíst / Exportovat** |
+
+</details>
+
+---
+
+<a id="pozadavky-limity"></a>
+## Systémové požadavky, ověřený hardware a známá omezení
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/info_system_requirements_cs.png" alt="Systémové požadavky, ověřený hardware a známá omezení SIMapp" width="100%">
+</div>
+
+<details>
+<summary>Podrobná textová tabulka požadavků (Desktop, Síť, Mobil &amp; Známá omezení)</summary>
+
+### Požadavky na stolní PC / notebook (Windows `x64`)
+
+> **K uvedeným požadavkům:** Parametry vycházejí přímo z architektury SIMapp v kódu (**Electron `43.1.0`** + Chromium GPU, `--max-old-space-size=2048` limit V8 haldy, `4` vlákna dekódování videa, `512 MB + 512 MB` cache disku/médií, `D3D12VideoDecoder`, WebGL 2 PixiJS mřížky, WebRTC `10 Mbps` a nahrávání `1080p60` `.webm`).
+
+| Oblast | Minimum (Cue, pulty &amp; 2D projekce) | Doporučeno (60fps videomapping, více kamer &amp; záznam) | Ověřené chování v kódu |
+| :--- | :--- | :--- | :--- |
+| **Operační systém** | **Windows 10 (64bit `x64`)** | **Windows 10 / 11 (64bit `x64`, aktuální)** | Balíčkováno výhradně jako Windows `x64` NSIS instalátor (`macOS`/`Linux` binárky nejsou); hlídač jedné instance |
+| **Procesor (CPU)** | `4`jádrový `x64` CPU | **`6–8+` jádrový moderní CPU** (`Intel Core i5/i7` 10.+ gen / `Ryzen 5/7` 5000+) | Runtime alokuje **`4` vlákna dekodéru videa**; rezerva pro souběžný RTSP/GoPro demux, MIDI DSP a záznam |
+| **Operační paměť (RAM)** | **`8 GB` RAM** | **`16 GB+` RAM** | Hlavní V8 halda rendereru má strop **`2048 MB`** (`--expose-gc`) + OS, WebGL textury, audio buffery a video snímky |
+| **Grafika (GPU &amp; dekodér)** | GPU s DirectX 12 a WebGL 2 (`d3d12.dll` v systému) | **Dedikovaná GPU (`>= 4 GB VRAM`, NVIDIA GTX/RTX / AMD Radeon)** nebo **Intel Iris Xe / Arc** | Aktivuje **`D3D12VideoDecoder`** + **`PlatformHEVCDecoderSupport`**; nouzové vypnutí v `Nastavení -> Vzhled` |
+| **Diskový prostor (SSD)** | **`2 GB` volného SSD** (`~450 MB` app + `1 GB` cache) | **Rychlé NVMe/SATA SSD** s kapacitou pro vaše show | Chromium využívá `512 MB` disk cache + `512 MB` media cache; Multi-PC sync zvládá `.simapp` archivy až do **`2 GB`** |
+| **Displeje &amp; projektory** | Hlavní monitor operátora `1280&times;720` | **`1920&times;1080`+ pultový monitor + `1–2` rozšířené displeje** | Oddělené výstupy HDMI/DisplayPort/USB-C napájejí bezrámečkový **Stage Presenter** a **Confidence monitor** |
+| **Oprávnění &amp; zvuk** | **Správce (UAC)** při instalaci | **Správce (UAC)** + volitelný **VB-Audio Virtual Cable** | Instalátor (`perMachine: true`) zapisuje firewall pravidla, asociace přípon a volitelně `VBCABLE_Setup_x64.exe` |
+
+### Síťové požadavky, periferie a mobilní zařízení
+
+| Oblast | Minimální / Požadované nastavení | Poznámky a parametry z kódu |
+| :--- | :--- | :--- |
+| **Kabelová technická LAN** | `100 Mbps` Ethernet v režii | **`1 Gbps` kabelový LAN rozvod důrazně doporučen** mezi PC, světelným/zvukovým pultem a Wi-Fi AP pro spolehlivý OSC, Art-Net (`6454`), sACN (`5568`), TCP mosty (`3032`/`30000`/`51325`) a `10 Mbps` kamery |
+| **Wi-Fi (mobily / GoPro)** | Stejná podsíť s **vypnutou izolací klientů (AP Isolation OFF)** | Doporučena vyhrazená **5 GHz Wi-Fi (802.11ac / Wi-Fi 6)**; izolace klientů blokuje mDNS (`5353`), UDP objevování (`3000`), ONVIF (`3702`) i přímé příkazy do pultů |
+| **Kamery / MIDI / BLE / FFmpeg** | Volitelně dle nasazení | Standardní **USB 3.0 UVC / HDMI** karty (`~30–80 ms` latence), **USB MIDI** (Akai APC Mini auto-map), **Bluetooth LE** (`enable-web-bluetooth` pro probuzení GoPro), volitelný **`ffmpeg` v `PATH`** *(jen pro `Bezpečnost & Monitor` RTSP náhledy; hlavní Editor a Kamery dekódují RTSP nativně přes Node + WebCodecs)* |
+| **Android APK (`SIMapp-Remote.apk`)** | **Android 6.0+ (`minSdkVersion 23`, target SDK `35`)** | Nativní Capacitor 7 Java aplikace (`~4 MB`); váže pultovou komunikaci natvrdo na **`TRANSPORT_WIFI`**; podporuje **USB-C UVC adaptéry** a `10 ms` Opus Stage Mic |
+| **iPad / iOS / Webový prohlížeč** | Aktuální **iPadOS/iOS Safari** nebo **Chrome / Edge** v LAN | Adresa `http://<IP-PC>:3000` (nebo `https://<IP-PC>:3001` po jednorázovém potvrzení samopodepsaného TLS certifikátu pro kameru/mikrofon); Direct příkazy do pultů předává přes hostitelské PC |
+
+### Živě ověřený hardware &amp; známá omezení
+
+| Oblast | Ověřený stav &amp; upřímné limity |
+| :--- | :--- |
+| **Živě ověřený hardware** | Světelné pulty (LAN TCP a UDP OSC), Behringer X32 (`UDP 10023` OSC a `/meters/0,2`), USB/HDMI UVC capture karty (`~30–80 ms` doložená latence zachycení), GoPro / RTSP IP kamery, Android APK i iPad Safari |
+| **Cílové parametry přenosů** | Plátno Editoru běží na nativním VSync (nebo `30 FPS` Eco režim bez živé kamery); `.webm` záznam až `1080p60` (`14 Mbps` / `256 kbps`); mobilní WebRTC `6 Mbps` (`720p60`) / `10 Mbps` (`1080p60`), mikrofon `10 ms` / `48 kHz` / `128 kbps` Opus |
+| **Známá omezení** | &bull; **Chybí syntetické benchmarky:** Výkon vícevrstvého 4K videa závisí na konkrétní GPU a HW dekodéru v počítači — v repozitáři není tabulka syntetických testů FPS.<br>&bull; **HTTP MJPEG vs NDI:** Trasa `/ndi/stream.mjpg` vysílá neautorizovaný `1280&times;720` (`30`/`60 fps`) HTTP MJPEG stream, nikoliv nativní NewTek NDI SDK.<br>&bull; **Bezpečnostní náhled kamer:** Sekce `Bezpečnost &amp; Monitor` vyžaduje pro RTSP kamery `ffmpeg` v systémové cestě `PATH` (zatímco Editor a `Kamery / Wi-Fi Cam` dekódují RTSP nativně v Node + WebCodecs).<br>&bull; **DSP jevištního mikrofonu:** Obsahuje Gain (`0–200 %`), potlačení ozvěny/šumu, VU metr a volbu výstupu (`setSinkId`), ale nemá samostatný parametrický EQ.<br>&bull; **Orientační pole v Nastavení:** Část polí v Nastavení (vlastní přepis portů, interval záloh `autosaveInterval`, počet rotujících záloh `backupCopies`) ukládá preferenční hodnoty — moduly v runtime používají vestavěné porty a `1500ms` IDB autosave + atomickou náhradu `.simapp_bak`.<br>&bull; **Rozsah inventáře:** Spravuje kategorie, stavy, počty a poznámky — neobsahuje čtečku čárových/QR kódů ani fakturaci půjčovného. |
+
+</details>
+
+---
+
+<a id="technicka-dokumentace"></a>
+## Technická dokumentace (rozklikněte pro podrobnosti)
+
+Potřebujete znát přesné síťové porty, protokoly, pravidla firewallu nebo detailní výčet funkcí? Stačí rozkliknout příslušnou sekci:
+
 <a id="moznosti"></a>
-## Kompletní přehled funkcí a možností SIMapp
+<details>
+<summary>Kompletní technický přehled funkcí (všech 11 modulů a provozních sekcí)</summary>
 
 ### 1. Pracovní prostředí, My Theater &amp; Multi-PC synchronizace
 - **Architektura oken a záložek:** Integruje **11 technických modulů** (`Cue`, `Editor`, `Světelný pult`, `Zvukový pult`, `MIDI`, `Titulky`, `Kamery`, `Sdílení obrazovky`, `Smart světla`, `Output`, `Bezpečnost & Monitor`) v dokovaných záložkách nebo samostatných oknech (**Standalone** s přepínačem **Dock** a **F11 Solo Fullscreen**) a **6 provozních sekcí na Domovské obrazovce** (`Inscenace`, `Inventář`, `Tech Room`, `Ferman`, `Kontakty`, `Připojení`).
-- **Vzhled, jazyk, zkratky &amp; nápověda:** Synchronizovaný **Tmavý / Světlý motiv**, vlastní **barevný akcent pro každé divadlo/scénu**, kompletní **české a anglické (`CS`/`EN`) rozhraní**, ploché **Nastavení aplikace**, vyhledávací přehled **`?` / `Ctrl+/` Klávesových zkratek**, vycentrované potvrzení ukončení s tlačítkem **Uložit projekt** před zavřením aplikace a **40kapitolová vyhledávací F1 Nápověda** rozdělená do 5 skupin (`Začínáme`, `Jádro a navigace`, `Živé představení a pulty`, `Produkce a majetek`, `Nástroje a systém`).
+- **Vzhled, jazyk, zkratky &amp; nápověda:** Synchronizovaný **Tmavý / Světlý motiv**, vlastní **barevný akcent pro každé divadlo/scénu**, kompletní **české a anglické (`CS`/`EN`) rozhraní**, ploché **Nastavení aplikace**, vyhledávací přehled **`?` / `Ctrl+/` Klávesových zkratek**, vycentrované potvrzení ukončení s tlačítkem **Uložit projekt** (uloží rozpracovanou show do `.simapp` ještě před zavřením) a **40kapitolová vyhledávací F1 Nápověda** rozdělená do 5 skupin (`Začínáme`, `Jádro a navigace`, `Živé představení a pulty`, `Produkce a majetek`, `Nástroje a systém`).
 - **Kokpit My Theater (`theater`):**
   - Při otevření divadla paralelně připojuje uložené světelné, zvukové, smart i Astera systémy (`10s` automatické znovupřipojení s respektováním ručního odpojení) a umí plynule přepínat mezi více divadly.
   - Sdružuje 12dlaždicový rozcestník, karty stavu připojení + QR kód, ploché **Řízení programu** (`CUR / NEXT` náhled, `GO [SPACE]`, přepínač mezerníku, tlačítko Confidence a Seznam Cue, příjem povelů z mobilu), globální **Event Log** a **vestavěnou Gmail schránku** (`IMAP :993` + Atom záloha / `SMTP :465`).
@@ -222,10 +296,11 @@ Dostupný v modulu `Kamery` (`1&times;1` až `2&times;2` mřížka `1920&times;1
   - *(Webové prohlížeče a iPad PWA nemají přímé UDP/TCP sockety, proto transparentně přeposílají Direct příkazy přes připojené SIMapp PC pomocí `DIRECT_OSC`.)*
 - **Stage režim, vzdálená kamera &amp; mikrofon:** Ovládání Cue GO/Stop, zrcadlení jevištních povelů/rekvizit, **`10 Mbps` 1080p60 WebRTC kamera** (na Androidu včetně externích USB-C UVC adaptérů) a **`10 ms` Opus jevištní mikrofon**.
 
----
+</details>
 
 <a id="porty"></a>
-## Podporované pulty, síťové mosty a porty
+<details>
+<summary>Technická tabulka podporovaných pultů, protokolů a síťových portů</summary>
 
 | Integrace | Protokol / Přenos | Výchozí port(y) | Možnosti |
 | :--- | :--- | :--- | :--- |
@@ -244,28 +319,11 @@ Dostupný v modulu `Kamery` (`1&times;1` až `2&times;2` mřížka `1920&times;1
 | **Wi-Fi / IP kamery** | RTSP / RTSPS / MJPEG / HLS / ONVIF / RTMP | `UDP 8555/3702`, `TCP 554/1935` | Čistý Node demuxer bez FFmpeg, Digest autorizace, WebCodecs H.264/HEVC, snímky |
 | **Divadelní e-mailový klient** | Gmail / Seznam / O365 IMAP &amp; SMTP | `TCP 993`, `TCP 465 / 587` | Vestavěná schránka + TLS/STARTTLS odesílání příloh A4 PDF |
 
----
-
-<a id="formaty"></a>
-## Formáty souborů a projektové balíčky
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/icons_lineup_cs.png" alt="Registrované typy dokumentů SIMapp" width="760">
-</div>
-
-| Přípona | Popis | Použití |
-| :--- | :--- | :--- |
-| **`.simapp`** | Nekomprimovaný `STORE` ZIP archiv představení (`paints.json`, `media/*`, `midi.json`, `midi_audio/*`, `subtitles.json`, `localstorage.json`, volitelně `lighting.zos`, `manifest.json`) | Horní lišta **Uložit / Načíst show** |
-| **`.paint`** | Samostatný přenosný list Editoru s vrstvami, 49bodovou warp mřížkou, ořezy videa, kamerami, efekty a značkami | Editor &rarr; **Knihovna projektů** |
-| **`.midiset`** | Přenosná zvuková banka 64 padů (`manifest.json` + audio buffery + fadery, DSP FX a MIDI learn mapa); podporuje i import Ableton **`.als`** | Modul MIDI &rarr; **Uložit / Načíst sadu** |
-| **`.zos`** | Uložený stav světelného pultu (JSON export; rozpozná i binární soubory pultu) | Světelné pulty &rarr; **Uložit / Načíst** |
-| **`.simcue.json`** | Samostatný časový scénář Cue Listu a 16 Cart padů | Cue List &rarr; **Export / Import** |
-| **`.csv` / `.srt`** | UTF-8 časované dvoujazyčné skripty jevištních titulků (čtečka scénářů inscenací navíc umí `.txt`/`.pdf`/`.docx`/`.doc`/`.odt`/`.fountain`/`.rtf`) | Titulky &rarr; **Načíst / Exportovat** |
-
----
+</details>
 
 <a id="spolehlivost-bezpecnost"></a>
-## Spolehlivost za provozu, bezpečnost v LAN &amp; důvěra instalátoru
+<details>
+<summary>Technické detaily spolehlivosti, zabezpečení PINem, TLS certifikátu a firewallu</summary>
 
 ### Spolehlivost při představení a obnova stavu
 - **Čistý start představení:** Při běžném spuštění SIMapp vyčistí rozpracovaná dočasná data show (média Editoru, MIDI sadu, rozjeté titulky), aby představení nikdy nezačínalo se zbytky minulé zkoušky — přitom bezpečně zachová uložená divadla, IP adresy pultů i Ferman.
@@ -283,59 +341,14 @@ Dostupný v modulu `Kamery` (`1&times;1` až `2&times;2` mřížka `1920&times;1
 - **Pravidla firewallu:** Instalátor `SIMapp.Setup.exe` (`perMachine` NSIS) a první spuštění serveru registrují pravidla Windows Defenderu pro `SIMapp.exe` a technické TCP/UDP porty (`3000`, `3001`, `1935`, `3032`, `3702`, `4048`, `5353`, `5568`, `6454`, `8000`, `8001`, `8554`, `8555`, `8810`, `8811`, `8830`, `9000`, `10023`, `10024`, `2223`, `30000`, `51325`, `53000`, `53001`), soubory obsahují i dávkové pomocníky (`oprava_firewallu.bat`, `Povolit_Firewall_SIMapp.bat`) a odinstalátor pravidla uklidí.
 
 ### Podpis kódu a kontrolní součty
-- **Windows (`SIMapp.Setup.exe`):** Instalátor je aktuálně **nepodepsaný** (bez komerčního EV Authenticode certifikátu v CI). Systém **Windows SmartScreen** proto může při stažení zobrazit varování o neznámém vydavateli (*Další informace &rarr; Přesto spustit*). Integritní **SHA-512** součty pro automatické aktualizace se ukládají automaticky do souboru [`latest.yml`](https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest/download/latest.yml) *(samostatné soubory `.sha256` se zatím v CI negenerují)*.
+- **Windows (`SIMapp.Setup.exe`):** Instalátor je aktuálně **nepodepsaný** (bez komerčního EV Authenticode certifikátu v CI). Systém **Windows SmartScreen** proto může při stažení zobrazit varování o neznámém vydavateli (*Další informace &rarr; Přesto spustit*). Integritní **SHA-512** součty (`latest.yml`) pro automatické aktualizace používá veřejný kanál `SIMapp-releases`.
 - **Android (`SIMapp-Remote.apk`):** APK je v CI podepisováno stabilním PKCS12 klíčem (`signingConfigs.simapp`), díky čemuž aktualizace zachovávají uložené pulty a PINy.
-
----
-
-<a id="pozadavky-limity"></a>
-## Systémové požadavky, ověřený hardware a známá omezení
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/info_system_requirements_cs.png" alt="Systémové požadavky, ověřený hardware a známá omezení SIMapp" width="100%">
-</div>
-
-<details>
-<summary>Podrobná textová tabulka požadavků (Desktop, Síť, Mobil &amp; Známá omezení)</summary>
-
-### Požadavky na stolní PC / notebook (Windows `x64`)
-
-> **K uvedeným požadavkům:** Parametry vycházejí přímo z architektury SIMapp v kódu (**Electron `43.1.0`** + Chromium GPU, `--max-old-space-size=2048` limit V8 haldy, `4` vlákna dekódování videa, `512 MB + 512 MB` cache disku/médií, `D3D12VideoDecoder`, WebGL 2 PixiJS mřížky, WebRTC `10 Mbps` a nahrávání `1080p60` `.webm`).
-
-| Oblast | Minimum (Cue, pulty &amp; 2D projekce) | Doporučeno (60fps videomapping, více kamer &amp; záznam) | Ověřené chování v kódu |
-| :--- | :--- | :--- | :--- |
-| **Operační systém** | **Windows 10 (64bit `x64`)** | **Windows 10 / 11 (64bit `x64`, aktuální)** | Balíčkováno výhradně jako Windows `x64` NSIS instalátor (`macOS`/`Linux` binárky nejsou); hlídač jedné instance |
-| **Procesor (CPU)** | `4`jádrový `x64` CPU | **`6–8+` jádrový moderní CPU** (`Intel Core i5/i7` 10.+ gen / `Ryzen 5/7` 5000+) | Runtime alokuje **`4` vlákna dekodéru videa**; rezerva pro souběžný RTSP/GoPro demux, MIDI DSP a záznam |
-| **Operační paměť (RAM)** | **`8 GB` RAM** | **`16 GB+` RAM** | Hlavní V8 halda rendereru má strop **`2048 MB`** (`--expose-gc`) + OS, WebGL textury, audio buffery a video snímky |
-| **Grafika (GPU &amp; dekodér)** | GPU s DirectX 12 a WebGL 2 (`d3d12.dll` v systému) | **Dedikovaná GPU (`>= 4 GB VRAM`, NVIDIA GTX/RTX / AMD Radeon)** nebo **Intel Iris Xe / Arc** | Aktivuje **`D3D12VideoDecoder`** + **`PlatformHEVCDecoderSupport`**; nouzové vypnutí v `Nastavení -> Vzhled` |
-| **Diskový prostor (SSD)** | **`2 GB` volného SSD** (`~450 MB` app + `1 GB` cache) | **Rychlé NVMe/SATA SSD** s kapacitou pro vaše show | Chromium využívá `512 MB` disk cache + `512 MB` media cache; Multi-PC sync zvládá `.simapp` archivy až do **`2 GB`** |
-| **Displeje &amp; projektory** | Hlavní monitor operátora `1280&times;720` | **`1920&times;1080`+ pultový monitor + `1–2` rozšířené displeje** | Oddělené výstupy HDMI/DisplayPort/USB-C napájejí bezrámečkový **Stage Presenter** a **Confidence monitor** |
-| **Oprávnění &amp; zvuk** | **Správce (UAC)** při instalaci | **Správce (UAC)** + volitelný **VB-Audio Virtual Cable** | Instalátor (`perMachine: true`) zapisuje firewall pravidla, asociace přípon a volitelně `VBCABLE_Setup_x64.exe` |
-
-### Síťové požadavky, periferie a mobilní zařízení
-
-| Oblast | Minimální / Požadované nastavení | Poznámky a parametry z kódu |
-| :--- | :--- | :--- |
-| **Kabelová technická LAN** | `100 Mbps` Ethernet v režii | **`1 Gbps` kabelový LAN rozvod důrazně doporučen** mezi PC, světelným/zvukovým pultem a Wi-Fi AP pro spolehlivý OSC, Art-Net (`6454`), sACN (`5568`), TCP mosty (`3032`/`30000`/`51325`) a `10 Mbps` kamery |
-| **Wi-Fi (mobily / GoPro)** | Stejná podsíť s **vypnutou izolací klientů (AP Isolation OFF)** | Doporučena vyhrazená **5 GHz Wi-Fi (802.11ac / Wi-Fi 6)**; izolace klientů blokuje mDNS (`5353`), UDP objevování (`3000`), ONVIF (`3702`) i přímé příkazy do pultů |
-| **Kamery / MIDI / BLE / FFmpeg** | Volitelně dle nasazení | Standardní **USB 3.0 UVC / HDMI** karty (`~30–80 ms` latence), **USB MIDI** (Akai APC Mini auto-map), **Bluetooth LE** (`enable-web-bluetooth` pro probuzení GoPro), volitelný **`ffmpeg` v `PATH`** *(jen pro `Bezpečnost & Monitor` RTSP náhledy; hlavní Editor a Kamery dekódují RTSP nativně přes Node + WebCodecs)* |
-| **Android APK (`SIMapp-Remote.apk`)** | **Android 6.0+ (`minSdkVersion 23`, target SDK `35`)** | Nativní Capacitor 7 Java aplikace (`~4 MB`); váže pultovou komunikaci natvrdo na **`TRANSPORT_WIFI`**; podporuje **USB-C UVC adaptéry** a `10 ms` Opus Stage Mic |
-| **iPad / iOS / Webový prohlížeč** | Aktuální **iPadOS/iOS Safari** nebo **Chrome / Edge** v LAN | Adresa `http://<IP-PC>:3000` (nebo `https://<IP-PC>:3001` po jednorázovém potvrzení samopodepsaného TLS certifikátu pro kameru/mikrofon); Direct příkazy do pultů předává přes hostitelské PC |
-
-### Živě ověřený hardware &amp; známá omezení
-
-| Oblast | Ověřený stav &amp; upřímné limity |
-| :--- | :--- |
-| **Živě ověřený hardware** | Světelné pulty (LAN TCP a UDP OSC), Behringer X32 (`UDP 10023` OSC a `/meters/0,2`), USB/HDMI UVC capture karty (`~30–80 ms` doložená latence zachycení), GoPro / RTSP IP kamery, Android APK i iPad Safari |
-| **Cílové parametry přenosů** | Plátno Editoru běží na nativním VSync (nebo `30 FPS` Eco režim bez živé kamery); `.webm` záznam až `1080p60` (`14 Mbps` / `256 kbps`); mobilní WebRTC `6 Mbps` (`720p60`) / `10 Mbps` (`1080p60`), mikrofon `10 ms` / `48 kHz` / `128 kbps` Opus |
-| **Známá omezení** | &bull; **Chybí syntetické benchmarky:** Výkon vícevrstvého 4K videa závisí na konkrétní GPU a HW dekodéru v počítači — v repozitáři není tabulka syntetických testů FPS.<br>&bull; **HTTP MJPEG vs NDI:** Trasa `/ndi/stream.mjpg` vysílá neautorizovaný `1280&times;720` (`30`/`60 fps`) HTTP MJPEG stream, nikoliv nativní NewTek NDI SDK.<br>&bull; **Bezpečnostní náhled kamer:** Sekce `Bezpečnost &amp; Monitor` vyžaduje pro RTSP kamery `ffmpeg` v systémové cestě `PATH` (zatímco Editor a `Kamery / Wi-Fi Cam` dekódují RTSP nativně v Node + WebCodecs).<br>&bull; **DSP jevištního mikrofonu:** Obsahuje Gain (`0–200 %`), potlačení ozvěny/šumu, VU metr a volbu výstupu (`setSinkId`), ale nemá samostatný parametrický EQ.<br>&bull; **Orientační pole v Nastavení:** Část polí v Nastavení (vlastní přepis portů, interval záloh `autosaveInterval`, počet rotujících záloh `backupCopies`) ukládá preferenční hodnoty — moduly v runtime používají vestavěné porty a `1500ms` IDB autosave + atomickou náhradu `.simapp_bak`.<br>&bull; **Rozsah inventáře:** Spravuje kategorie, stavy, počty a poznámky — neobsahuje čtečku čárových/QR kódů ani fakturaci půjčovného. |
 
 </details>
 
----
-
 <a id="jazyky"></a>
-## Kódovací jazyky, technologie a přehled verzí
+<details>
+<summary>Kódovací jazyky, technologie, přehled verzí a licence</summary>
 
 | Oblast aplikace | Kódovací jazyky a klíčové technologie |
 | :--- | :--- |
@@ -346,12 +359,14 @@ Dostupný v modulu `Kamery` (`1&times;1` až `2&times;2` mřížka `1920&times;1
 | **Mobilní aplikace** | **Capacitor 7** (nativní Java Android `.apk` s `DirectConsoleUdpBridge`), **PWA** (`sw.js`, iPad/iOS a mobilní prohlížeč) |
 
 ### Přehled verzí a licence
-- **`v1.0.1` (Aktuální milník):** Dedikované plochy v plochém designu pro **grandMA3** (`OSC` + Lua Bridge + Web Remote), **grandMA2** (`Telnet 30000` + Web Remote) a **ETC Eos** (`TCP 3032` SLIP + Direct Selects); 3krokový **Show Converter** mezi světelnými pulty (MVR, GDTF, USITT ASCII, Eos CSV, MA3/MA2 XML); samostatné zvukové pulty **Behringer X-Air** (`10024`), **Behringer WING** (`2223` + přímé mobilní ovládání v APK), **Allen &amp; Heath SQ/Avantis** (`TCP MIDI 51325` + Cue `ah:*`) a **DiGiCo SD/Quantum** (`8000/8001`); výchozí režimy **Generic / Generic OSC** po instalaci; sjednocený zelený Switcher zcela vlevo s ikonkou hvězdičky u všech pultů; firewall pravidla pro TCP `3032/30000/51325` a 40kapitolová Nápověda s mapami tlačítek. Kompletní seznam vydání v [**Releases**](https://github.com/michaelsimandl-cell/SIMapp-releases/releases).
+- **`v1.0.1` (Aktuální vydání):** Dedikované plochy v plochém designu pro **grandMA3** (`OSC` + Lua Bridge + Web Remote), **grandMA2** (`Telnet 30000` + Web Remote) a **ETC Eos** (`TCP 3032` SLIP + Direct Selects); 3krokový **Show Converter** mezi světelnými pulty (MVR, GDTF, USITT ASCII, Eos CSV, MA3/MA2 XML); samostatné zvukové pulty **Behringer X-Air** (`10024`), **Behringer WING** (`2223` + přímé mobilní ovládání v APK), **Allen &amp; Heath SQ/Avantis** (`TCP MIDI 51325` + Cue `ah:*`) a **DiGiCo SD/Quantum** (`8000/8001`); výchozí režimy **Generic / Generic OSC** po instalaci; sjednocený zelený Switcher zcela vlevo s ikonkou hvězdičky u všech pultů; firewall pravidla pro TCP `3032/30000/51325`; 40kapitolová Nápověda s mapami tlačítek; plochý redesign **Program Control**, **Nastavení aplikace**, **Klávesových zkratek**, dialogu ukončení s tlačítkem **Uložit projekt**, **lišty přehrávání videa**, **posuvníků v Properties** a okna **NDI &amp; IP Stream Manager**; a responzivní **fadery světelných i zvukových pultů**. Kompletní seznam vydání v [**Releases**](https://github.com/michaelsimandl-cell/SIMapp-releases/releases).
 - **`v1.0.0`:** Sjednocené číslování desktopu i Android APK; opravy přímého ovládání Lighting Console a Behringer X32 Direct (`SOLO`, `MuteGrp`, 3místný `Headamp`, `/meters` VU, vazba Wi-Fi LAN a `262 KB` UDP buffer); barevné oddělení Channels (modrá) a Playbacks (rudá); čistá Cue bez předvyplněných akcí, MIDI Pady `1/2` + fade a vazba titulků přes ID; plynule rolovací seznam 13+ listů Google Sheets ve Fermanu; v Editoru izolované ztlumení jen skrytého média, přepis názvu dvojklikem, rychlost videa `0.1x–4.0x` + zpětný chod, `85ms` jednokrokové `Šipky nahoru/dolů`, VSync ticker Crossfade (`<= 110ms` video pre-roll) a vzdálená cloudová pojistka Ed25519 (režim Trial &amp; povinné aktualizace).
-- **Licence / Veřejný náhled &amp; Trial podmínky:** **SIMapp Studio Suite** a **SIMapp Remote** jsou proprietární software autora **Michaela Simandla** (**všechna práva vyhrazena**). Zdrojový kód je spravován soukromě (`michaelsimandl-cell/SIMapp`). Veřejné instalátory zde jsou **náhledové edice připravené pro licencování (`Trial-Ready Preview`)**: během testování běží v režimu `free-testing`, ale autor může kdykoli vzdáleně aktivovat ověřování placené licence (`mode: licensed`) nebo vyžadovat povinnou aktualizaci (`minPcVersion` / `minAndroidVersion`). V aktivovaném licenčním režimu bez platného klíče / `.simlic` certifikátu (nebo po 21 dnech offline provozu) se desktopová verze spustí v **Trial režimu** — s čistou prázdnou relací bez ukládání show/PDF/exportů a s vodoznakem na výstupu (uvedeno i v EULA instalátoru a v sekci `Nastavení -> O aplikaci`).
+- **Licence a podmínky veřejné edice:** **SIMapp Studio Suite** a **SIMapp Remote** jsou proprietární software autora **Michaela Simandla** (**všechna práva vyhrazena**). Veřejná vydání obsahují automatické aktualizace a připravený režim Trial/Licence.
+
+</details>
 
 <br>
 
 <div align="center">
-  <sub><strong>SIMapp Studio Suite</strong> &bull; Autor: <strong>Michael Simandl</strong> &bull; Veřejný přehled vydání: <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases">github.com/michaelsimandl-cell/SIMapp-releases</a></sub>
+  <sub><strong>SIMapp Studio Suite</strong> &bull; Autor: <strong>Michael Simandl</strong> &bull; Veřejná vydání: <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases">github.com/michaelsimandl-cell/SIMapp/releases</a></sub>
 </div>
