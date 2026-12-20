@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/hero_panel_cs_v1.0.1b.png" alt="SIMapp Studio Suite — Řízení divadelních představení, 60fps live media server, tmavý i světlý režim a kódovací jazyky" width="100%">
+<img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/hero_panel_cs_v1.0.1c.png" alt="SIMapp Studio Suite — Řízení divadelních představení, 60fps live media server, tmavý i světlý režim a kódovací jazyky" width="100%">
 
 
 <p>
@@ -339,7 +339,7 @@ Dostupný v modulu `Kamery` (`1&times;1` až `2&times;2` mřížka `1920&times;1
 
 | Oblast aplikace | Kódovací jazyky a klíčové technologie |
 | :--- | :--- |
-| **Zastoupení kódovacích jazyků** | **JavaScript (65,3 %)**, **HTML (25,5 %)**, **CSS (8,1 %)**, **Java (0,8 %)**, **PowerShell / NSIS (0,2 %)** *(sledovaný zdrojový kód 12,6 MB)* |
+| **Zastoupení kódovacích jazyků** | **JavaScript (65,3 %)**, **HTML (25,4 %)**, **CSS (8,2 %)**, **Java (0,8 %)**, **PowerShell / NSIS (0,2 %)** *(sledovaný zdrojový kód 12,7 MB)* |
 | **Desktop aplikace** | **JavaScript (ES6+)**, **Electron `43.1.0`**, **Express 5**, **HTML5**, **CSS3**, `electron-builder` (NSIS instalátor), `electron-updater` |
 | **Grafika &amp; video engine** | **PixiJS / WebGL** (`AlphaMaskMeshMaterial`, 49bodová warp síť, GLSL filtry), **`D3D12VideoDecoder`**, **WebCodecs (`VideoDecoder`)**, `requestVideoFrameCallback`, dvojitě bufferovaný Presenter |
 | **Síť, kamery &amp; pulty** | **Node.js** (`dgram`, `net`, `ws`, vlastní `MpegTsDemuxer`, `RtspStreamClient`, `RtmpIngestServer`), **Lighting Console TCP/OSC**, **OSC**, **Art-Net DMX**, **BLE**, **WebRTC + WebAudio (`10 ms` Opus)**, **Web MIDI** |
