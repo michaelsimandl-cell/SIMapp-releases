@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/hero_panel_en_v1.0.1c.png" alt="SIMapp Studio Suite — Theater Show Control, 60fps Live Media Server, Dark & Light Modes & Codebase Languages" width="100%">
+<img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/hero_panel_en_v1.0.2.png" alt="SIMapp Studio Suite — Theater Show Control, 60fps Live Media Server, Dark & Light Modes & Codebase Languages" width="100%">
 
 <p>
-  <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest"><img src="https://img.shields.io/badge/Version-v1.0.1-38bdf8?style=for-the-badge" alt="Latest Release"></a>
+  <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest"><img src="https://img.shields.io/badge/Version-v1.0.2-38bdf8?style=for-the-badge" alt="Latest Release"></a>
   <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases"><img src="https://img.shields.io/badge/Edition-Trial--Ready%20Preview-3b82f6?style=for-the-badge" alt="Trial-Ready Public Preview"></a>
   <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest/download/SIMapp.Setup.exe"><img src="https://img.shields.io/badge/Windows-.exe-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows Installer"></a>
   <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest/download/SIMapp-Remote.apk"><img src="https://img.shields.io/badge/Android-.apk-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Download Android APK"></a>
@@ -46,7 +46,7 @@
 ### What's New in the Latest Release
 
 <div align="center">
-  <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest"><img src="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/download/v1.0.1/release_whats_new_en.png" alt="SIMapp Latest Release What's New Infographic" width="100%"></a>
+  <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest"><img src="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/download/v1.0.2/release_whats_new_en.png" alt="SIMapp Latest Release What's New Infographic" width="100%"></a>
 </div>
 
 ---
@@ -76,14 +76,14 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>3. GPU Editor, Projection Mapping &amp; Live FX</h4>
+      <h4>3. GPU Editor, Projection Mapping &amp; 80-Step Undo</h4>
       <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/editor_mapping.png" alt="SIMapp Editor Canvas" width="100%">
-      <p>Shape video, images, text, and live cameras onto any stage surface using smooth warp grids, custom masks, drawing brushes, and fluid effects. Keep private backstage <em>Marks</em> hidden from the audience, adjust playback speed or reverse video, and crossfade smoothly between scenes.</p>
+      <p>Shape video, images, text, and live cameras onto any stage surface using 49-pt warp grids, custom masks, drawing brushes, and fluid effects — now backed by a deep <strong>80-step Undo/Redo</strong> engine and a flat floating <code>Media Audio Mixer</code>. Keep private backstage <em>Marks</em> hidden from the audience, adjust playback speed or reverse video, and crossfade smoothly between scenes.</p>
     </td>
     <td width="50%" valign="top">
-      <h4>4. Output Calibration, Stage Presenter &amp; Streaming</h4>
+      <h4>4. Multi-Screen Outputs, Calibration &amp; NDI Camera</h4>
       <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/output_v101.png" alt="SIMapp Output Calibration & Homography" width="100%">
-      <p>Align projectors quickly with corner-pin calibration, soft-edge blending for multi-projector setups, and color tuning. Send a distraction-free fullscreen image to the stage with instant <strong>Blackout</strong> and <strong>Freeze</strong>, stream live to OBS/vMix over LAN, or record the show.</p>
+      <p>Drive multiple physical displays simultaneously via <strong>Multi-Screen Presenter Outputs</strong> (Mirror, Subtitles Only, Clean Canvas, Camera, or Slice) with corner-pin calibration, soft-edge blending, instant <strong>Blackout</strong> / <strong>Freeze</strong>, 1080p60 recording, and an independent <strong>NDI Camera / PiP source selector</strong> + audio.</p>
     </td>
   </tr>
   <tr>
@@ -93,9 +93,9 @@
       <p>Bring any camera straight onto the stage or into a multi-view monitor: HDMI/USB capture cards, wireless IP/RTSP cameras, direct GoPro feeds (over USB-C, Wi-Fi, or Bluetooth wake), or your phone's camera streaming live over Wi-Fi.</p>
     </td>
     <td width="50%" valign="top">
-      <h4>6. Lighting Consoles &amp; Show Converter</h4>
-      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/lights_ma3_v101.png" alt="MA Lighting grandMA3 Workspace in SIMapp" width="100%">
-      <p>Control your lighting desk from a tailored interface for <strong>grandMA3</strong>, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/lights_ma2.png"><strong>grandMA2</strong></a>, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/lights_eos.png"><strong>ETC Eos</strong></a>, or <strong>Generic OSC</strong> — with Art-Net DMX and a built-in <strong>Show Converter</strong> to move lighting cues and patches between different console brands.</p>
+      <h4>6. Lighting Consoles, Stage Plan &amp; Show Converter</h4>
+      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/lights_ma3_v102.png" alt="MA Lighting grandMA3 Workspace in SIMapp v1.0.2" width="100%">
+      <p>Control your lighting desk from tailored flat workspaces for <strong>grandMA3</strong>, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/lights_ma2.png"><strong>grandMA2</strong></a>, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/lights_eos.png"><strong>ETC Eos</strong></a>, or <strong>Generic OSC</strong> — with Art-Net DMX, a 1-click green <strong>Stage Plan</strong> wiring viewer right in every desk header, and the 3-step <strong>Show Converter</strong>.</p>
     </td>
   </tr>
   <tr>
@@ -114,24 +114,36 @@
     <td width="50%" valign="top">
       <h4>9. Schedule (Call Sheet), Shows, Team &amp; Inventory</h4>
       <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/ferman.png?v=2" alt="Schedule Call Sheet" width="100%">
-      <p>Keep rehearsals and performances organized with an offline calendar &amp; Google Sheets sync that spots cast, crew, venue, and gear conflicts automatically — alongside <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/shows.png?v=2">Show dossiers &amp; Script Reader</a>, team contacts, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/inventory.png?v=2">Inventory tracking</a>, and A4 PDF email dispatch.</p>
+      <p>Keep rehearsals and performances organized with an offline calendar &amp; Google Sheets sync that spots cast, crew, venue, and gear conflicts automatically — alongside <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/shows_v102.png">Show dossiers &amp; Script Reader</a>, team contacts, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/inventory.png?v=2">Inventory tracking</a>, and A4 PDF email dispatch.</p>
     </td>
     <td width="50%" valign="top">
       <h4>10. Mobile Remote (Android APK &amp; iPad)</h4>
       <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/info_remote_ecosystem.png?v=2" alt="SIMapp Mobile & Multi-PC Ecosystem" width="100%">
-      <p>Pair phones or tablets in seconds with a QR code or PIN. Fire cues from backstage, mix X32/X-Air/WING/Eos or Lighting desks <strong>directly from the Android app even without a PC</strong>, stream a phone camera or stage mic, and sync multiple SIMapp computers on the network (<a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/connections.png">Connections view</a>).</p>
+      <p>Pair phones or tablets in seconds with a QR code or PIN. Fire cues from backstage, inspect your active <strong>Stage Plan</strong> wiring diagram right on Android, mix X32/X-Air/WING/Eos or Lighting desks <strong>directly from the Android app even without a PC</strong>, stream a phone camera or stage mic, and sync multiple PCs (<a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/connections.png">Connections view</a>).</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>11. Smart Lights, Astera CRMX &amp; Stage Props</h4>
+      <h4>11. Cue Studio, SMPTE Timecode &amp; Fade Curves</h4>
+      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/program_v102.png" alt="SIMapp v1.0.2 Cue Studio & Live SVG Fade Envelope" width="100%">
+      <p>Run synchronized lighting, sound, subtitle, and projection cues with flat icon strips, live SVG <strong>Fade &amp; Envelope</strong> timelines, categorized <strong>Tile Picker</strong> modals, discrete <code>Ch 1–8</code> audio + Auto-Ducking, <strong>SMPTE MTC/LTC Timecode</strong>, <strong>Stream Deck / Companion API</strong>, A4 <strong>Show Book PDF</strong>, and smooth <code>Panic Fade 1.5s</code>.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>12. Interactive Stage Plot &amp; Wiring Studio</h4>
+      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/shows_stageplot_v102.png" alt="SIMapp Stage Plot & Wiring Studio in Shows" width="100%">
+      <p>Draw complete technical stage plans inside <strong>Shows</strong> using <strong>39 theatrical symbols</strong> across 4 categories, <strong>6 color-coded cable types</strong> (DMX512, Power, XLR, Network, Video, Speaker), stage outlines, and 1-click <strong>Import Show Gear</strong> — then open read-only wiring plans from Cue, Lighting consoles, or Android.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>13. Smart Lights, Astera CRMX &amp; Stage Props</h4>
       <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/smartlights.png" alt="Smart Lights, Astera & Relay Guard" width="100%">
       <p>Control wireless Astera tubes, WLED pixel strips, sACN fixtures, smart bulbs, and stage power relays from one screen — complete with battery monitoring and a built-in Hazer Guard that keeps smoke machines safe from accidental dimming.</p>
     </td>
     <td width="50%" valign="top">
-      <h4>12. Clean Settings, Shortcuts &amp; Built-In Guide</h4>
+      <h4>14. Clean Settings, Shortcuts &amp; Built-In Guide</h4>
       <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/settings_v101.png" alt="Flat Application Settings & Theme Controls" width="100%">
-      <p>Switch seamlessly between Dark and Light themes or English and Czech at any time, look up every hotkey with <code>?</code>, protect your show when closing with one-click <strong>Save Project</strong>, and browse an interactive <strong>40-chapter Help Guide (<code>F1</code>)</strong>.</p>
+      <p>Switch seamlessly between Dark and Light themes or English and Czech at any time, look up every hotkey with <code>?</code>, protect your show when closing with one-click <strong>Save Project</strong>, and browse an updated <strong>40-chapter Help Guide (<code>F1</code>)</strong>.</p>
     </td>
   </tr>
 </table>
@@ -229,9 +241,10 @@ Need exact network ports, protocol specifications, security details, or the full
   - LAN / HTTPS-Tunnel peer sync (`/api/sync/*`, protected by `X-SIMapp-Pin`, `2 GB` project archive cap) with **Push** or **Pull** across **7 selectable modules**: Active `.simapp` Project, Shows, Schedule, Inventory, Contacts &amp; Team, Theater Profile (automatically stripping PINs and SMTP/IMAP credentials), and Audio Console Mix.
   - Supports **Smart Merge (Keep Unique)** or **Full Overwrite (Mirror)** and writes an automatic pre-import restore snapshot (`latest_sync_backup.json` + one-click **Undo Last Sync**).
 
-### 2. Show Cue Engine (`Cue`) &amp; Web Remote Desktop (`/control`)
-- **Cue List &amp; Cart Surface:** **11-column Cue List** + **16-Pad Sound Cart grid**. Clicking **`+ Add Cue`** creates a clean, empty cue (`0s` pre-wait/duration/post-wait, `manual` continue, `1000ms` S-curve fade) with **no forced pre-filled device actions**.
-- **Timing &amp; Execution Controls:** Per-cue `PreWait`, `Duration`, `PostWait`, and per-task `Delay (s)`; toolbar triggers for **`GO` (`Space`)**, **`STANDBY CUE`**, **`Fade All`**, **`Panic`** (stops active cues, audio, Cart pads, Stage Phones, and relays `REMOTE_STOP`), **`Preload` (`L`)**, **`Reset` (`R`)**, `LIVE MODE`, keyboard cursor navigation (`PageUp`/`ArrowUp`/`ArrowDown`), and **`KeyP`** audio pause/resume.
+### 2. Show Cue Engine (`Cue`), Timecode, Show Book &amp; Companion (`/api/v1/*`)
+- **Cue List, Flat Inspector &amp; Cart Surface:** **11-column Cue List** + **16-Pad Sound Cart grid**. Clicking **`+ Add Cue`** opens a categorized **Tile Picker** modal (instant search + double-click add) or creates a clean empty cue (`0s` pre-wait/duration/post-wait, `manual` continue, `1000ms` S-curve fade). The flat Inspector features a live SVG **Fade &amp; Envelope** curve preview with quick fade buttons (`Cut`, `0.5s`, `1.5s`, `3s`) and segmented curve/advance controls.
+- **Timing, Multi-Channel Cue Audio, Playlists &amp; Execution Controls:** Per-cue `PreWait`, `Duration`, `PostWait`, and per-task `Delay (s)`; flat toolbar icon strips for **`GO` (`Space`)**, **`STANDBY CUE`**, **`Fade All`**, **`Panic Fade 1.5s` (`Ctrl+Shift+P`)** smoothly ramping down running Cue/Cart audio + playlists + Smart Lights + stage phones, **`Panic`** (0ms stop), **`Preload` (`L`)**, **`Reset` (`R`)**, printable A4 **`Show Book` PDF** export (`showbook-export.js`), emerald **`Stage Plan`** popup viewer, **`LIVE MODE`**, and `KeyP` audio pause/resume. Audio &amp; Playlist tasks support discrete output channel routing (`Stereo`, `Mono`, `Ch 1–8`, `Pair 3-4 / 5-6 / 7-8`) and **Auto-Ducking** (`Normal`, `Duckable`, `Trigger` with attenuation % &amp; release ms).
+- **SMPTE Timecode &amp; Stream Deck / Bitfocus Companion:** Built-in **`timecode-engine.js`** supports **MIDI Timecode (MTC)**, **Audio LTC** line input, and an internal **Rehearsal Clock** across `24`, `25`, `29.97 DF`, and `30 fps` to fire matching `HH:MM:SS:FF` Cue rows automatically. Companion / Stream Deck REST &amp; WebSocket endpoints (`/api/v1/*` on TCP `3000`) expose live cues and transport triggers.
 - **External OSC Control &amp; Packaging:** Built-in **`UDP :53001`** OSC listener accepting `/simapp/cue/go`, `/simapp/go`, `/simapp/panic`, `/simapp/stop`, and `/simapp/cue/start/<num>`; imports/exports **`.simcue.json`** standalone scripts as well as full `.simapp` ZIP archives.
 - **16 Verified Cue Task Types:**
   - **Lighting Desks &amp; FX:** Lighting Console OSC, ETC Eos OSC (`eos-osc`), grandMA OSC (`gma-osc`), QLab OSC (`qlab-osc`), Smart Lights (`smart-lights`).
@@ -240,7 +253,7 @@ Need exact network ports, protocol specifications, security details, or the full
 - **Web Remote Desktop (`/control`):** PIN-protected browser operator view streaming the host SIMapp desktop as MJPEG over HTTPS/HTTP (`15s` WS keepalive) with remote mouse/keyboard input and live operator kick/revoke support.
 
 ### 3. GPU Editor (`Editor`) — Projection Mapping, Media, Draw, Fluid FX &amp; Marks
-- **5-Layer Hybrid Canvas (`1200&times;800`):** Stacks PixiJS WebGL media meshes (`#media-viewport`), 2D raster strokes (`#main-canvas`), procedural 2D fluid FX (`#fx-canvas`), private backstage marks (`#marks-canvas`), and interactive preview (`#preview-canvas`) with per-layer `renderZone` ordering (`UNDER_ALL`, `BETWEEN`, `OVER_ALL`) and `Linked Groups`.
+- **5-Layer Hybrid Canvas &amp; 80-Step Undo/Redo (`1200&times;800`):** Stacks PixiJS WebGL media meshes (`#media-viewport`), 2D raster strokes (`#main-canvas`), procedural 2D fluid FX (`#fx-canvas`), private backstage marks (`#marks-canvas`), and interactive preview (`#preview-canvas`) with per-layer `renderZone` ordering (`UNDER_ALL`, `BETWEEN`, `OVER_ALL`), `Linked Groups`, and a deep **80-step full-canvas Undo/Redo** stack (`Ctrl+Z` / `Ctrl+Y` + workspace header button).
 - **49-Point (`7&times;7`) Non-Linear Warp Mesh:** Every individual media, camera, shape, or text layer receives a `7&times;7` vertex grid (`72` triangles). Supports corner scaling, `Shift` Aspect Lock, `Alt+Drag` free per-vertex keystone/curve warping, `N/S/E/W` edge pulling, `Reset Mesh`, `Fill Sheet`, and `Fit Grid` (auto-trims transparent edges `alpha > 4`).
 - **Warp-Accurate Crop &amp; Slice:** Non-destructive `PIXI.Graphics` cropping across `Edges` (`0–95%` Top/Bottom/Left/Right + quick `1/2` halves), `Corners` (8-point octagonal chamfers), and `Shapes` (`Rectangle`, `36-pt Circle/Oval`, `Diamond`, `Triangle`) projected through bilinear mesh coordinates so crops follow curved warps.
 - **Masking, Booleans &amp; Shader FX:** Multi-select boolean **`Merge to Shape`**, **`Subtract Hole`**, and **`Fill Shape with Live FX`**; **Alpha Silhouette Masking (`Insert Into Layer`)** via custom `AlphaMaskMeshMaterial` supporting `Cover`/`Contain`/`Stretch`, `25–300%` inner zoom, and `X/Y` 2D pan pad; per-layer `NORMAL`/`ADD`/`MULTIPLY` blend modes, color tint, GLSL `ChromaKeyFilter`, and GLSL `GrayFilter`.
@@ -253,9 +266,9 @@ Need exact network ports, protocol specifications, security details, or the full
   - **Private Stage Marks &amp; Isolated Mute:** Dedicated straight/freehand backstage marks and any object flagged `MARK` vanish cleanly on **`Hide Marks`** or **`Hide in Presenter`**, automatically muting ONLY hidden media while leaving other active sheet audio playing.
   - **Instant Overwrite Rename &amp; Smooth Sheet Transitions:** Double-clicking any layer or `Name` field auto-selects all text for immediate overwrite (`Enter` commits). Supports **`Cut`**, **`Dip to Black`**, and VSync **`Pixi Ticker Crossfade`** (`0.0–10.0s`, smoothstep `out + in = 1.0`, `<= 110ms` video pre-roll gate, exact-ID continuous video/camera audio handover), Auto-Advance (`>= 0.5s`), and **`85ms`-debounced single-step `ArrowUp`/`ArrowDown`** navigation.
 
-### 4. Stage Presenter, Output Calibration, Confidence, Screen Share &amp; Recording
-- **Stage Presenter (`presenter`):** Borderless fullscreen projector window assigned to any Windows display ID; double-buffered `1200&times;800` output (`Fill`/`Cover`/`Fit` scale modes via `F10`/`S`/`Alt+A`), silent OSD (no toast popups on stage screen), **`Blackout (B)`** (`0.35s` opacity ramp + recording isolation), and **`Freeze (F)`** frame lock.
-- **Output Calibration (`output`):** True `4&times;4` CSS `matrix3d` **8-point projective homography** solver (`TL/TR/BL/BR` Corner Pin to `0.1%` precision via arrow keys &amp; `1–4` hotkeys), Scale/Offset/Rotation/Flip, **Edge Crop &amp; Soft-Edge Feather** (`0–25%` gradient masks for multi-projector overlap), Color adjustment (`Brightness`, `Contrast`, `Saturation`, `Hue`, `Warmth/Sepia`, and `Black Lift 0–25%`), alignment Test Cards (`Grid`, `White`, `Gray`), `V1–V3` presets + `.json` export/import, `10 FPS` live warp preview, and remote Sheet Switcher.
+### 4. Multi-Screen Presenter, Output Calibration, Confidence &amp; NDI Camera Stream
+- **Multi-Screen Stage Presenter (`presenter`):** Configures independent `Output 1..N` projector/display roles (`Full Mirror`, `Subtitles Only`, `Clean Stage Canvas`, `Live Camera Feed`, `Screen Slice`), borderless fullscreen placement (`F10`/`S`/`Alt+A`), `Launch All Enabled` startup, silent OSD (no toast popups on stage screen), **`Blackout (B)`** (`0.35s` opacity ramp + recording isolation), and **`Freeze (F)`** frame lock.
+- **Output Calibration (`output`), Recorder &amp; NDI Camera Selector:** True `4&times;4` CSS `matrix3d` **8-point projective homography** solver, Soft-Edge Feather (`0–25%`), Color adjustment (`Black Lift 0–25%`), `V1–V3` presets, `1920&times;1080 @ 60 fps` `.webm` recording, and a **`1280&times;720` HTTP MJPEG stream** on `/ndi` &amp; `/ndi/stream.mjpg` with independent **Presenter / Camera / Both PiP** source switching, local webcam selector, and WebRTC NDI Audio forwarding.
 - **Confidence Monitor (`confidence`):** Backstage display showing live clock, act timer (`STANDBY` after `30s` idle), Current/Next cue, scene name, checklist/notes, theme sync, and `Spacebar` GO feedback.
 - **Screen Share Compositor (`screenshare`):** `1920&times;1080` `1&times;1`, `1&times;2H`, `1&times;2V`, and `2&times;2` desktop source mixer (`electronAPI.getDesktopSources()`) with CPU Chroma Key (`Tolerance`/`Smoothness`/Eyedropper), Alpha, Rotation, Flip, `12` blend modes, color filters, and direct injection into Editor/Presenter sheets.
 - **HD Recording &amp; HTTP MJPEG LAN Stream:** Records live stage output at **`1920&times;1080 @ 60 fps` `.webm`** (`VP8`/`VP9`/`H.264` + `Opus`; Editor encoder targets `14 Mbps` video / `256 kbps` audio). Broadcasts a live **`1280&times;720` HTTP MJPEG stream (`30` or `60 fps`)** on `/ndi` &amp; `/ndi/stream.mjpg` (`:3000` / `:3001`, JSON status at `/ndi/status`). *(Note: Uses pure HTTP `multipart/x-mixed-replace` MJPEG rather than proprietary NewTek NDI SDK; external NDI Tools can optionally capture the output window if NDI discovery is required.)*
@@ -282,9 +295,10 @@ Shared seamlessly between `Camera Mode` (`1&times;1` to `2&times;2` `1920&times;
 - **64-Pad Sampler &amp; DSP Rack:** Fixed `8&times;8` polyphonic pad matrix (`8` columns &times; `8` rows; 1 active sample per column with automatic choke/crossfade, `8` columns simultaneous), `8` column faders (`M`/`S`/VU) + Stereo Master (`25 FPS` meters + Panic), **16 Master DSP FX** (`Lowpass`, `Bass Boost`, `Echo`, `2.5s Reverb`, `Highpass`, `Distortion`, `Tremolo`, `Flanger`, `Trance Gater`, `Bitcrusher`, `Phaser`, `Vinyl Brake`, `Pitch Shift`, `Auto-Pan`, `Beat Repeat`, `Sub-Bass`), BPM (`30–300`) Quantize (`none` to `8 bars`/triplets), `sine`/`cosine` Fade In/Out, Loop/Trim `IN/OUT`, `0.1–3.0x` Speed, `±24st` Pitch, **Web MIDI** right-click Learn, bidirectional LED mapping (**Akai APC Mini** auto-map), `.midiset` ZIP banks, Ableton `.als` import, and background audio persistence while Editor stays open.
 - **Stage Subtitles:** Strict UTF-8 **`.csv` &amp; `.srt`** import/export, bilingual Primary/Secondary lines (stacked, side-by-side, or 2 independent boxes), **`15` fonts**, Bold/Color/Scale (`0.5–3.0x`)/Global X-Y + per-row style pins, exact **ID-linked Cue addressing (`goto-id`)**, Autoplay (`0.5–60s`), Auto-Follow countdown timers, **2-Step Blank Mode** (auto blackout between cues), crisp `1920&times;1080` vector Presenter overlay, and transparent-when-live Editor rendering.
 
-### 9. Production Management (`Schedule`, `Shows`, `Crew`, `Inventory`, `E-mail`)
+### 9. Production Management (`Schedule`, `Shows`, `Stage Plot`, `Crew`, `Inventory`, `E-mail`)
+- **Stage Plot &amp; Wiring Studio (`Shows → Stage Plot & Wiring`):** Built-in stage planning studio (`stageplot-symbols.js` + `show-stageplot.js`) with **39 theatrical symbols** across **4 categories** (*Lighting Rig, Audio &amp; Mics, Stage &amp; Video, Power &amp; Staging*), **6 color-coded cable types** (`DMX512`, `Power`, `XLR`, `Network`, `SDI / HDMI`, `Speaker`), curved wiring, Stage Outline blueprint, freehand drawing, notes, and 1-click **Import Show Gear**. Exportable directly inside `Stage Plot &amp; Setup` Print Studio / **Show Book PDF** and readable everywhere via the green **Stage Plan** button inside Cue, Lighting consoles, and Android Remote.
 - **Schedule / Call Sheet (`Ferman`):** Offline chronological **Cards** &amp; monthly **Calendar** views plus multi-tab **Google Sheets** sync (`batch 4`, `All Tabs` merge, one-click row/sheet offline copy), automatic season-boundary &amp; rollover year inference, and live **Conflict Detection** across overlapping times for **Venues**, **Crew (Stage Manager / Guarantor)**, **Shared Cast**, **Production Team**, and **Shared Inventory Items**.
-- **Show Dossiers &amp; Script Reader:** `4`-tab Show View + `7`-tab Editor (`General`, `Cast & Crew`, `Logistics`, `Tech Rider`, `Schedule`, `Graphics`, `Socials`), built-in **Script Reader** (`.txt`, `.pdf`, `.docx`, `.doc`, `.odt`, `.fountain`, `.rtf` with Dark/Sepia/Light modes, `12–28px` text, live search), and A4 **Print &amp; PDF Studio** (`Full Dossier`, `Call Sheet`, `Tech Rider` + embedded QR links).
+- **Show Dossiers &amp; Script Reader:** `5`-tab Show View (`Overview &amp; Team`, `Tech Rider`, `Stage Plot &amp; Wiring`, `Schedule &amp; Inventory`, `Script, Files &amp; Media`) + `7`-tab Editor, built-in **Script Reader** (`.txt`, `.pdf`, `.docx`, `.doc`, `.odt`, `.fountain`, `.rtf` with Dark/Sepia/Light modes, `12–28px` text, live search), and A4 **Print &amp; PDF Studio** (`Full Dossier`, `Call Sheet`, `Tech Rider`, `Stage Plot &amp; Setup` + embedded QR links).
 - **Crew Directory &amp; 8-Category Inventory:** Team directory enriched with per-show assignments, role filters, phone/email copy, CSV/JSON/A4 PDF export. Inventory spans **8 categories** (`Lights`, `Effects`, `Audio`, `Video`, `Props`, `Cables`, `Tools`, `Other`) with status filters (`Available`, `Assigned`, `Storage`, `In Repair`, `Broken`, `Lost`, `Retired`), bulk edit, multi-show quantity allocation, DMX/Patch specs, image compression, CSV/JSON/archive export, and A4 PDF datasheets.
 - **Theater E-mail Client:** Direct TLS (`465`) / STARTTLS (`587`) `AUTH LOGIN` MIME e-mail client with `Seznam.cz`, `Gmail`, `Outlook/Office 365`, and `Custom` presets plus automatic **A4 landscape PDF generation** for Shows, Call Sheets, Tech Riders, Schedules, Team Directories, and Inventory lists.
 
@@ -305,7 +319,7 @@ Shared seamlessly between `Camera Mode` (`1&times;1` to `2&times;2` `1920&times;
 
 | Integration | Protocol / Transport | Default Port(s) | Capabilities |
 | :--- | :--- | :--- | :--- |
-| **SIMapp Remote Web / PWA / WS** | HTTP + WebSocket + UDP Discovery | `TCP 3000`, `UDP 3000` | Mobile/tablet control, Cue GO, Saved Connections probe, LAN beacons |
+| **SIMapp Remote Web / Companion API** | HTTP + REST (`/api/v1/*`) + WS + UDP | `TCP 3000`, `UDP 3000` | Mobile/tablet PWA, Stream Deck &amp; Bitfocus Companion HTTP API, Saved Connections probe, LAN beacons |
 | **Secure Camera &amp; Mic Tunnel** | HTTPS + WSS (Self-Signed TLS) | `TCP 3001` | Required by browsers for WebRTC `getUserMedia` Remote Cam &amp; Stage Mic |
 | **External Cue OSC Server** | OSC over UDP | `UDP 53001` | External `/simapp/cue/go`, `/simapp/go`, `/simapp/panic`, `/simapp/cue/start/<n>` |
 | **Behringer / Midas X32 &amp; M32** | OSC over UDP | `UDP 10023` | Bidirectional faders, SOF, MuteGrp 1–6, SOLO, Headamp, EQ/Dyn, `/meters` |
@@ -353,14 +367,15 @@ Shared seamlessly between `Camera Mode` (`1&times;1` to `2&times;2` `1920&times;
 
 | Layer | Languages &amp; Core APIs |
 | :--- | :--- |
-| **Codebase Distribution** | **JavaScript (65.3%)**, **HTML (25.4%)**, **CSS (8.2%)**, **Java (0.8%)**, **PowerShell / NSIS (0.2%)** *(12.7 MB tracked source repository)* |
+| **Codebase Distribution** | **JavaScript (65.6%)**, **HTML (25.3%)**, **CSS (8.0%)**, **Java (0.8%)**, **PowerShell / NSIS (0.2%)** *(13.1 MB tracked source repository)* |
 | **Desktop Shell &amp; Packaging** | Electron `43.1.0`, Node.js, Express 5, `electron-builder` (NSIS Windows x64), `electron-updater` |
 | **Stage Rendering &amp; Video** | Vanilla ES6+ JavaScript, HTML5, CSS3, PixiJS WebGL (`AlphaMaskMeshMaterial`, 49-pt warp meshes, GLSL filters), `D3D12VideoDecoder` + WebCodecs + `requestVideoFrameCallback` |
 | **Live Media &amp; Hardware Bridges** | Raw Node `dgram`/`net`/`ws` sockets (`MpegTsDemuxer`, `RtspStreamClient`, `RtmpIngestServer`, `DirectConsoleUdpBridge`), WebRTC + WebAudio (`10 ms` Opus), Web MIDI, Web Bluetooth |
 | **Mobile Companion** | Capacitor 7 (native Java Android `.apk`) + Progressive Web App (`sw.js`, iPad/iOS &amp; mobile browser shell) |
 
 ### Changelog &amp; License
-- **`v1.0.1` (Current Release):** Dedicated flat-UI workspaces for **grandMA3** (`OSC` + Lua Bridge + Web Remote), **grandMA2** (`Telnet 30000` + Web Remote), and **ETC Eos** (`TCP 3032` SLIP + Direct Selects); 3-step **Cross-Console Lighting Show Converter** (MVR, GDTF, USITT ASCII, Eos CSV, MA3/MA2 XML); dedicated Audio workspaces for **Behringer X-Air** (`10024`), **Behringer WING** (`2223` + Mobile Direct WING mode), **Allen &amp; Heath SQ/Avantis** (`TCP MIDI 51325` + Cue `ah:*`), and **DiGiCo SD/Quantum** (`8000/8001`); clean **Generic** / **Generic OSC** defaults on fresh install; unified far-left green Switcher pill + compact Star toggle across every console; updated TCP `3032/30000/51325` firewall rules; 40-chapter Help guide pin maps; sleek flat redesigns for **Program Control**, **Application Settings**, **Keyboard Shortcuts**, **Save Project on Exit**, **Video Playback Bar**, **Properties sliders**, and **NDI &amp; IP Stream Manager**; plus responsive auto-scaling **Lighting &amp; Audio console faders**. Full release notes in [**Releases**](https://github.com/michaelsimandl-cell/SIMapp-releases/releases).
+- **`v1.0.2` (Current Release):** Interactive **Stage Plot &amp; Wiring Studio** inside **Shows** (`39` theatrical symbols, `6` color-coded cable types, stage outlines, freehand drawing, 1-click Assigned Inventory import), 1-click green **Stage Plan** wiring/patch viewer across **Cue**, all **Lighting Consoles**, and **SIMapp Remote Android APK**, plus **`Stage Plot &amp; Setup`** print preset; printable A4 **Show Book PDF** export (`showbook-export.js`); frame-accurate **SMPTE Timecode** (`MTC` / `Audio LTC` / `Rehearsal Clock` at `24–30 fps`) and **Stream Deck / Bitfocus Companion** REST/WS API (`/api/v1/*` on `:3000`); **Multi-Screen Presenter Outputs** (`Mirror` / `Subtitles` / `Clean` / `Camera` / `Slice`) + independent **NDI Camera / PiP source selector** with local webcam picker &amp; WebRTC audio forwarding; Cue discrete **`Ch 1–8` multi-channel routing**, **Auto-Ducking**, **Audio Playlists**, and smooth **`Panic Fade 1.5s`** (`Ctrl+Shift+P`); **80-step Editor Undo/Redo** engine + flat `Media Audio Mixer`; categorized **Tile Picker** modal, live SVG **Fade &amp; Envelope** curve visualizer, flat Cue/Show Hub toolbars, cleaned Editor topbar, and synced Help + Android Remote Help guides. Full release notes in [**Releases**](https://github.com/michaelsimandl-cell/SIMapp-releases/releases).
+- **`v1.0.1`:** Dedicated flat-UI workspaces for **grandMA3** (`OSC` + Lua Bridge + Web Remote), **grandMA2** (`Telnet 30000` + Web Remote), and **ETC Eos** (`TCP 3032` SLIP + Direct Selects); 3-step **Cross-Console Lighting Show Converter** (MVR, GDTF, USITT ASCII, Eos CSV, MA3/MA2 XML); dedicated Audio workspaces for **Behringer X-Air** (`10024`), **Behringer WING** (`2223` + Mobile Direct WING mode), **Allen &amp; Heath SQ/Avantis** (`TCP MIDI 51325` + Cue `ah:*`), and **DiGiCo SD/Quantum** (`8000/8001`); clean **Generic** / **Generic OSC** defaults on fresh install; unified far-left green Switcher pill + compact Star toggle across every console; updated TCP `3032/30000/51325` firewall rules; 40-chapter Help guide pin maps; sleek flat redesigns for **Program Control**, **Application Settings**, **Keyboard Shortcuts**, **Save Project on Exit**, **Video Playback Bar**, **Properties sliders**, and **NDI &amp; IP Stream Manager**; plus responsive auto-scaling **Lighting &amp; Audio console faders**. Full release notes in [**Releases**](https://github.com/michaelsimandl-cell/SIMapp-releases/releases).
 - **`v1.0.0`:** Unified desktop + Android APK versioning baseline; Lighting Console Direct LAN &amp; Behringer X32 Direct OSC fixes (`SOLO`, `MuteGrp`, 3-digit `Headamp`, `/meters` VU, Wi-Fi LAN socket binding &amp; `262 KB` UDP buffer); separated cyan Channels vs red Playbacks; Cue Engine clean cues, MIDI Pad `1/2` + fades, Subtitle ID linking; scrollable 13+ tab Ferman Google Sheets dropdown; Editor isolated per-layer Presenter mute, overwrite layer rename, `0.1x–4.0x` + reverse playback, `85ms` single-step `ArrowUp`/`ArrowDown`, VSync ticker Crossfade (`<= 110ms` video pre-roll); and Ed25519 Cloudflare remote policy readiness.
 - **License &amp; Public Preview Terms:** **SIMapp Studio Suite** and **SIMapp Remote** are proprietary software developed by **Michael Simandl** (**All Rights Reserved**). Public releases include automatic updates and built-in Trial/License enforcement readiness.
 
@@ -369,5 +384,5 @@ Shared seamlessly between `Camera Mode` (`1&times;1` to `2&times;2` `1920&times;
 <br>
 
 <div align="center">
-  <sub><strong>SIMapp Studio Suite</strong> &bull; Developed by <strong>Michael Simandl</strong> &bull; Public Releases: <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases">github.com/michaelsimandl-cell/SIMapp/releases</a></sub>
+  <sub><strong>SIMapp Studio Suite</strong> &bull; Developed by <strong>Michael Simandl</strong> &bull; Public Releases: <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases">github.com/michaelsimandl-cell/SIMapp-releases/releases</a></sub>
 </div>
