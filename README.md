@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/hero_panel_en_v1.0.2c.png" alt="SIMapp Studio Suite — Theater Show Control, 60fps Live Media Server, Dark & Light Modes & Codebase Languages" width="100%">
+<img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/hero_panel_en_v1.0.2d.png" alt="SIMapp Studio Suite — Theater Show Control, 60fps Live Media Server, Dark & Light Modes & Codebase Languages" width="100%">
 
 <p>
   <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest"><img src="https://img.shields.io/badge/Version-v1.0.2-38bdf8?style=for-the-badge" alt="Latest Release"></a>
@@ -367,7 +367,7 @@ Shared seamlessly between `Camera Mode` (`1&times;1` to `2&times;2` `1920&times;
 
 | Layer | Languages &amp; Core APIs |
 | :--- | :--- |
-| **Codebase Distribution** | **JavaScript (63.2%)**, **HTML (27.7%)**, **CSS (7.8%)**, **Java (1.0%)**, **PowerShell / NSIS (0.3%)** *(11.3 MB authored source code; excludes mirrored mobile assets &amp; vendor libraries)* |
+| **Codebase Distribution** | **JavaScript (64.1%)**, **HTML (27.0%)**, **CSS (7.6%)**, **Java (1.0%)**, **PowerShell / NSIS (0.3%)** *(11.6 MB authored source code; excludes mirrored mobile assets &amp; vendor libraries)* |
 | **Desktop Shell &amp; Packaging** | Electron `43.1.0`, Node.js, Express 5, `electron-builder` (NSIS Windows x64), `electron-updater` |
 | **Stage Rendering &amp; Video** | Vanilla ES6+ JavaScript, HTML5, CSS3, PixiJS WebGL (`AlphaMaskMeshMaterial`, 49-pt warp meshes, GLSL filters), `D3D12VideoDecoder` + WebCodecs + `requestVideoFrameCallback` |
 | **Live Media &amp; Hardware Bridges** | Raw Node `dgram`/`net`/`ws` sockets (`MpegTsDemuxer`, `RtspStreamClient`, `RtmpIngestServer`, `DirectConsoleUdpBridge`), WebRTC + WebAudio (`10 ms` Opus), Web MIDI, Web Bluetooth |
