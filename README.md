@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/hero_panel_en_v1.0.2m.png" alt="SIMapp Studio Suite — Theater Show Control, 60fps Live Media Server, Dark & Light Modes & Codebase Languages" width="100%">
+<img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/hero_panel_en_v1.0.2n.png" alt="SIMapp Studio Suite — Theater Show Control, 60fps Live Media Server, Dark & Light Modes & Codebase Languages" width="100%">
 
 <p>
   <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest"><img src="https://img.shields.io/badge/Version-v1.0.2-38bdf8?style=for-the-badge" alt="Latest Release"></a>
   <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases"><img src="https://img.shields.io/badge/Edition-Trial--Ready%20Preview-3b82f6?style=for-the-badge" alt="Trial-Ready Public Preview"></a>
   <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest/download/SIMapp.Setup.exe"><img src="https://img.shields.io/badge/Windows-.exe-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows Installer"></a>
   <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest/download/SIMapp-Remote.apk"><img src="https://img.shields.io/badge/Android-.apk-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Download Android APK"></a>
-  <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases"><img src="https://img.shields.io/github/downloads/michaelsimandl-cell/SIMapp-releases/total?style=for-the-badge&label=Downloads&color=8b5cf6" alt="Total Downloads"></a>
+  <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases"><img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/downloads_badge_en_v102n.svg" alt="Total Downloads: 68+"></a>
 </p>
 
 <p>
@@ -46,7 +46,7 @@
 ### What's New in the Latest Release
 
 <div align="center">
-  <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest"><img src="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/download/v1.0.2/release_whats_new_en.png?v=1.0.2m" alt="SIMapp Latest Release What's New Infographic" width="100%"></a>
+  <a href="https://github.com/michaelsimandl-cell/SIMapp-releases/releases/latest"><img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/release_whats_new_en_v102n.png" alt="SIMapp Latest Release What's New Infographic" width="100%"></a>
 </div>
 
 ---
@@ -55,7 +55,7 @@
 ## Explore the Workspace
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/info_show_audit.png?v=2" alt="SIMapp Operational Architecture" width="100%">
+  <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/info_show_audit_en_v102n.png" alt="SIMapp Operational Architecture" width="100%">
   <br><sub><strong>How everything connects:</strong> Stage projection, hardware consoles, theater email, and your mobile devices working in sync.</sub>
 </div>
 
@@ -65,12 +65,12 @@
   <tr>
     <td width="50%" valign="top">
       <h4>1. My Theater Cockpit &amp; Program Control</h4>
-      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/theater_v102f.png" alt="My Theater Cockpit & Flat Program Control" width="100%">
+      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/theater_v102n.png" alt="My Theater Cockpit & Flat Program Control" width="100%">
       <p>Your live show home screen with a clean borderless clickable Theater header (opening <strong>Edit Theater Details</strong> for <code>Stage Plan</code>, <code>Import</code>, <code>Export</code>, and <code>Delete</code>). Connects to your theater's lighting and audio desks, keeps your <strong>Current &amp; Next Cue</strong> one click away with <code>GO [SPACE]</code>, tracks foyer countdowns and act times, and displays your Gmail IMAP/SMTP inbox, checklist, and upcoming schedule.</p>
     </td>
     <td width="50%" valign="top">
       <h4>2. Tech Room &amp; Console Quick-Start</h4>
-      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/launcher_v102j.png" alt="Tech Room Hardware Launcher" width="100%">
+      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/launcher_v102n.png" alt="Tech Room Hardware Launcher" width="100%">
       <p>Jump straight into any of SIMapp's <strong>11 live technical modules</strong> — from Cue and Video Mapping to Lighting, Audio, MIDI, Subtitles, and Cameras — or pick your venue's default lighting and sound consoles in seconds.</p>
     </td>
   </tr>
@@ -82,50 +82,50 @@
     </td>
     <td width="50%" valign="top">
       <h4>4. Multi-Screen Outputs, Calibration &amp; NDI Camera</h4>
-      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/output_v101.png" alt="SIMapp Output Calibration & Homography" width="100%">
+      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/output_v102n.png" alt="SIMapp Output Calibration & Homography" width="100%">
       <p>Drive multiple physical displays simultaneously via <strong>Multi-Screen Presenter Outputs</strong> (Mirror, Subtitles Only, Clean Canvas, Camera, or Slice) with corner-pin calibration, soft-edge blending, instant <strong>Blackout</strong> / <strong>Freeze</strong>, 1080p60 recording, and an independent <strong>NDI Camera / PiP source selector</strong> + audio.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4>5. Camera &amp; Screen Share Studio (USB, Wi-Fi, GoPro &amp; Phone)</h4>
-      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/camera_v102j.png" alt="Camera Studio" width="100%">
-      <p>Bring any camera straight onto the stage or into a unified Flat Studio multi-view monitor alongside <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/screenshare_v102j.png"><strong>Screen Share Studio</strong></a>: HDMI/USB capture cards, wireless IP/RTSP cameras, direct GoPro feeds (over USB-C, Wi-Fi, or Bluetooth wake), or your phone's camera streaming live over Wi-Fi.</p>
+      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/camera_v102n.png" alt="Camera Studio" width="100%">
+      <p>Bring any camera straight onto the stage or into a unified Flat Studio multi-view monitor alongside <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/screenshare_v102n.png"><strong>Screen Share Studio</strong></a>: HDMI/USB capture cards, wireless IP/RTSP cameras, direct GoPro feeds (over USB-C, Wi-Fi, or Bluetooth wake), or your phone's camera streaming live over Wi-Fi.</p>
     </td>
     <td width="50%" valign="top">
       <h4>6. Lighting Consoles, Stage Plan &amp; Show Converter</h4>
-      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/lights_ma3_v102j.png" alt="MA Lighting grandMA3 Workspace in SIMapp v1.0.2" width="100%">
-      <p>Control your lighting desk from tailored flat workspaces with <strong>90&deg; flat faders</strong>, unified <strong>Pickr</strong> color pickers, multi-layer per-fader <strong>Lighting FX</strong> with circular arc dials and explicit <code>No Effect</code> clear, a live <strong>LIVE DESK</strong> channel readout strip, and seamless cyclic Cue looping for <strong>grandMA3</strong>, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/lights_ma2_v102j.png"><strong>grandMA2</strong></a>, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/lights_eos_v102j.png"><strong>ETC Eos</strong></a>, or <strong>Generic OSC</strong> — with Art-Net DMX, a 1-click green <strong>Stage Plan</strong> wiring viewer right in every desk header, and the 3-step <strong>Show Converter</strong>.</p>
+      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/lights_ma3_v102n.png" alt="MA Lighting grandMA3 Workspace in SIMapp v1.0.2" width="100%">
+      <p>Control your lighting desk from tailored flat workspaces with <strong>90&deg; flat faders</strong>, unified <strong>Pickr</strong> color pickers, multi-layer per-fader <strong>Lighting FX</strong> with circular arc dials and explicit <code>No Effect</code> clear, a live <strong>LIVE DESK</strong> channel readout strip, and seamless cyclic Cue looping for <strong>grandMA3</strong>, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/lights_ma2_v102n.png"><strong>grandMA2</strong></a>, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/lights_eos_v102n.png"><strong>ETC Eos</strong></a>, or <strong>Generic OSC</strong> — with Art-Net DMX, a 1-click green <strong>Stage Plan</strong> wiring viewer right in every desk header, and the 3-step <strong>Show Converter</strong>.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4>7. Digital Audio Consoles</h4>
-      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/audio_v101.png" alt="Behringer X32 / M32 Flat Workspace in SIMapp" width="100%">
-      <p>Hardware-authentic Light &amp; Dark mixing workspaces for <strong>Behringer X32 / M32</strong>, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/audio_xair_v102j.png"><strong>X-Air</strong></a>, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/audio_wing_v102j.png"><strong>WING</strong></a>, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/audio_ah.png"><strong>Allen &amp; Heath SQ / Avantis</strong></a>, and <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/audio_digico.png"><strong>DiGiCo SD / Quantum</strong></a> — connects safely without overwriting your live desk, featuring EQ with a smooth Bezier <strong>64-band Live RTA</strong> curve, dynamics, Sends on Fader, and live meters.</p>
+      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/audio_v102n.png" alt="Behringer X32 / M32 Flat Workspace in SIMapp" width="100%">
+      <p>Hardware-authentic Light &amp; Dark mixing workspaces for <strong>Behringer X32 / M32</strong>, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/audio_xair_v102n.png"><strong>X-Air</strong></a>, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/audio_wing_v102n.png"><strong>WING</strong></a>, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/audio_ah_v102n.png"><strong>Allen &amp; Heath SQ / Avantis</strong></a>, and <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/audio_digico_v102n.png"><strong>DiGiCo SD / Quantum</strong></a> — connects safely without overwriting your live desk, featuring EQ with a <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/audio_eq_rta_v102n.png">smooth Bezier <strong>64-band Live RTA</strong> curve</a>, dynamics, Sends on Fader, and live meters.</p>
     </td>
     <td width="50%" valign="top">
       <h4>8. 64-Pad MIDI Sampler &amp; Flat Studio Subtitles</h4>
-      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/midi_v102j.png" alt="64-Pad MIDI Sampler" width="100%">
-      <p>Fire sound cues, stems, and live audio effects from an 8&times;8 pad board featuring <strong>90&deg; flat channel/DSP faders</strong>, automatic fade curves, zero-RAM <code>&gt; 48 MiB</code> disk streaming, and plug-and-play MIDI controller support. Pair it with <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/subtitles_v102j.png"><strong>Stage Subtitles</strong></a> in its clean Flat Studio toolbar timed directly to your cue list.</p>
+      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/midi_v102n.png" alt="64-Pad MIDI Sampler" width="100%">
+      <p>Fire sound cues, stems, and live audio effects from an 8&times;8 pad board featuring <strong>90&deg; flat channel/DSP faders</strong>, automatic fade curves, zero-RAM <code>&gt; 48 MiB</code> disk streaming, and plug-and-play MIDI controller support. Pair it with <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/subtitles_v102n.png"><strong>Stage Subtitles</strong></a> in its clean Flat Studio toolbar timed directly to your cue list.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4>9. Schedule (Call Sheet), Shows, Team &amp; Inventory</h4>
-      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/ferman_v102j.png" alt="Schedule Call Sheet" width="100%">
-      <p>Keep rehearsals and performances organized with a unified Flat Studio calendar &amp; Google Sheets sync that spots cast, crew, venue, and gear conflicts automatically — alongside split <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/shows_v102.png">Show dossiers &amp; Script Reader</a>, compact <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/team_v102j.png">team contacts</a>, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/inventory_v102j.png">Inventory tracking</a>, unified flat Edit dialogs, and A4 PDF email dispatch.</p>
+      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/ferman_v102n.png" alt="Schedule Call Sheet" width="100%">
+      <p>Keep rehearsals and performances organized with a unified Flat Studio calendar &amp; Google Sheets sync that spots cast, crew, venue, and gear conflicts automatically — alongside split <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/shows_v102n.png">Show dossiers &amp; Script Reader</a>, compact <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/team_v102n.png">team contacts</a>, <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/inventory_v102n.png">Inventory tracking</a>, unified flat Edit dialogs, and A4 PDF email dispatch.</p>
     </td>
     <td width="50%" valign="top">
       <h4>10. Mobile Remote (Android APK &amp; iPad)</h4>
       <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/remote_v102a.png" alt="SIMapp Remote Studio UI (Android APK & Web PWA)" width="100%">
-      <p>Pair phones or tablets in seconds with a QR code or PIN. Redesigned <strong>Studio Dark &amp; Light UI</strong> with a 6-tab Bottom Bar (including direct <code>Saved</code> access), clean launch straight to Saved Connections, live active Cue Fade/Stop &amp; Cart, Editor Redo, interactive <strong>Pocket Stage Hub</strong> (Plan, Inventory/DMX, Show Book, Crew &amp; Schedule), standalone Android Wi-Fi UDP/TCP Direct mixing (<strong>A&amp;H SQ/Avantis</strong>, <strong>DiGiCo</strong>, <strong>X32/X-Air/WING</strong>, <strong>grandMA2/3</strong>, <strong>Eos</strong>, <strong>Art-Net</strong>) without a PC, wireless camera/mic, and <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/info_remote_ecosystem.png?v=2">Multi-PC Architecture</a> (<a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/connections_v102j.png">Connections view</a>).</p>
+      <p>Pair phones or tablets in seconds with a QR code or PIN. Redesigned <strong>Studio Dark &amp; Light UI</strong> with a 6-tab Bottom Bar (including direct <code>Saved</code> access), clean launch straight to Saved Connections, live active Cue Fade/Stop &amp; Cart, Editor Redo, interactive <strong>Pocket Stage Hub</strong> (Plan, Inventory/DMX, Show Book, Crew &amp; Schedule), standalone Android Wi-Fi UDP/TCP Direct mixing (<strong>A&amp;H SQ/Avantis</strong>, <strong>DiGiCo</strong>, <strong>X32/X-Air/WING</strong>, <strong>grandMA2/3</strong>, <strong>Eos</strong>, <strong>Art-Net</strong>) without a PC, wireless camera/mic, and <a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/info_remote_ecosystem_en_v102n.png">Multi-PC Architecture</a> (<a href="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/connections_v102n.png">Connections view</a>).</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4>11. Cue Studio, SMPTE Timecode &amp; Fade Curves</h4>
-      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/program_v102j.png" alt="SIMapp v1.0.2 Cue Studio & Live SVG Fade Envelope" width="100%">
+      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/program_v102n.png" alt="SIMapp v1.0.2 Cue Studio & Live SVG Fade Envelope" width="100%">
       <p>Run synchronized lighting, sound, subtitle, and projection cues with flat icon strips, accent-tinted hover <strong>16-Pad Cue Cart</strong> buttons, live SVG <strong>Fade &amp; Envelope</strong> timelines, categorized <strong>Tile Picker</strong> modals, discrete <code>Ch 1–8</code> audio + Auto-Ducking, <strong>SMPTE MTC/LTC Timecode</strong>, <strong>Stream Deck / Companion API</strong>, A4 <strong>Show Book PDF</strong>, and smooth <code>Panic Fade 1.5s</code>.</p>
     </td>
     <td width="50%" valign="top">
@@ -137,13 +137,13 @@
   <tr>
     <td width="50%" valign="top">
       <h4>13. Smart Lights, Astera CRMX &amp; Stage Props</h4>
-      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/smartlights_v102j.png" alt="Smart Lights, Astera & Relay Guard" width="100%">
+      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/smartlights_v102n.png" alt="Smart Lights, Astera & Relay Guard" width="100%">
       <p>Control wireless Astera tubes, WLED pixel strips, sACN fixtures, smart bulbs, and stage power relays from one screen — complete with battery monitoring and a built-in Hazer Guard that keeps smoke machines safe from accidental dimming.</p>
     </td>
     <td width="50%" valign="top">
       <h4>14. Clean Settings, Shortcuts &amp; Built-In Guide</h4>
-      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/settings_v101.png" alt="Flat Application Settings & Theme Controls" width="100%">
-      <p>Switch seamlessly between Dark and Light themes or English and Czech at any time, look up every hotkey with <code>?</code>, protect your show when closing with one-click <strong>Save Project</strong>, and browse an updated <strong>40-chapter Help Guide (<code>F1</code>)</strong>.</p>
+      <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/settings_v102n.png" alt="Flat Application Settings & Theme Controls" width="100%">
+      <p>Switch seamlessly between Dark and Light themes or English and Czech at any time, look up every hotkey with <code>?</code>, protect your show when closing with one-click <strong>Save Project</strong>, and browse an updated <strong>43-chapter Help Guide (<code>F1</code>)</strong>.</p>
     </td>
   </tr>
 </table>
@@ -179,7 +179,7 @@ Every part of your production saves cleanly into portable files you can back up,
 ## System Requirements, Tested Hardware &amp; Known Limitations
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/info_system_requirements_en.png" alt="SIMapp Studio Suite — System Requirements, Tested Hardware &amp; Known Limitations" width="100%">
+  <img src="https://raw.githubusercontent.com/michaelsimandl-cell/SIMapp-releases/assets/info_system_requirements_en_v102n.png" alt="SIMapp Studio Suite — System Requirements, Tested Hardware &amp; Known Limitations" width="100%">
 </div>
 
 <details>
@@ -232,7 +232,7 @@ Need exact network ports, protocol specifications, security details, or the full
 
 ### 1. Workspace Shell, My Theater Cockpit &amp; Multi-PC Sync
 - **Workspace &amp; Window Architecture:** Runs **11 technical modules** (`Cue`, `Editor`, `Lighting Console`, `Audio Console`, `MIDI`, `Subtitles`, `Cam Mode`, `Screen Share Mode`, `Smart`, `Output`, `Security & Monitor`) docked inside tabs or popped out into **Standalone Windows** (`Dock`, `F11` Solo Fullscreen) plus **6 Home production hubs** (`Shows`, `Inventory`, `Tech Room`, `Schedule`, `Contacts`, `Connections`).
-- **Look, Language, Shortcuts &amp; Built-In Manual:** Instant **Dark / Light** theme switching synced across windows via `BroadcastChannel`, custom **per-theater accent colors**, full **English / Czech** (`EN`/`CS`) UI localization, flat **Application Settings**, searchable **`?` / `Ctrl+/` Keyboard Shortcuts** reference, centered **Exit Confirmation** with direct **Save Project** button (preserving active Editor/MIDI/Subtitle/Cue state to `.simapp` before shutdown), and a **40-chapter searchable F1 Help Guide** grouped into 5 categories (`Getting Started`, `Core & Navigation`, `Live Show & Consoles`, `Production & Assets`, `Tools & System`).
+- **Look, Language, Shortcuts &amp; Built-In Manual:** Instant **Dark / Light** theme switching synced across windows via `BroadcastChannel`, custom **per-theater accent colors**, full **English / Czech** (`EN`/`CS`) UI localization, flat **Application Settings**, searchable **`?` / `Ctrl+/` Keyboard Shortcuts** reference, centered **Exit Confirmation** with direct **Save Project** button (preserving active Editor/MIDI/Subtitle/Cue state to `.simapp` before shutdown), and a **43-chapter searchable F1 Help Guide** grouped into 5 categories (`Getting Started`, `Core & Navigation`, `Live Show & Consoles`, `Production & Assets`, `Tools & System`).
 - **My Theater Cockpit (`theater`):**
   - Connects saved lighting, audio, smart fixture, and Astera profiles in **parallel** on theater open (`10s` background reconnect timer respecting manual disconnects) and switches profiles cleanly across venues.
   - Combines a 12-tile Quicklaunch, live Hardware/Mobile/QR connection cards, flat **Program Control** (`CUR / NEXT` readout, `GO [SPACE]`, Confidence Spacebar guard, Cue List shortcut, incoming remote triggers), **Event Log**, and **Embedded Gmail Inbox** (`IMAP :993` + Atom fallback / `SMTP :465`).
@@ -367,7 +367,7 @@ Shared seamlessly between `Camera Mode` (`1&times;1` to `2&times;2` `1920&times;
 
 | Layer | Languages &amp; Core APIs |
 | :--- | :--- |
-| **Codebase Distribution** | **JavaScript (64.3%)**, **HTML (26.4%)**, **CSS (8.2%)**, **Java (0.9%)**, **PowerShell / NSIS (0.2%)** *(12.4 MB authored source code; excludes mirrored mobile assets &amp; vendor libraries)* |
+| **Codebase Distribution** | **JavaScript (64.6%)**, **HTML (26.2%)**, **CSS (8.1%)**, **Java (0.9%)**, **PowerShell / NSIS (0.2%)** *(12.6 MB authored source code; excludes mirrored mobile assets &amp; vendor libraries)* |
 | **Desktop Shell &amp; Packaging** | Electron `43.1.0`, Node.js, Express 5, `electron-builder` (NSIS Windows x64), `electron-updater` |
 | **Stage Rendering &amp; Video** | Vanilla ES6+ JavaScript, HTML5, CSS3, PixiJS WebGL (`AlphaMaskMeshMaterial`, 49-pt warp meshes, GLSL filters), `D3D12VideoDecoder` + WebCodecs + `requestVideoFrameCallback` |
 | **Live Media &amp; Hardware Bridges** | Raw Node `dgram`/`net`/`ws` sockets (`MpegTsDemuxer`, `RtspStreamClient`, `RtmpIngestServer`, `DirectConsoleUdpBridge`), WebRTC + WebAudio (`10 ms` Opus), Web MIDI, Web Bluetooth |
